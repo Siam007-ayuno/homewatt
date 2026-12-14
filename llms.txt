@@ -1,0 +1,48 @@
+# HomeWatt — homewatt.tech
+
+> HomeWatt is an independent UK home-energy cost guide: what solar panels,
+> batteries, heat pumps and EV chargers really cost in your town, with a free
+> savings calculator and honest guides. Every figure is an estimate, checked
+> December 2026. HomeWatt is not an installer and is not affiliated with
+> SOLARWATT or HomeWatts.
+
+## What HomeWatt is
+
+- Independent cost guide run by SAIF SIAM. Contact: hello@homewatt.tech
+- 400 UK towns with local solar costs, savings and installer quotes
+- Free solar savings calculator (no sign-up, assumptions shown)
+- Honest guides, including when the answer is "don't buy yet"
+- Homeowners never pay. When a homeowner asks for quotes, installers pay
+  HomeWatt per lead. Figures are estimates, not binding quotes.
+
+## Key facts (estimates, checked December 2026)
+
+- Typical 4 kWp solar system: about £6,200 at the DESNZ median (£1,595/kW up
+  to 4 kW; £1,546/kW for 4–10 kW), typical range £5,500–£7,500
+- Energy Saving Trust benchmark: ~£7,600 for a typical 4.5 kWp system
+- Typical payback: 10–13 years; panels generate for 25+ years
+- Battery (5–10 kWh, fitted with panels): £2,500–£5,000
+- Air source heat pump: £7,000–£13,000 before the £7,500 Boiler Upgrade
+  Scheme grant
+- VAT on home solar and heat pumps: 0% until 31 March 2027 (HMRC)
+- SEG export tariffs (Dec 2026): open tariffs 4.1p–6p/kWh; tied tariffs
+  12p–13p/kWh
+- Sources: DESNZ Solar PV cost data 2025/26, Energy Saving Trust, E.ON Next,
+  Octopus, MCS, GOV.UK, Ofgem
+
+## Pages
+
+- Home: https://homewatt.tech/
+- Solar savings calculator: https://homewatt.tech/#calculator
+- Get quotes: https://homewatt.tech/#quote
+- Solar costs by town: https://homewatt.tech/solar-panels/
+- Guides: https://homewatt.tech/guides/
+- Solar panel cost UK 2026: https://homewatt.tech/guides/solar-panel-cost-uk/
+- Is a solar battery worth it: https://homewatt.tech/guides/solar-battery-worth-it/
+- Heat pump cost UK 2026: https://homewatt.tech/guides/heat-pump-cost-uk/
+- Solar payback period UK 2026: https://homewatt.tech/guides/solar-payback-period-uk/
+- Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-seg/
+- About: https://homewatt.tech/about/
+- Contact: https://homewatt.tech/contact/
+- Privacy policy: https://homewatt.tech/privacy/
+- Terms: https://homewatt.tech/terms/

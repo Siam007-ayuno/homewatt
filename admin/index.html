@@ -116,6 +116,8 @@ td small{color:var(--muted);display:block}
 td .actions{display:flex;gap:6px;flex-wrap:wrap}
 .badge{display:inline-block;padding:2px 9px;border-radius:999px;background:#e8f3ec;color:var(--ink);font-size:.76rem;font-weight:700}
 .badge.amber{background:#fff3d1;color:#7a5600}
+.badge.blue{background:#dbeafe;color:#1e40af}
+.badge.violet{background:#ede9fe;color:#5b21b6}
 .scrollhint{display:none}
 .empty{display:none;text-align:center;padding:38px 16px 30px}
 .empty .big{font-family:var(--serif);font-style:italic;font-size:1.45rem;color:var(--ink);margin:0 0 6px}
@@ -230,6 +232,7 @@ td .actions{display:flex;gap:6px;flex-wrap:wrap}
         <table>
           <thead><tr>
             <th class="sortable" data-sort="date">Date <span class="arr" id="arr-date">↓</span></th>
+            <th>Type</th>
             <th class="sortable" data-sort="name">Name <span class="arr" id="arr-name"></span></th>
             <th>Contact</th>
             <th class="sortable" data-sort="place">Place <span class="arr" id="arr-place"></span></th>
@@ -348,7 +351,7 @@ td .actions{display:flex;gap:6px;flex-wrap:wrap}
       if (leadFilter === "today" && !isToday(l.created_at)) return false;
       if (leadFilter === "week" && !isThisWeek(l.created_at)) return false;
       if (!q) return true;
-      var hay = [l.name, l.town, l.postcode, l.email, l.phone].join(" ").toLowerCase();
+      var hay = [l.name, l.town, l.postcode, l.email, l.phone, l.type].join(" ").toLowerCase();
       return hay.indexOf(q) !== -1;
     });
     var k = leadSort.key, d = leadSort.dir;
@@ -383,7 +386,14 @@ td .actions{display:flex;gap:6px;flex-wrap:wrap}
     list.forEach(function (l) {
       var tr = document.createElement("tr");
       tr.appendChild(cell(fmtDate(l.created_at)));
-      tr.appendChild(cell(l.name));
+      var typeMap = {quote: ["Quote", "badge"], estimate: ["Estimate", "badge amber"], alert: ["Alert", "badge blue"], quiz: ["Quiz", "badge violet"]};
+      var tm = typeMap[l.type] || typeMap.quote;
+      var typeCell = document.createElement("td");
+      var typeBadge = document.createElement("span");
+      typeBadge.className = tm[1]; typeBadge.textContent = tm[0];
+      typeCell.appendChild(typeBadge);
+      tr.appendChild(typeCell);
+      tr.appendChild(cell(l.name || "\u2014"));
       tr.appendChild(cell(l.email || "—", l.phone || ""));
       tr.appendChild(cell(l.town || "—", l.postcode || ""));
       tr.appendChild(cell((l.system_size ? l.system_size + " kWp" : "—"), l.battery ? "Battery: yes" : ""));

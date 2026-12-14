@@ -79,7 +79,7 @@
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="/" aria-label="HomeWatt — home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span><span class="logo-word">Home<em>Watt</em></span></a>
-<nav aria-label="Main"><a href="/#calculator">Solar calculator</a><a href="/#tech">Solar &amp; more</a><a href="/solar-panels/">Costs by town</a><a href="/#guides">Guides</a></nav>
+<nav aria-label="Main"><a href="/#calculator">Solar calculator</a><a href="/#tech">Solar &amp; more</a><a href="/solar-panels/">Costs by town</a><a href="/guides/">Guides</a></nav>
 <a class="btn small" href="/#calculator">Estimate my savings</a>
 </div></header>
 <main id="top"><div class="wrap town-body">
@@ -104,23 +104,36 @@
     </table>
     <p class="note">Estimate basis: national 4 kWp band £5,500–£7,500, adjusted for Yorkshire and the Humber
       labour/scaffolding costs. Basis: Energy Saving Trust ~£7,600 for a typical 4.5 kWp
-      system; E.ON Next from £4,995; Octopus from £6,663. Prices include panels,
-      inverter, scaffolding and MCS-certified installation. VAT on home solar
-      installation is 0% until 31 March 2027 (HMRC).</p>
+      system; E.ON Next from £4,995; Octopus from £6,663. The government’s own figures
+      (DESNZ Solar PV cost data 2025/26, published 28 May 2026, based on 264,742
+      MCS-certified installs) put the median installed cost at £1,595 per kW for systems
+      up to 4 kW and £1,546 per kW for 4–10 kW — about £6,200 for a 4 kWp system.
+      Prices include panels, inverter, scaffolding and MCS-certified installation.
+      VAT on home solar installation is 0% until 31 March 2027 (HMRC).</p>
+    <p class="note">How Goole compares: a 4 kWp system here is estimated at
+      £5,300–£7,200, against the UK national band of
+      £5,500–£7,500 — roughly in line with the UK midpoint of £6,500. Read the full breakdown:
+      <a href="/guides/solar-panel-cost-uk/">solar panel costs in the UK, by size →</a></p>
+    <div class="quote-box">
+      <h3>Get exact quotes from installers in Goole</h3>
+      <p>Your estimate above is a starting point — local installers will give you the exact price for your roof, for free.</p>
+      <p><a class="btn" href="#quote-goole">Get my 3 quotes →</a></p>
+      <p class="small">Shared only with up to 3 local MCS-certified installers for your quotes. No spam, no obligation.</p>
+    </div>
 
     
     <h2>How much can you save in Goole?</h2>
     <p>A typical household in Goole with a 4 kWp system can save an estimated
       <strong>£450–£650 a year</strong> on electricity bills, and export
-      spare power under the Smart Export Guarantee (SEG). Payback is typically around
-      <strong>10–13 years</strong> (estimate — depends on your usage and tariff).</p>
+      spare power under the <a href="/guides/best-export-tariffs-seg/">Smart Export Guarantee (SEG)</a>. Payback is typically around
+      <a href="/guides/solar-payback-period-uk/"><strong>10–13 years</strong></a> (estimate — depends on your usage and tariff).</p>
     <p>Try the numbers for your own home: <a href="/#calculator">solar savings calculator →</a></p>
 
     
     <h2>Adding battery storage in Goole</h2>
-    <p>A 5–10 kWh battery typically costs <strong>£2,500–£5,000</strong> (estimate) on top of
+    <p>A 5–10 kWh battery fitted at the same time as the panels typically costs <strong>£2,500–£5,000</strong> (estimate) on top of
       the panels. It stores daytime solar for evening use and can cut grid imports further.
-      Read more: <a href="/#faq-battery">solar battery storage guide →</a></p>
+      Read more: <a href="/guides/solar-battery-worth-it/">is a solar battery worth it? →</a></p>
 
     
     <h2>Pairing solar with a heat pump?</h2>
@@ -130,44 +143,62 @@
       <a href="/#faq-grants">heat pump guide</a></p>
 
     
-    <section class="quote-cta">
+    <section class="quote-cta" id="quote-goole">
       <h2>Get solar quotes in Goole</h2>
       <p>Tell us your roof and usage — we will put you in touch with local MCS-certified
         installers for a no-obligation quote. No spam, no obligation.</p>
       <form class="quote-form" novalidate>
-        <div class="qf-grid">
-          <label>Your name <input name="name" required autocomplete="name" placeholder="Jane Smith"></label>
-          <label>Email <input name="email" type="email" autocomplete="email" placeholder="jane@example.com"></label>
-          <label>Phone <input name="phone" type="tel" autocomplete="tel" placeholder="07123 456789"></label>
-          <label>Postcode <input name="postcode" autocomplete="postal-code" placeholder="e.g. LS1 4DY"></label>
-          <label>System size <select name="system_size"><option value="3">3 kWp — small home</option><option value="4" selected>4 kWp — typical 3-bed</option><option value="6">6 kWp — larger home</option><option value="other">Not sure yet</option></select></label>
-          <label class="check"><input type="checkbox" name="battery" value="yes"> Add battery storage</label>
-          <label class="full">Anything else? <textarea name="message" rows="3" placeholder="Roof type, shading, when you'd like it installed…"></textarea></label>
+        <div class="qf-progress"><span class="qf-prog-text">Step 1 of 2 — your home</span><span class="qf-bar"><span class="qf-fill"></span></span></div>
+        <div class="qf-step" data-step="1">
+          <div class="qf-grid">
+            <label>Postcode <input name="postcode" autocomplete="postal-code" placeholder="e.g. LS1 4DY"></label>
+            <label>System size <select name="system_size"><option value="3">3 kWp — small home</option><option value="4" selected>4 kWp — typical 3-bed</option><option value="6">6 kWp — larger home</option><option value="other">Not sure yet</option></select></label>
+            <label class="check"><input type="checkbox" name="battery" value="yes"> Add battery storage</label>
+          </div>
+          <button class="btn qf-next" type="button">Continue →</button>
+          <p class="small">No contact details needed yet — just your home.</p>
+        </div>
+        <div class="qf-step" data-step="2" hidden>
+          <div class="qf-grid">
+            <label>Your name <input name="name" required autocomplete="name" placeholder="Jane Smith"></label>
+            <label>Email <input name="email" type="email" autocomplete="email" placeholder="jane@example.com"></label>
+            <label>Phone <input name="phone" type="tel" autocomplete="tel" placeholder="07123 456789"></label>
+            <label class="full">Anything else? <textarea name="message" rows="3" placeholder="Roof type, shading, when you'd like it installed…"></textarea></label>
+          </div>
+          <div class="qf-actions"><button class="btn ghost qf-back" type="button">← Back</button><button class="btn" type="submit">Send my quote request →</button></div>
         </div>
         <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="town" value="Goole">
         <input type="hidden" name="source_url" value="">
         <input type="hidden" name="est_cost" value="£5,300 – £7,200">
         <input type="hidden" name="est_saving" value="£450–£650/year">
-        <button class="btn" type="submit">Send my quote request →</button>
         <p class="form-msg" role="status"></p>
         <p class="quote-fallback small" style="display:none">That didn't send — please <a href="mailto:hello@homewatt.tech?subject=Solar%20quote%20request%20—%20Goole&amp;body=Hi%2C%20I%27d%20like%20a%20solar%20quote%20for%20my%20home%20in%20Goole%2C%20East Riding of Yorkshire.%0A%0ARoof%20type%3A%20%0AMonthly%20electricity%20bill%20(approx)%3A%20%0AInterested%20in%20battery%3A%20Yes%20%2F%20No%0A%0AName%3A%20%0APhone%3A%20">email us instead →</a></p>
-        <p class="small">Your details go only to HomeWatt and the installer quoting for you. We never sell your data.</p>
+        <p class="small">Shared only with up to 3 local MCS-certified installers for your quotes. No spam, no obligation. By sending this, you agree HomeWatt can share your details with up to 3 MCS-certified installers so they can quote for you. We never sell your data, and you can ask us to delete your details at any time — see our <a href="/privacy/">privacy policy</a>.</p>
       </form>
     </section>
 
     
+    <div class="vat-box">
+      <h3>Tell me if solar prices change in Goole</h3>
+      <p>One email if the typical cost in Goole moves — no regular newsletter, no spam.</p>
+      <form class="mini-form" data-type="alert">
+        <label class="sr-only" for="alert-goole">Email address</label>
+        <input type="email" id="alert-goole" name="email" required placeholder="you@example.com" autocomplete="email">
+        <input type="hidden" name="alert_for" value="Goole">
+        <button class="btn" type="submit">Tell me →</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+      <p class="small">One email, only if prices change. No spam, no obligation.</p>
+    </div>
+
     <h2>Solar panels in nearby towns</h2>
     <ul class="nearby">
       <li><a href="/solar-panels/hull/">Solar panels in Hull</a></li>
       <li><a href="/solar-panels/beverley/">Solar panels in Beverley</a></li>
       <li><a href="/solar-panels/bridlington/">Solar panels in Bridlington</a></li>
-      <li><a href="/solar-panels/leeds/">Solar panels in Leeds</a></li>
-      <li><a href="/solar-panels/bradford/">Solar panels in Bradford</a></li>
-      <li><a href="/solar-panels/wakefield/">Solar panels in Wakefield</a></li>  
     </ul>
-    <p>See all towns: <a href="/solar-panels/">Solar panels by town →</a> ·
-      <a href="/solar-panels/yorkshire-and-the-humber/">Yorkshire and the Humber solar costs →</a></p>
+    <p>See all towns: <a href="/solar-panels/">Solar panels by town →</a> · <a href="/solar-panels/yorkshire-and-the-humber/">Yorkshire and the Humber solar costs →</a></p>
 
     
     <h2>Solar panels in Goole — FAQs</h2>
@@ -181,6 +212,8 @@
       <dt>Is a battery worth adding with solar panels in Goole?</dt>
       <dd>A battery (£2,500–£5,000 estimate) helps evening use but pays back slower than panels alone. It suits homes with high evening usage.</dd>
     </dl>
+    <h2>Guides worth reading before you buy</h2>
+    <p><a href="/guides/solar-panel-cost-uk/">Solar panel costs in the UK, by size</a> · <a href="/guides/solar-payback-period-uk/">Solar payback, honestly</a> · <a href="/guides/solar-battery-worth-it/">Is a battery worth it?</a> · <a href="/guides/best-export-tariffs-seg/">Best export tariffs (SEG)</a></p>
   </main>
 </div>
 </div></main>
@@ -206,15 +239,19 @@
 <li><a href="/solar-panels/glasgow/">Solar panels in Glasgow</a></li>
 </ul></div>
 <div><h3>HomeWatt</h3><ul>
-<li><a href="/#guides">Guides</a></li>
+<li><a href="/guides/">Guides</a></li>
 <li><a href="/#faq">Questions</a></li>
-<li></li>
-<li><a href="mailto:hello@homewatt.tech?subject=HomeWatt">Contact</a></li>
+<li><a href="/about/">About HomeWatt</a></li>
+<li><a href="/contact/">Contact</a></li>
+<li><a href="/privacy/">Privacy policy</a></li>
+<li><a href="/terms/">Terms</a></li>
 </ul></div>
 </nav>
 <div class="foot-base"><span>© 2026 HomeWatt · Solar · Battery · Heat pumps · EV chargers</span><span>Made for UK homeowners researching before they buy.</span></div>
 <p class="disclaimer">Estimates only — not financial advice. Calculator assumptions: electricity at 24p/kWh, export at 12p/kWh, self-use of 50% without a battery and 70% with one, regional generation of 780–1,020 kWh per kW per year before roof-direction adjustment. Actual quotes, generation and savings vary by property, tariff and usage.</p>
 </div></footer>
 <script src="/quote.js" defer></script>
+<script src="/tools.js" defer></script>
+<div class="sticky-cta" id="stickyCta" hidden><span class="sticky-text">Get 3 local solar quotes — free</span><button type="button" class="btn" id="stickyCtaBtn">Get my 3 quotes →</button><button type="button" class="sticky-x" id="stickyCtaX" aria-label="Dismiss">×</button></div>
 </body>
 </html>

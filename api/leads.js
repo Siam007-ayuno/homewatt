@@ -51,7 +51,7 @@ module.exports = async (req, res) => {
     const pool = new Pool({ connectionString: url, ssl: { rejectUnauthorized: false }, max: 1 });
     try {
       const r = await pool.query(
-        "SELECT id, created_at, name, email, phone, postcode, town, system_size, battery, monthly_bill, est_cost, est_saving, message, source_url, status FROM leads ORDER BY created_at DESC LIMIT 100"
+        "SELECT id, created_at, name, email, phone, postcode, town, system_size, battery, monthly_bill, est_cost, est_saving, message, source_url, status, type FROM leads ORDER BY created_at DESC LIMIT 100"
       );
       return res.status(200).json({ ok: true, db: true, source: "postgres", leads: r.rows });
     } catch (e) {
@@ -74,6 +74,7 @@ module.exports = async (req, res) => {
           const lead = JSON.parse(text);
           leads.push({
             id: b.pathname, created_at: lead.created_at || b.uploadedAt,
+            type: lead.type || "quote",
             name: lead.name, email: lead.email, phone: lead.phone,
             postcode: lead.postcode, town: lead.town, system_size: lead.system_size,
             battery: lead.battery, monthly_bill: lead.monthly_bill,

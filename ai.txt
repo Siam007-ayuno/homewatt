@@ -1,0 +1,3 @@
+HomeWatt is an independent UK home-energy cost guide (solar, battery, heat pump, EV charger).
+Full machine-readable snapshot: https://homewatt.tech/llms.txt
+All figures are estimates, checked December 2026. Sources: DESNZ, Energy Saving Trust, MCS, GOV.UK, Ofgem.

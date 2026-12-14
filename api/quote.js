@@ -51,16 +51,17 @@ async function saveToDb(lead) {
     created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
     name TEXT NOT NULL, email TEXT, phone TEXT,
     postcode TEXT, town TEXT, system_size TEXT, battery BOOLEAN,
+    type TEXT NOT NULL DEFAULT 'quote',
     monthly_bill INTEGER, est_cost TEXT, est_saving TEXT,
     message TEXT, source_url TEXT, user_agent TEXT, ip TEXT,
     status TEXT NOT NULL DEFAULT 'new'
   )`);
   const r = await db.query(
-    `INSERT INTO leads (name,email,phone,postcode,town,system_size,battery,monthly_bill,est_cost,est_saving,message,source_url,user_agent,ip)
-     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14) RETURNING id`,
+    `INSERT INTO leads (name,email,phone,postcode,town,system_size,battery,monthly_bill,est_cost,est_saving,message,source_url,user_agent,ip,type)
+     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15) RETURNING id`,
     [lead.name, lead.email, lead.phone, lead.postcode, lead.town, lead.system_size,
      lead.battery, lead.monthly_bill, lead.est_cost, lead.est_saving, lead.message,
-     lead.source_url, lead.user_agent, lead.ip]
+     lead.source_url, lead.user_agent, lead.ip, lead.type]
   );
   return { saved: true, id: r.rows[0].id };
 }
@@ -94,7 +95,7 @@ async function emailLead(lead) {
     est_saving: lead.est_saving || "",
     message: lead.message || "",
     source_url: lead.source_url || "",
-    _subject: `HomeWatt quote request — ${lead.town || lead.postcode || "UK"}`,
+    _subject: `HomeWatt ${lead.type} — ${lead.town || lead.postcode || "UK"}`,
     _template: "table",
   });
   const res = await fetch(FORMSUBMIT_URL, {
@@ -135,6 +136,7 @@ module.exports = async (req, res) => {
   if (body.website) return res.status(200).json({ ok: true });
 
   const lead = {
+    type: ["quote", "estimate", "alert", "quiz"].includes(body.type) ? body.type : "quote",
     name: clean(body.name, 60),
     email: clean(body.email, 120),
     phone: clean(body.phone, 30),
@@ -152,11 +154,18 @@ module.exports = async (req, res) => {
     user_agent: clean(req.headers["user-agent"], 200),
     ip,
   };
-  if (lead.name.length < 2) {
-    return res.status(400).json({ ok: false, error: "Please tell us your name." });
-  }
-  if (!lead.email && !lead.phone) {
-    return res.status(400).json({ ok: false, error: "Please give an email or phone number so the installer can reach you." });
+  if (lead.type === "estimate" || lead.type === "alert") {
+    // One-field captures: no name needed, but a valid email is required.
+    if (!lead.email) {
+      return res.status(400).json({ ok: false, error: "Please give an email address." });
+    }
+  } else {
+    if (lead.name.length < 2) {
+      return res.status(400).json({ ok: false, error: "Please tell us your name." });
+    }
+    if (!lead.email && !lead.phone) {
+      return res.status(400).json({ ok: false, error: "Please give an email or phone number so the installer can reach you." });
+    }
   }
   if (lead.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) {
     return res.status(400).json({ ok: false, error: "That email address doesn't look right." });
