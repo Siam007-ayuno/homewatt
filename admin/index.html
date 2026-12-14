@@ -29,7 +29,7 @@ td small{color:#4c5f57;display:block}
 <div class="wrap">
   <div class="card">
     <h1>HomeWatt leads</h1>
-    <p>Newest quote requests first. Leads are stored in the database once it is connected; until then they arrive by email.</p>
+    <p>Newest quote requests first. Leads are stored as soon as they arrive — in the database once it is connected, otherwise in the private lead store.</p>
     <div id="login">
       <input type="password" id="pw" placeholder="Admin password" autocomplete="current-password">
       <button id="loginBtn" type="button">Show leads</button>
@@ -44,6 +44,15 @@ td small{color:#4c5f57;display:block}
       <tbody id="rows"></tbody>
     </table>
   </div>
+  <div class="card" id="installers" style="display:none">
+    <h2 style="font-size:18px;margin:0 0 4px">Installer sign-ups</h2>
+    <p>From the unlinked /for-installers/ page. Contact each one yourself to explain the terms (pay per lead, no subscription, pause anytime).</p>
+    <p id="instnote"></p>
+    <table>
+      <thead><tr><th>Date</th><th>Company</th><th>Contact</th><th>Areas covered</th><th>Services</th><th></th></tr></thead>
+      <tbody id="instrows"></tbody>
+    </table>
+  </div>
 </div>
 <script>
 (function () {
@@ -52,6 +61,8 @@ td small{color:#4c5f57;display:block}
   var msgEl = document.getElementById("msg");
   var leadsEl = document.getElementById("leads");
   var rowsEl = document.getElementById("rows");
+  var instEl = document.getElementById("installers");
+  var instRowsEl = document.getElementById("instrows");
   var loginBtn = document.getElementById("loginBtn");
   var logoutBtn = document.getElementById("logoutBtn");
   function setMsg(t, err) { msgEl.textContent = t; msgEl.className = err ? "err" : ""; }
@@ -98,8 +109,52 @@ td small{color:#4c5f57;display:block}
           tr.appendChild(td);
           rowsEl.appendChild(tr);
         }
+        loadInstallers(pw);
       })
       .catch(function () { setMsg("Could not reach the server.", true); });
+  }
+  function loadInstallers(pw) {
+    fetch("/api/installers", { headers: { "x-admin-password": pw } })
+      .then(function (r) { return r.json().then(function (j) { return { status: r.status, body: j }; }); })
+      .then(function (res) {
+        if (res.status !== 200 || !res.body.ok) return;
+        instEl.style.display = "block";
+        document.getElementById("instnote").textContent = res.body.db
+          ? res.body.signups.length + " sign-up(s) in the database."
+          : (res.body.note || "Database not connected yet.");
+        instRowsEl.innerHTML = "";
+        res.body.signups.forEach(function (s) {
+          var tr = document.createElement("tr");
+          tr.appendChild(cell(s.created_at ? new Date(s.created_at).toLocaleString("en-GB") : "—"));
+          tr.appendChild(cell(s.company));
+          tr.appendChild(cell(s.contact_name || "—", (s.email || "") + (s.phone ? " · " + s.phone : "")));
+          tr.appendChild(cell(s.areas || "—"));
+          tr.appendChild(cell((s.services || []).join(", ") || "—"));
+          var delTd = document.createElement("td");
+          var delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.className = "ghost";
+          delBtn.textContent = "Delete";
+          delBtn.addEventListener("click", function () {
+            if (!window.confirm("Delete this sign-up?")) return;
+            fetch("/api/installers?id=" + encodeURIComponent(s.id), {
+              method: "DELETE", headers: { "x-admin-password": pw }
+            }).then(function () { loadInstallers(pw); });
+          });
+          delTd.appendChild(delBtn);
+          tr.appendChild(delTd);
+          instRowsEl.appendChild(tr);
+        });
+        if (!res.body.signups.length) {
+          var tr = document.createElement("tr");
+          var td = document.createElement("td");
+          td.colSpan = 6;
+          td.textContent = "No installer sign-ups yet.";
+          tr.appendChild(td);
+          instRowsEl.appendChild(tr);
+        }
+      })
+      .catch(function () { /* installers list is secondary; leads already shown */ });
   }
   loginBtn.addEventListener("click", function () {
     var pw = pwEl.value;

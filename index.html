@@ -30,7 +30,7 @@
 "@context":"https://schema.org",
 "@graph":[
 {"@type":"WebSite","@id":"https://homewatt.tech/#website","url":"https://homewatt.tech/","name":"HomeWatt","inLanguage":"en-GB","description":"UK solar panel, battery, heat pump and EV charger costs by town, with a free savings calculator and honest guides."},
-{"@type":"Organization","@id":"https://homewatt.tech/#org","name":"HomeWatt","url":"https://homewatt.tech/","email":"hello@obsidianhq.studio"},
+{"@type":"Organization","@id":"https://homewatt.tech/#org","name":"HomeWatt","url":"https://homewatt.tech/","email":"hello@homewatt.tech"},
 {"@type":"WebPage","@id":"https://homewatt.tech/#webpage","url":"https://homewatt.tech/","name":"Solar Panel Costs by Town in the UK | HomeWatt Calculator & Guides","isPartOf":{"@id":"https://homewatt.tech/#website"},"about":{"@id":"https://homewatt.tech/#org"},"inLanguage":"en-GB"},
 {"@type":"FAQPage","@id":"https://homewatt.tech/#faq","mainEntity":[
 {"@type":"Question","name":"How much do solar panels cost in the UK?","acceptedAnswer":{"@type":"Answer","text":"For a typical family home, a 4–5kW system (10–12 panels) usually lands between £6,500 and £9,000 installed, depending on region, roof and scaffolding. Adding a battery adds roughly £3,500–£5,000."}},
@@ -306,7 +306,7 @@ html{scroll-behavior:auto}
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="HomeWatt — home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span><span class="logo-word">Home<em>Watt</em></span></a>
-<nav aria-label="Main"><a href="#calculator">Solar calculator</a><a href="#tech">Solar &amp; more</a><a href="#towns">Costs by town</a><a href="#guides">Guides</a><a href="#installers">For installers</a></nav>
+<nav aria-label="Main"><a href="#calculator">Solar calculator</a><a href="#tech">Solar &amp; more</a><a href="#towns">Costs by town</a><a href="#guides">Guides</a></nav>
 <a class="btn small" href="#calculator">Estimate my savings</a>
 </div></header>
 <main id="top">
@@ -410,19 +410,8 @@ html{scroll-behavior:auto}
 <a class="guide" href="#faq-planning"><span class="n">05</span><span><h3>Planning permission and listed buildings</h3><p>Most rooftop solar is permitted development. Conservation areas, listed buildings and flats are the exceptions — here's how to check yours.</p></span><span class="arrow" aria-hidden="true">→</span></a>
 </div></div></section>
 
-<section class="installers" id="installers" aria-labelledby="installers-heading"><div class="wrap">
-<div class="sec-head"><div><p class="sec-index"><span class="no">No. 06</span> For installers</p><h2 class="big" id="installers-heading">Buy solar leads, <span class="it">not subscriptions.</span></h2></div>
-<p class="sub">Homeowners come to HomeWatt to research costs before they buy. When they're ready for quotes, we pass their enquiry to a small number of local installers — pay per lead, pause anytime, no monthly contract.</p></div>
-<div class="inst-grid">
-<div class="inst"><h3>Pay per lead</h3><p>One flat price per qualified enquiry in your area. No subscription, no retainer, no lock-in.</p></div>
-<div class="inst"><h3>Researched homeowners</h3><p>Our leads have already seen cost ranges and payback maths — they ask better questions and waste less of your time.</p></div>
-<div class="inst"><h3>Your towns only</h3><p>Choose the postcodes you cover. If we have no leads there, you pay nothing.</p></div>
-</div>
-<a class="btn dark" href="mailto:hello@obsidianhq.studio?subject=HomeWatt%20installer%20leads&body=Hi%2C%20we%20install%20solar%20%2F%20home%20energy%20and%20want%20leads.%0A%0ACompany%3A%0ATowns%20%2F%20postcodes%20covered%3A%0A">Get installer leads →</a>
-</div></section>
-
 <section id="faq" aria-labelledby="faq-heading"><div class="wrap">
-<div class="sec-head"><div><p class="sec-index"><span class="no">No. 07</span> Questions</p><h2 class="big" id="faq-heading">Straight <span class="it">answers.</span></h2></div>
+<div class="sec-head"><div><p class="sec-index"><span class="no">No. 06</span> Questions</p><h2 class="big" id="faq-heading">Straight <span class="it">answers.</span></h2></div>
 <p class="sub">The short versions. Anything we can't verify, we say so — that's the whole point of HomeWatt.</p></div>
 <div class="faq">
 <details id="faq-cost"><summary>How much do solar panels cost in the UK?</summary><p>For a typical family home, a 4–5kW system (10–12 panels) usually lands between £6,500 and £9,000 installed, depending on region, roof and scaffolding. Adding a battery adds roughly £3,500–£5,000. Our <a href="#towns">solar costs by town</a> table shows how location moves the price — and any quote far outside the range deserves hard questions.</p></details>
@@ -434,7 +423,7 @@ html{scroll-behavior:auto}
 </div></div></section>
 
 <section class="quote-sec" id="quote" aria-labelledby="quote-heading"><div class="wrap">
-<div class="sec-head"><div><p class="sec-index"><span class="no">No. 08</span> Get quotes</p><h2 class="big" id="quote-heading">Get local quotes, <span class="it">free.</span></h2></div>
+<div class="sec-head"><div><p class="sec-index"><span class="no">No. 07</span> Get quotes</p><h2 class="big" id="quote-heading">Get local quotes, <span class="it">free.</span></h2></div>
 <p class="sub">Tell us a little about your home — we pass your enquiry to a small number of local MCS-certified installers. No spam, no obligation, no subscription.</p></div>
 <form class="quote-form" id="quoteForm" novalidate>
 <div class="qf-grid">
@@ -453,7 +442,7 @@ html{scroll-behavior:auto}
 <input type="hidden" name="est_saving" id="qf-est-saving" value="">
 <button class="btn" type="submit">Send my quote request →</button>
 <p class="form-msg" role="status"></p>
-<p class="quote-fallback small" style="display:none">That didn't send — please <a id="qf-mailto" href="mailto:hello@obsidianhq.studio?subject=Solar%20quote%20request">email us instead →</a></p>
+<p class="quote-fallback small" style="display:none">That didn't send — please <a id="qf-mailto" href="mailto:hello@homewatt.tech?subject=Solar%20quote%20request">email us instead →</a></p>
 <p class="small">Your details go only to HomeWatt and the installer quoting for you. We never sell your data.</p>
 </form>
 </div></section>
@@ -484,8 +473,8 @@ html{scroll-behavior:auto}
 <div><h3>HomeWatt</h3><ul>
 <li><a href="#guides">Guides</a></li>
 <li><a href="#faq">Questions</a></li>
-<li><a href="#installers">For installers</a></li>
-<li><a href="mailto:hello@obsidianhq.studio?subject=HomeWatt">Contact</a></li>
+<li></li>
+<li><a href="mailto:hello@homewatt.tech?subject=HomeWatt">Contact</a></li>
 </ul></div>
 </nav>
 <div class="foot-base"><span>© 2026 HomeWatt · Solar · Battery · Heat pumps · EV chargers</span><span>Made for UK homeowners researching before they buy.</span></div>
@@ -537,7 +526,7 @@ var saving=generation*selfUse*PRICE_KWH+generation*(1-selfUse)*EXPORT_KWH;
 saving=Math.min(saving,bill*12*0.95+generation*0.05);
 var payback=costMid/saving,postcode=postcodeEl.value.trim();
 var mailBody="Hi, I'd like local solar quotes.\n\nPostcode: "+(postcode||"(not given)")+"\nMonthly bill: £"+bill+"\nRegion: "+region.label+"\nSuggested system: "+kw.toFixed(1)+"kW ("+panels+" panels)"+(battery?" with battery":"")+"\nHomeWatt estimate: "+moneyRange(costMid)+" installed, saving about "+money(saving)+"/year\n";
-var mail="mailto:hello@obsidianhq.studio?subject="+encodeURIComponent("Solar quotes"+(postcode?" — "+postcode:""))+"&body="+encodeURIComponent(mailBody);
+var mail="mailto:hello@homewatt.tech?subject="+encodeURIComponent("Solar quotes"+(postcode?" — "+postcode:""))+"&body="+encodeURIComponent(mailBody);
 resultEl.innerHTML='<p class="result-label">Your estimate</p><div class="big-num">'+moneyRange(costMid)+'</div>'
 +'<p class="result-sub">for a <strong>'+kw.toFixed(1)+'kW system ('+panels+' panels)</strong>'+(battery?' with battery':'')+' in the '+region.label+'</p>'
 +'<div class="chart">'+chartSVG(costMid,saving)+'<div class="chart-cap"><span>Year 0</span><span>Cumulative saving, 25 years</span><span>Year 25</span></div></div>'

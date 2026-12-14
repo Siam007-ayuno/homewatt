@@ -1,14 +1,20 @@
 // POST /api/quote — HomeWatt lead capture.
 //
-// Storage: Neon Postgres when DATABASE_URL is set (table `leads`, created on
-// first use). Email: every lead is ALSO forwarded to hello@obsidianhq.studio
-// via FormSubmit (no key needed) so no lead is lost while the DB is being
-// set up. If the DB is not configured and the email fails, we return 502 and
-// the form shows its mailto fallback.
+// Stores, in order (a lead is safe as soon as ANY store succeeds):
+//   1. Neon Postgres when DATABASE_URL is set (table `leads`).
+//   2. Vercel Blob (private store "homewatt-leads", token BLOB_READ_WRITE_TOKEN
+//      — auto-set when the store was connected to this project). Each lead is
+//      one private JSON file under leads/. This is the live store today.
+//   3. Email copy to hello@homewatt.tech via FormSubmit (no key needed).
+//      NOTE: FormSubmit currently answers 403 from serverless — it needs a
+//      one-time activation (submit once from a browser) or it may be blocking
+//      datacenter IPs. The email leg is a notification only; leads are safe
+//      in Blob even while it fails.
 // Spam: honeypot field "website" (must stay empty) + 5 requests per IP per
 // 10 minutes. No fake data is ever stored.
-const FORMSUBMIT_URL = "https://formsubmit.co/ajax/hello@obsidianhq.studio";
-const NOTIFY_EMAIL = "hello@obsidianhq.studio";
+const FORMSUBMIT_URL = "https://formsubmit.co/ajax/hello@homewatt.tech";
+const NOTIFY_EMAIL = "hello@homewatt.tech";
+const crypto = require("crypto");
 
 const RATE = new Map(); // ip -> [timestamps]
 function rateLimited(ip) {
@@ -59,6 +65,21 @@ async function saveToDb(lead) {
   return { saved: true, id: r.rows[0].id };
 }
 
+async function saveToBlob(lead) {
+  if (!process.env.BLOB_READ_WRITE_TOKEN) {
+    return { saved: false, reason: "no BLOB_READ_WRITE_TOKEN" };
+  }
+  // eslint-disable-next-line global-require
+  const { put } = require("@vercel/blob");
+  const key = `leads/${new Date().toISOString().replace(/[:.]/g, "-")}-`
+    + crypto.randomBytes(6).toString("hex") + ".json";
+  const blob = await put(key, JSON.stringify({ ...lead, created_at: new Date().toISOString() }), {
+    access: "private",
+    contentType: "application/json",
+  });
+  return { saved: true, pathname: blob.pathname };
+}
+
 async function emailLead(lead) {
   const params = new URLSearchParams({
     name: lead.name,
@@ -83,7 +104,8 @@ async function emailLead(lead) {
   });
   const json = await res.json().catch(() => ({}));
   if (!res.ok || json.success !== "true") {
-    throw new Error("FormSubmit: " + (json.message || ("HTTP " + res.status)));
+    const detail = json.message || json.error || ("HTTP " + res.status);
+    throw new Error("FormSubmit: " + detail);
   }
   return true;
 }
@@ -150,13 +172,17 @@ module.exports = async (req, res) => {
   let dbError = null;
   try { db = await saveToDb(lead); }
   catch (e) { dbError = String((e && e.message) || e); }
+  let blob = { saved: false, reason: "no BLOB_READ_WRITE_TOKEN" };
+  let blobError = null;
+  try { blob = await saveToBlob(lead); }
+  catch (e) { blobError = String((e && e.message) || e); }
   let emailed = false;
   let emailError = null;
   try { emailed = await emailLead(lead); }
   catch (e) { emailError = String((e && e.message) || e); }
 
-  if (!db.saved && !emailed) {
-    console.error("quote: both stores failed", { dbError, emailError });
+  if (!db.saved && !blob.saved && !emailed) {
+    console.error("quote: all stores failed", { dbError, blobError, emailError });
     return res.status(502).json({
       ok: false,
       error: "We couldn't save your request just now. Please email us instead.",
@@ -164,9 +190,9 @@ module.exports = async (req, res) => {
   }
   return res.status(200).json({
     ok: true,
-    stored: db.saved,
+    stored: db.saved || blob.saved,
     emailed,
-    id: db.id || null,
-    db_note: db.saved ? undefined : "database not connected — lead emailed only",
+    id: db.id || blob.pathname || null,
+    db_note: db.saved ? undefined : (blob.saved ? "saved to lead store (database not connected yet)" : "database not connected — lead emailed only"),
   });
 };
