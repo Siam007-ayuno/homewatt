@@ -1,1 +1,1 @@
-{"dependencies":{"pg":"^8.13.1"},"description":"HomeWatt — UK home-energy lead-gen site (static pages + lead-capture API)","name":"homewatt","private":true,"version":"1.0.0"}
+{"dependencies":{"@vercel/analytics":"^2.0.1","pg":"^8.13.1"},"description":"HomeWatt — UK home-energy lead-gen site (static pages + lead-capture API)","name":"homewatt","private":true,"version":"1.0.0"}
