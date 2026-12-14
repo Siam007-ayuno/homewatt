@@ -133,10 +133,26 @@
       <h2>Get solar quotes in Greenock</h2>
       <p>Tell us your roof and usage — we will put you in touch with local MCS-certified
         installers for a no-obligation quote. No spam, no obligation.</p>
-      
-      <p><a class="button"
-        href="mailto:hello@obsidianhq.studio?subject=Solar%20quote%20request%20—%20Greenock&amp;body=Hi%2C%20I%27d%20like%20a%20solar%20quote%20for%20my%20home%20in%20Greenock%2C%20Inverclyde.%0A%0ARoof%20type%3A%20%0AMonthly%20electricity%20bill%20(approx)%3A%20%0AInterested%20in%20battery%3A%20Yes%20%2F%20No%0A%0AName%3A%20%0APhone%3A%20">Get my free quotes →</a></p>
-      <p class="small">Your details go only to HomeWatt and the installer quoting for you. We never sell your data.</p>
+      <form class="quote-form" novalidate>
+        <div class="qf-grid">
+          <label>Your name <input name="name" required autocomplete="name" placeholder="Jane Smith"></label>
+          <label>Email <input name="email" type="email" autocomplete="email" placeholder="jane@example.com"></label>
+          <label>Phone <input name="phone" type="tel" autocomplete="tel" placeholder="07123 456789"></label>
+          <label>Postcode <input name="postcode" autocomplete="postal-code" placeholder="e.g. LS1 4DY"></label>
+          <label>System size <select name="system_size"><option value="3">3 kWp — small home</option><option value="4" selected>4 kWp — typical 3-bed</option><option value="6">6 kWp — larger home</option><option value="other">Not sure yet</option></select></label>
+          <label class="check"><input type="checkbox" name="battery" value="yes"> Add battery storage</label>
+          <label class="full">Anything else? <textarea name="message" rows="3" placeholder="Roof type, shading, when you'd like it installed…"></textarea></label>
+        </div>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="town" value="Greenock">
+        <input type="hidden" name="source_url" value="">
+        <input type="hidden" name="est_cost" value="£5,400 – £7,350">
+        <input type="hidden" name="est_saving" value="£400–£600/year">
+        <button class="btn" type="submit">Send my quote request →</button>
+        <p class="form-msg" role="status"></p>
+        <p class="quote-fallback small" style="display:none">That didn't send — please <a href="mailto:hello@obsidianhq.studio?subject=Solar%20quote%20request%20—%20Greenock&amp;body=Hi%2C%20I%27d%20like%20a%20solar%20quote%20for%20my%20home%20in%20Greenock%2C%20Inverclyde.%0A%0ARoof%20type%3A%20%0AMonthly%20electricity%20bill%20(approx)%3A%20%0AInterested%20in%20battery%3A%20Yes%20%2F%20No%0A%0AName%3A%20%0APhone%3A%20">email us instead →</a></p>
+        <p class="small">Your details go only to HomeWatt and the installer quoting for you. We never sell your data.</p>
+      </form>
     </section>
 
     
@@ -198,5 +214,6 @@
 <div class="foot-base"><span>© 2026 HomeWatt · Solar · Battery · Heat pumps · EV chargers</span><span>Made for UK homeowners researching before they buy.</span></div>
 <p class="disclaimer">Estimates only — not financial advice. Calculator assumptions: electricity at 24p/kWh, export at 12p/kWh, self-use of 50% without a battery and 70% with one, regional generation of 780–1,020 kWh per kW per year before roof-direction adjustment. Actual quotes, generation and savings vary by property, tariff and usage.</p>
 </div></footer>
+<script src="/quote.js" defer></script>
 </body>
 </html>

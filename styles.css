@@ -238,3 +238,20 @@ html{scroll-behavior:auto}
 .hero-copy>*{animation:none}
 .tech-media img,.btn,.nav nav a::after,.guide .arrow{transition:none}
 }
+
+/* Quote form (shared with town pages via styles.css) */
+.quote-sec{padding:76px 0 84px}
+.quote-form{margin-top:28px;border:1px solid var(--line);border-radius:18px;padding:30px;background:#fff}
+.qf-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.qf-grid label{display:block;font-size:.82rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.qf-grid label input,.qf-grid label select,.qf-grid label textarea{width:100%;margin-top:8px;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.95rem;letter-spacing:0;text-transform:none;font-weight:500;color:var(--ink);background:#fff}
+.qf-grid label.full{grid-column:1/-1}
+.qf-grid label.check{display:flex;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:600;color:var(--ink);padding-top:30px}
+.qf-grid label.check input{width:auto;margin:0;accent-color:var(--ink)}
+.qf-grid .hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.quote-form .btn{margin-top:22px}
+.form-msg{margin:16px 0 0;font-weight:600}
+.form-msg.ok{color:#0a6b3f}
+.form-msg.err{color:#a11}
+.quote-fallback{margin-top:12px}
+@media(max-width:640px){.qf-grid{grid-template-columns:1fr}.quote-form{padding:22px 18px}}

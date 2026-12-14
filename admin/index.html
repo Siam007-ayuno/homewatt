@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Leads — HomeWatt Admin</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0a1f17;color:#0a1f17;margin:0;padding:0}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 18px}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:18px}
+h1{font-size:24px;margin:0 0 4px}
+p{color:#4c5f57;margin:6px 0}
+input,button{font:inherit}
+input[type=password]{padding:11px 12px;border:1px solid #c8d4cd;border-radius:9px;width:min(320px,100%)}
+button{padding:11px 18px;border-radius:999px;border:1px solid #0a1f17;background:#0a1f17;color:#fff;font-weight:700;cursor:pointer}
+button.ghost{background:#fff;color:#0a1f17}
+#msg{font-weight:600;margin:10px 0 0}
+#msg.err{color:#a11}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 8px;border-bottom:1px solid #e3e9e5;text-align:left;vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#4c5f57}
+td small{color:#4c5f57;display:block}
+#leads{overflow-x:auto}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#e8f3ec;font-size:12px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>HomeWatt leads</h1>
+    <p>Newest quote requests first. Leads are stored in the database once it is connected; until then they arrive by email.</p>
+    <div id="login">
+      <input type="password" id="pw" placeholder="Admin password" autocomplete="current-password">
+      <button id="loginBtn" type="button">Show leads</button>
+      <button id="logoutBtn" class="ghost" type="button" style="display:none">Log out</button>
+      <p id="msg" role="status"></p>
+    </div>
+  </div>
+  <div class="card" id="leads" style="display:none">
+    <p id="dbnote"></p>
+    <table>
+      <thead><tr><th>Date</th><th>Name</th><th>Contact</th><th>Place</th><th>System</th><th>Estimate</th><th>Message</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</div>
+<script>
+(function () {
+  "use strict";
+  var pwEl = document.getElementById("pw");
+  var msgEl = document.getElementById("msg");
+  var leadsEl = document.getElementById("leads");
+  var rowsEl = document.getElementById("rows");
+  var loginBtn = document.getElementById("loginBtn");
+  var logoutBtn = document.getElementById("logoutBtn");
+  function setMsg(t, err) { msgEl.textContent = t; msgEl.className = err ? "err" : ""; }
+  function cell(text, sub) {
+    var td = document.createElement("td");
+    td.textContent = text || "—";
+    if (sub) { var s = document.createElement("small"); s.textContent = sub; td.appendChild(s); }
+    return td;
+  }
+  function load(pw) {
+    setMsg("Loading…");
+    fetch("/api/leads", { headers: { "x-admin-password": pw } })
+      .then(function (r) { return r.json().then(function (j) { return { status: r.status, body: j }; }); })
+      .then(function (res) {
+        if (res.status !== 200 || !res.body.ok) {
+          setMsg((res.body && res.body.error) || "Could not load leads.", true);
+          return;
+        }
+        setMsg("");
+        leadsEl.style.display = "block";
+        loginBtn.style.display = "none";
+        logoutBtn.style.display = "inline-block";
+        pwEl.style.display = "none";
+        document.getElementById("dbnote").textContent = res.body.db
+          ? res.body.leads.length + " lead(s) in the database."
+          : (res.body.note || "Database not connected yet.");
+        rowsEl.innerHTML = "";
+        res.body.leads.forEach(function (l) {
+          var tr = document.createElement("tr");
+          tr.appendChild(cell(l.created_at ? new Date(l.created_at).toLocaleString("en-GB") : "—"));
+          tr.appendChild(cell(l.name));
+          tr.appendChild(cell(l.email || "—", l.phone || ""));
+          tr.appendChild(cell(l.town || "—", l.postcode || ""));
+          tr.appendChild(cell((l.system_size ? l.system_size + " kWp" : "—"), l.battery ? "Battery: yes" : ""));
+          tr.appendChild(cell(l.est_cost || "—", l.est_saving ? ("Saving " + l.est_saving) : ""));
+          tr.appendChild(cell(l.message || ""));
+          rowsEl.appendChild(tr);
+        });
+        if (!res.body.leads.length) {
+          var tr = document.createElement("tr");
+          var td = document.createElement("td");
+          td.colSpan = 7;
+          td.textContent = "No leads yet.";
+          tr.appendChild(td);
+          rowsEl.appendChild(tr);
+        }
+      })
+      .catch(function () { setMsg("Could not reach the server.", true); });
+  }
+  loginBtn.addEventListener("click", function () {
+    var pw = pwEl.value;
+    if (!pw) { setMsg("Enter the admin password.", true); return; }
+    sessionStorage.setItem("hw-admin-pw", pw);
+    load(pw);
+  });
+  logoutBtn.addEventListener("click", function () {
+    sessionStorage.removeItem("hw-admin-pw");
+    location.reload();
+  });
+  pwEl.addEventListener("keydown", function (e) { if (e.key === "Enter") loginBtn.click(); });
+  var saved = sessionStorage.getItem("hw-admin-pw");
+  if (saved) load(saved);
+})();
+</script>
+</body>
+</html>

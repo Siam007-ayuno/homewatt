@@ -34,7 +34,7 @@
 {"@type":"WebPage","@id":"https://homewatt.tech/#webpage","url":"https://homewatt.tech/","name":"Solar Panel Costs by Town in the UK | HomeWatt Calculator & Guides","isPartOf":{"@id":"https://homewatt.tech/#website"},"about":{"@id":"https://homewatt.tech/#org"},"inLanguage":"en-GB"},
 {"@type":"FAQPage","@id":"https://homewatt.tech/#faq","mainEntity":[
 {"@type":"Question","name":"How much do solar panels cost in the UK?","acceptedAnswer":{"@type":"Answer","text":"For a typical family home, a 4–5kW system (10–12 panels) usually lands between £6,500 and £9,000 installed, depending on region, roof and scaffolding. Adding a battery adds roughly £3,500–£5,000."}},
-{"@type":"Question","name":"How long until solar pays for itself?","acceptedAnswer":{"@type":"Answer","text":"Most households see payback in 6–10 years through bill savings plus export payments, and panels typically generate for 25 years or more. South-facing roofs, high daytime use and a good export tariff shorten it; heavy shading and low usage stretch it."}},
+{"@type":"Question","name":"How long until solar pays for itself?","acceptedAnswer":{"@type":"Answer","text":"Most households see payback in 10–13 years through bill savings plus export payments, and panels typically generate for 25 years or more. South-facing roofs, high daytime use and a good export tariff shorten it; heavy shading and low usage stretch it."}},
 {"@type":"Question","name":"Is a solar battery worth adding?","acceptedAnswer":{"@type":"Answer","text":"It depends on your routine. If the house is empty all day and busy all evening, a battery stores spare solar for peak hours and can make sense. If someone is home during the day using electricity as it is generated, the battery often never earns its cost back."}},
 {"@type":"Question","name":"What grants can I claim for solar and heat pumps?","acceptedAnswer":{"@type":"Answer","text":"Home solar, batteries and heat pumps currently carry 0% VAT in Great Britain. Air source heat pumps can get a £7,500 Boiler Upgrade Scheme grant in England and Wales, usually deducted from the installer's quote. Some lower-income households qualify for further schemes."}},
 {"@type":"Question","name":"Do I need planning permission for solar panels?","acceptedAnswer":{"@type":"Answer","text":"For most houses in England, Scotland and Wales, rooftop solar is permitted development — no planning application needed, as long as panels do not protrude significantly or sit above the ridge line. Listed buildings, some conservation areas and flats can be exceptions."}},
@@ -284,6 +284,23 @@ html{scroll-behavior:auto}
 .hero-copy>*{animation:none}
 .tech-media img,.btn,.nav nav a::after,.guide .arrow{transition:none}
 }
+
+/* Quote form (shared with town pages via styles.css) */
+.quote-sec{padding:76px 0 84px}
+.quote-form{margin-top:28px;border:1px solid var(--line);border-radius:18px;padding:30px;background:#fff}
+.qf-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.qf-grid label{display:block;font-size:.82rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.qf-grid label input,.qf-grid label select,.qf-grid label textarea{width:100%;margin-top:8px;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.95rem;letter-spacing:0;text-transform:none;font-weight:500;color:var(--ink);background:#fff}
+.qf-grid label.full{grid-column:1/-1}
+.qf-grid label.check{display:flex;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:600;color:var(--ink);padding-top:30px}
+.qf-grid label.check input{width:auto;margin:0;accent-color:var(--ink)}
+.qf-grid .hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.quote-form .btn{margin-top:22px}
+.form-msg{margin:16px 0 0;font-weight:600}
+.form-msg.ok{color:#0a6b3f}
+.form-msg.err{color:#a11}
+.quote-fallback{margin-top:12px}
+@media(max-width:640px){.qf-grid{grid-template-columns:1fr}.quote-form{padding:22px 18px}}
 </style>
 </head>
 <body>
@@ -301,7 +318,7 @@ html{scroll-behavior:auto}
 <div class="hero-cta"><a class="btn" href="#calculator">Calculate my savings →</a><a class="btn ghost" href="#towns">Costs by town</a></div>
 <div class="hero-stats">
 <div class="hstat"><b>£6.5–9<i>k</i></b><span>typical 4–5kW solar, installed</span></div>
-<div class="hstat"><b>6–10<i> yrs</i></b><span>typical payback period</span></div>
+<div class="hstat"><b>10–13<i> yrs</i></b><span>typical payback period</span></div>
 <div class="hstat"><b>25<i>+ yrs</i></b><span>of generation from one roof</span></div>
 </div></div>
 <figure class="hero-media">
@@ -312,7 +329,7 @@ html{scroll-behavior:auto}
 <div class="strip"><div class="wrap strip-row">
 <span><b>0% VAT</b> on home solar in GB</span>
 <span><b>£7,500 grant</b> toward a heat pump</span>
-<span>Payback in <b>6–10 years</b>, honestly</span>
+<span>Payback in <b>10–13 years</b>, honestly</span>
 <span>Costs for <b>your town</b>, not national averages</span>
 </div></div>
 
@@ -389,7 +406,7 @@ html{scroll-behavior:auto}
 <a class="guide" href="#faq-battery"><span class="n">01</span><span><h3>Is a solar battery worth it in 2026?</h3><p>Batteries add £3,500–£5,000. They pay when you're out all day and home all evening — and rarely when you work from home. The maths, by lifestyle.</p></span><span class="arrow" aria-hidden="true">→</span></a>
 <a class="guide" href="#faq-payback"><span class="n">02</span><span><h3>Export tariffs (SEG) explained</h3><p>You get paid for spare electricity you send to the grid. Rates vary wildly between suppliers — choosing well can be worth £200+ a year.</p></span><span class="arrow" aria-hidden="true">→</span></a>
 <a class="guide" href="#faq-grants"><span class="n">03</span><span><h3>0% VAT and grants: what you can actually claim</h3><p>Home solar currently carries 0% VAT in Great Britain, heat pumps can get a £7,500 grant, and some households qualify for more. Eligibility and how to apply.</p></span><span class="arrow" aria-hidden="true">→</span></a>
-<a class="guide" href="#faq-payback"><span class="n">04</span><span><h3>Solar payback periods, honestly</h3><p>Most systems pay for themselves in 6–10 years and generate for 25+. What stretches payback — and the sales claims to ignore.</p></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="guide" href="#faq-payback"><span class="n">04</span><span><h3>Solar payback periods, honestly</h3><p>Most systems pay for themselves in 10–13 years and generate for 25+. What stretches payback — and the sales claims to ignore.</p></span><span class="arrow" aria-hidden="true">→</span></a>
 <a class="guide" href="#faq-planning"><span class="n">05</span><span><h3>Planning permission and listed buildings</h3><p>Most rooftop solar is permitted development. Conservation areas, listed buildings and flats are the exceptions — here's how to check yours.</p></span><span class="arrow" aria-hidden="true">→</span></a>
 </div></div></section>
 
@@ -409,12 +426,38 @@ html{scroll-behavior:auto}
 <p class="sub">The short versions. Anything we can't verify, we say so — that's the whole point of HomeWatt.</p></div>
 <div class="faq">
 <details id="faq-cost"><summary>How much do solar panels cost in the UK?</summary><p>For a typical family home, a 4–5kW system (10–12 panels) usually lands between £6,500 and £9,000 installed, depending on region, roof and scaffolding. Adding a battery adds roughly £3,500–£5,000. Our <a href="#towns">solar costs by town</a> table shows how location moves the price — and any quote far outside the range deserves hard questions.</p></details>
-<details id="faq-payback"><summary>How long until solar pays for itself?</summary><p>Most households see payback in 6–10 years through bill savings plus export payments, and panels typically generate for 25 years or more. South-facing roofs, high daytime use and a good export tariff shorten it; heavy shading and low usage stretch it. The <a href="#calculator">calculator</a> shows its assumptions so you can judge for yourself.</p></details>
+<details id="faq-payback"><summary>How long until solar pays for itself?</summary><p>Most households see payback in 10–13 years through bill savings plus export payments, and panels typically generate for 25 years or more. South-facing roofs, high daytime use and a good export tariff shorten it; heavy shading and low usage stretch it. The <a href="#calculator">calculator</a> shows its assumptions so you can judge for yourself.</p></details>
 <details id="faq-battery"><summary>Is a solar battery worth adding?</summary><p>It depends on your routine. If the house is empty all day and busy all evening, a battery stores your spare solar for peak hours and can make sense. If someone's home during the day using the electricity as it's generated, the battery often never earns its cost back. Run the <a href="#calculator">calculator</a> both ways and compare payback.</p></details>
 <details id="faq-grants"><summary>What grants can I claim?</summary><p>Home solar, batteries and heat pumps currently carry 0% VAT in Great Britain. Air source heat pumps can get a £7,500 Boiler Upgrade Scheme grant in England and Wales, usually deducted from your installer's quote. Some lower-income households qualify for further schemes. Rules change — your installer should confirm eligibility in writing before you sign.</p></details>
 <details id="faq-planning"><summary>Do I need planning permission for solar panels?</summary><p>For most houses in England, Scotland and Wales, rooftop solar is permitted development — no planning application needed, as long as panels don't protrude significantly or sit above the ridge line. Listed buildings, some conservation areas and flats can be exceptions; your installer should confirm before work starts.</p></details>
 <details id="faq-money"><summary>How does HomeWatt make money?</summary><p>When a homeowner asks for local quotes, installers pay us per lead — that's it. There's no subscription for homeowners, and our cost guides and calculator are free. Because we earn the same whichever installer you choose, we have no reason to inflate savings or hide the downsides.</p></details>
 </div></div></section>
+
+<section class="quote-sec" id="quote" aria-labelledby="quote-heading"><div class="wrap">
+<div class="sec-head"><div><p class="sec-index"><span class="no">No. 08</span> Get quotes</p><h2 class="big" id="quote-heading">Get local quotes, <span class="it">free.</span></h2></div>
+<p class="sub">Tell us a little about your home — we pass your enquiry to a small number of local MCS-certified installers. No spam, no obligation, no subscription.</p></div>
+<form class="quote-form" id="quoteForm" novalidate>
+<div class="qf-grid">
+<label>Your name <input name="name" required autocomplete="name" placeholder="Jane Smith"></label>
+<label>Email <input name="email" type="email" autocomplete="email" placeholder="jane@example.com"></label>
+<label>Phone <input name="phone" type="tel" autocomplete="tel" placeholder="07123 456789"></label>
+<label>Postcode <input name="postcode" id="qf-postcode" autocomplete="postal-code" placeholder="e.g. LS1 4DY"></label>
+<label>System size <select name="system_size" id="qf-system"><option value="3">3 kWp — small home</option><option value="4" selected>4 kWp — typical 3-bed</option><option value="6">6 kWp — larger home</option><option value="other">Not sure yet</option></select></label>
+<label class="check"><input type="checkbox" name="battery" id="qf-battery" value="yes"> Add battery storage</label>
+<label class="full">Anything else? <textarea name="message" rows="3" placeholder="Roof type, shading, when you'd like it installed…"></textarea></label>
+</div>
+<input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="town" value="">
+<input type="hidden" name="source_url" value="">
+<input type="hidden" name="est_cost" id="qf-est-cost" value="">
+<input type="hidden" name="est_saving" id="qf-est-saving" value="">
+<button class="btn" type="submit">Send my quote request →</button>
+<p class="form-msg" role="status"></p>
+<p class="quote-fallback small" style="display:none">That didn't send — please <a id="qf-mailto" href="mailto:hello@obsidianhq.studio?subject=Solar%20quote%20request">email us instead →</a></p>
+<p class="small">Your details go only to HomeWatt and the installer quoting for you. We never sell your data.</p>
+</form>
+</div></section>
+
 </main>
 
 <footer><div class="wrap">
@@ -504,9 +547,19 @@ resultEl.innerHTML='<p class="result-label">Your estimate</p><div class="big-num
 +'<div class="stat"><b>'+Math.round(generation).toLocaleString("en-GB")+' <i>kWh</i></b><span>generated per year</span></div>'
 +'<div class="stat"><b>'+money(saving*25-costMid)+'</b><span>net over 25 years, est.</span></div></div>'
 +'<p class="assump">Assumes 24p/kWh electricity, 12p/kWh export, '+(battery?"70":"50")+'% self-use. Estimates only — get three written quotes before deciding.</p>'
-+'<a class="btn" href="'+mail+'">Get local quotes — free →</a>'
++'<button type="button" class="btn" id="quoteCtaBtn">Get local quotes — free →</button>'
 +'<button type="button" class="btn copy" id="copyBtn">Copy my estimate</button>';
 var summary="HomeWatt estimate: "+kw.toFixed(1)+"kW solar ("+panels+" panels)"+(battery?" with battery":"")+" in the "+region.label+" — "+moneyRange(costMid)+" installed, saving about "+money(saving)+"/year, payback ~"+payback.toFixed(1)+" years.";
+var qbtn=document.getElementById("quoteCtaBtn");
+if(qbtn){qbtn.addEventListener("click",function(){
+var qf=document.getElementById("qf-postcode");if(qf)qf.value=postcode;
+var qs=document.getElementById("qf-system");if(qs)qs.value=kw<=3.5?"3":(kw<=5?"4":"6");
+var qb=document.getElementById("qf-battery");if(qb)qb.checked=!!battery;
+var qc=document.getElementById("qf-est-cost");if(qc)qc.value=moneyRange(costMid);
+var qsv=document.getElementById("qf-est-saving");if(qsv)qsv.value=money(saving)+"/year";
+var qm=document.getElementById("qf-mailto");if(qm)qm.href=mail;
+document.getElementById("quote").scrollIntoView({behavior:"smooth"});
+});}
 document.getElementById("copyBtn").addEventListener("click",function(){
 var btn=this,done=function(){btn.textContent="Copied ✓";btn.classList.add("done");setTimeout(function(){btn.textContent="Copy my estimate";btn.classList.remove("done");},2000);};
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(summary).then(done,function(){fallbackCopy(summary);done();});}else{fallbackCopy(summary);done();}
@@ -554,5 +607,6 @@ openFromHash();
 calculate();
 })();
 </script>
+<script src="/quote.js" defer></script>
 </body>
 </html>
