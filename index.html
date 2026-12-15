@@ -44,7 +44,7 @@
 ]
 }
 </script>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=2">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -382,20 +382,20 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
 }
 function fallbackCopy(text){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}document.body.removeChild(ta);}
 var TOWN_DATA=[
-{name:"London",region:"south",slug:"london",low:6150,high:8400,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=70&auto=format&fit=crop"},
-{name:"Brighton",region:"south",slug:"brighton",low:5850,high:7950,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70&auto=format&fit=crop"},
-{name:"Bristol",region:"southwest",slug:"bristol",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&q=70&auto=format&fit=crop"},
-{name:"Exeter",region:"southwest",slug:"exeter",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&q=70&auto=format&fit=crop"},
-{name:"Birmingham",region:"midlands",slug:"birmingham",low:5400,high:7350,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&q=70&auto=format&fit=crop"},
-{name:"Cardiff",region:"midlands",slug:"cardiff",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=70&auto=format&fit=crop"},
-{name:"Nottingham",region:"midlands",slug:"nottingham",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=70&auto=format&fit=crop"},
-{name:"Leicester",region:"midlands",slug:"leicester",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=70&auto=format&fit=crop"},
-{name:"Manchester",region:"north",slug:"manchester",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=70&auto=format&fit=crop"},
-{name:"Leeds",region:"north",slug:"leeds",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=70&auto=format&fit=crop"},
-{name:"Sheffield",region:"north",slug:"sheffield",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=70&auto=format&fit=crop"},
-{name:"Newcastle",region:"north",slug:"newcastle-upon-tyne",low:5150,high:7050,saveLow:450,saveHigh:600,photo:"https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600&q=70&auto=format&fit=crop"},
-{name:"Edinburgh",region:"scotland",slug:"edinburgh",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=600&q=70&auto=format&fit=crop"},
-{name:"Glasgow",region:"scotland",slug:"glasgow",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=600&q=70&auto=format&fit=crop"}
+{name:"London",region:"south",slug:"london",low:6150,high:8400,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=70&auto=format&fit=crop"},
+{name:"Brighton",region:"south",slug:"brighton",low:5850,high:7950,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1655300256335-beef51a914fe?w=600&q=70&auto=format&fit=crop"},
+{name:"Bristol",region:"southwest",slug:"bristol",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70&auto=format&fit=crop"},
+{name:"Exeter",region:"southwest",slug:"exeter",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=600&q=70&auto=format&fit=crop"},
+{name:"Birmingham",region:"midlands",slug:"birmingham",low:5400,high:7350,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?w=600&q=70&auto=format&fit=crop"},
+{name:"Cardiff",region:"midlands",slug:"cardiff",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1723066108565-c97ad671a18c?w=600&q=70&auto=format&fit=crop"},
+{name:"Nottingham",region:"midlands",slug:"nottingham",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=600&q=70&auto=format&fit=crop"},
+{name:"Leicester",region:"midlands",slug:"leicester",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1761158495585-eac721decf1b?w=600&q=70&auto=format&fit=crop"},
+{name:"Manchester",region:"north",slug:"manchester",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1545209463-e2825498edbf?w=600&q=70&auto=format&fit=crop"},
+{name:"Leeds",region:"north",slug:"leeds",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1623696613585-7319e61a5659?w=600&q=70&auto=format&fit=crop"},
+{name:"Sheffield",region:"north",slug:"sheffield",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=600&q=70&auto=format&fit=crop"},
+{name:"Newcastle",region:"north",slug:"newcastle-upon-tyne",low:5150,high:7050,saveLow:450,saveHigh:600,photo:"https://images.unsplash.com/photo-1694327672187-74aa0605314d?w=600&q=70&auto=format&fit=crop"},
+{name:"Edinburgh",region:"scotland",slug:"edinburgh",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70&auto=format&fit=crop"},
+{name:"Glasgow",region:"scotland",slug:"glasgow",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"https://images.unsplash.com/photo-1661930941624-f4b43e3079f1?w=600&q=70&auto=format&fit=crop"}
 ];
 var table=document.getElementById("townTable"),rows=[];
 TOWN_DATA.forEach(function(t){
