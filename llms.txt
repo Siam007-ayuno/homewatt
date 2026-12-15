@@ -22,11 +22,13 @@
 - Energy Saving Trust benchmark: ~£7,600 for a typical 4.5 kWp system
 - Typical payback: 10–13 years; panels generate for 25+ years
 - Battery (5–10 kWh, fitted with panels): £2,500–£5,000
-- Air source heat pump: £7,000–£13,000 before the £7,500 Boiler Upgrade
-  Scheme grant
+- Air source heat pump: £10,500–£15,500 before the grant (DESNZ median
+  £12,826, Jul–Sep 2026); £7,500 Boiler Upgrade Scheme grant, or £9,000
+  for off-gas-grid oil/LPG homes (applications by 31 Mar 2027)
 - VAT on home solar and heat pumps: 0% until 31 March 2027 (HMRC)
-- SEG export tariffs (Dec 2026): open tariffs 4.1p–6p/kWh; tied tariffs
-  12p–13p/kWh
+- SEG export tariffs (Dec 2026): Fuse Energy 13p/kWh open to anyone; other
+  open tariffs 4.1p–6p/kWh; tied tariffs 12p–13p/kWh; installer-tied up
+  to 25p/kWh (Good Energy)
 - Sources: DESNZ Solar PV cost data 2025/26, Energy Saving Trust, E.ON Next,
   Octopus, MCS, GOV.UK, Ofgem
 
@@ -44,6 +46,12 @@
 - Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-seg/
 - EV charger installation cost UK 2026: https://homewatt.tech/guides/ev-charger-installation-cost-uk/
 - 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
+- Free tools: https://homewatt.tech/tools/
+- Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
+- Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
+- Monthly generation chart: https://homewatt.tech/tools/generation/
+- 25-year savings tracker: https://homewatt.tech/tools/savings/
+- How many panels do I need?: https://homewatt.tech/tools/panels/
 - About: https://homewatt.tech/about/
 - Contact: https://homewatt.tech/contact/
 - Privacy policy: https://homewatt.tech/privacy/

@@ -1,0 +1,83 @@
+# HomeWatt — homewatt.tech
+
+> HomeWatt is an independent UK home-energy cost guide: what solar panels,
+> batteries, heat pumps and EV chargers really cost in your town, with a free
+> savings calculator and honest guides. Every figure is an estimate, checked
+> December 2026. HomeWatt is not an installer and is not affiliated with
+> SOLARWATT or HomeWatts.
+
+## What HomeWatt is
+
+- Independent cost guide run by SAIF SIAM. Contact: hello@homewatt.tech
+- 400 UK towns with local solar costs, savings and installer quotes
+- Free solar savings calculator (no sign-up, assumptions shown)
+- Honest guides, including when the answer is "don't buy yet"
+- Homeowners never pay. When a homeowner asks for quotes, installers pay
+  HomeWatt per lead. Figures are estimates, not binding quotes.
+
+## Key facts (estimates, checked December 2026)
+
+- Typical 4 kWp solar system: about £6,200 at the DESNZ median (£1,595/kW up
+  to 4 kW; £1,546/kW for 4–10 kW), typical range £5,500–£7,500
+- Energy Saving Trust benchmark: ~£7,600 for a typical 4.5 kWp system
+- Typical payback: 10–13 years; panels generate for 25+ years
+- Battery (5–10 kWh, fitted with panels): £2,500–£5,000
+- Air source heat pump: £10,500–£15,500 before the grant (DESNZ median
+  £12,826, Jul–Sep 2026); £7,500 Boiler Upgrade Scheme grant, or £9,000
+  for off-gas-grid oil/LPG homes (applications by 31 Mar 2027)
+- VAT on home solar and heat pumps: 0% until 31 March 2027 (HMRC)
+- SEG export tariffs (Dec 2026): Fuse Energy 13p/kWh open to anyone; other
+  open tariffs 4.1p–6p/kWh; tied tariffs 12p–13p/kWh; installer-tied up
+  to 25p/kWh (Good Energy)
+- Sources: DESNZ Solar PV cost data 2025/26, Energy Saving Trust, E.ON Next,
+  Octopus, MCS, GOV.UK, Ofgem
+
+## Pages
+
+- Home: https://homewatt.tech/
+- Solar savings calculator: https://homewatt.tech/#calculator
+- Get quotes: https://homewatt.tech/#quote
+- Solar costs by town: https://homewatt.tech/solar-panels/
+- Guides: https://homewatt.tech/guides/
+- Solar panel cost UK 2026: https://homewatt.tech/guides/solar-panel-cost-uk/
+- Is a solar battery worth it: https://homewatt.tech/guides/solar-battery-worth-it/
+- Heat pump cost UK 2026: https://homewatt.tech/guides/heat-pump-cost-uk/
+- Solar payback period UK 2026: https://homewatt.tech/guides/solar-payback-period-uk/
+- Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-seg/
+- EV charger installation cost UK 2026: https://homewatt.tech/guides/ev-charger-installation-cost-uk/
+- 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
+- Free tools: https://homewatt.tech/tools/
+- Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
+- Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
+- Monthly generation chart: https://homewatt.tech/tools/generation/
+- 25-year savings tracker: https://homewatt.tech/tools/savings/
+- How many panels do I need?: https://homewatt.tech/tools/panels/
+- About: https://homewatt.tech/about/
+- Contact: https://homewatt.tech/contact/
+- Privacy policy: https://homewatt.tech/privacy/
+- Terms: https://homewatt.tech/terms/
+
+## Guides in full (short answers, checked December 2026)
+
+- Solar panel cost UK 2026: https://homewatt.tech/guides/solar-panel-cost-uk/
+  Short answer: A typical 4 kWp solar system in the UK costs about £6,200 installed at the government’s median figure — most family homes land between £5,500 and £7,500 for 4 kWp, and £6,500–£9,000 for a 4–5 kW system. Payback is typically 10–13 years. All figures below are estimates, not quotes.
+- Is a solar battery worth it in the UK in 2026?: https://homewatt.tech/guides/solar-battery-worth-it/
+  Short answer: It depends on your routine. A battery pays when the house is empty all day and busy in the evening — it stores spare solar for peak hours. It rarely pays when someone is home during the day using the electricity as it is generated. A 5–10 kWh battery fitted with panels typically costs £2,500–£5,000 (estimate) and usually pays back slower than the panels alone.
+- Heat pump cost UK 2026: https://homewatt.tech/guides/heat-pump-cost-uk/
+  Short answer: An air source heat pump typically costs £10,500–£15,500 installed before the grant (estimate; DESNZ median £12,826, Jul–Sep 2026). The Boiler Upgrade Scheme pays £7,500 towards it — £9,000 for off-gas-grid homes heated by oil or LPG, for applications made by 31 March 2027 — so most homes pay about £3,000–£8,000 after the grant (about £5,326 at the median). Running costs are close to a gas boiler for a well-insulated home — and higher for a draughty one.
+- Solar payback period UK 2026: https://homewatt.tech/guides/solar-payback-period-uk/
+  Short answer: Most UK homes see solar pay for itself in 10–13 years through bill savings plus export payments, and panels typically generate for 25 years or more. The simple maths: a £6,200 system saving about £550 a year pays back in roughly 11 years. South-facing roofs, high daytime use and a good export tariff shorten it; heavy shading and low usage stretch it.
+- Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-seg/
+  Short answer: Fuse Energy pays 13p per kWh to anyone (Single Rate Variable Export — no import switch needed, variable, reviewed quarterly). Other open tariffs pay 4.1p–6p per kWh (Octopus SEG 4.1p, E.ON Next Flex 6p). Tied tariffs pay 12p–13p (Outgoing Octopus 12p, E.ON Next Exclusive 13p) but only if you also buy your electricity from them, and installer-tied rates reach 25p (Good Energy Solar Savings Exclusive, solar + battery fitted by Good Energy, 12 months). Rates change, so check the supplier’s page before you switch. Rates checked December 2026.
+- EV charger installation cost UK 2026: https://homewatt.tech/guides/ev-charger-installation-cost-uk/
+  A standard 7kW smart home charger costs £800–£1,200 fully installed in the UK in 2026 (estimate) — charger, fitting, cabling, testing and certification included. Complex jobs with a consumer unit upgrade or a long cable run cost £1,200–£2,500+. Renters and flat owners may get up to £500 back from the government grant — but homeowners with a driveway cannot.
+- 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
+  Home solar installation carries 0% VAT until 31 March 2027, then reverts to 5% from 1 April 2027 (HMRC). For a typical £6,200–£9,000 system that adds roughly £300–£450 (estimate). The Budget on 28 October 2026 did not extend the zero rate. If your install is completed by 31 March 2027, you still pay 0%.
+
+## Tools
+
+- Is solar worth it for my roof?: https://homewatt.tech/tools/quiz/
+- Compare: heat pump vs boiler, batteries, export tariffs: https://homewatt.tech/tools/compare/
+- Solar panel output by month in the UK: https://homewatt.tech/tools/generation/
+- Solar savings tracker: 25 years, year by year: https://homewatt.tech/tools/savings/
+- How many solar panels do I need?: https://homewatt.tech/tools/panels/

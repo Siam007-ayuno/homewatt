@@ -207,11 +207,13 @@ function initQuiz() {
 var SEG_RATES = [
   { name: 'Octopus SEG', rate: 4.1, kind: 'Open \u2014 any supplier for import', note: 'Fixed export rate, no tie-in.' },
   { name: 'E.ON Next Flex', rate: 6, kind: 'Open \u2014 any supplier for import', note: 'Variable export rate.' },
+  { name: 'Fuse Energy Export', rate: 13, kind: 'Open \u2014 any supplier for import', note: 'Variable, reviewed quarterly. No import switch needed.' },
   { name: 'Outgoing Octopus', rate: 12, kind: 'Tied \u2014 Octopus import tariff', note: 'Fixed 12p, requires an Octopus import tariff.' },
   { name: 'E.ON Next Export Exclusive', rate: 13, kind: 'Tied \u2014 E.ON Next import tariff', note: 'Fixed 13p, requires an E.ON Next import tariff.' },
   { name: 'EDF Export', rate: 13, kind: 'Tied \u2014 EDF import tariff', note: 'Fixed 13p, requires an EDF import tariff.' },
   { name: 'Octopus Prime Outgoing', rate: 16, kind: 'Tied \u2014 time-varying', note: '16p 4\u20137pm, 9p at other times. Shown at the 4\u20137pm rate.' },
-  { name: 'E.ON Premium Export', rate: 17.5, kind: 'Install-linked', note: 'Only if E.ON installed your system.' }
+  { name: 'E.ON Premium Export', rate: 17.5, kind: 'Install-linked', note: 'Only if E.ON installed your system.' },
+  { name: 'Good Energy Solar Savings Exclusive', rate: 25, kind: 'Install-linked', note: 'Only if Good Energy fitted your solar + battery, 12 months, then rolls to 12p.' }
 ];
 function initCompare() {
   var root = $('#compareTool');
