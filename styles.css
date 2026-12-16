@@ -322,7 +322,7 @@ html{scroll-behavior:auto}
 .share-nums span{font-size:12.5px;color:var(--muted)}
 .share-place{font-size:14px;color:var(--muted);margin:0 0 14px}
 .share-btns{display:flex;flex-wrap:wrap;gap:10px}
-.gen-mini{margin:26px 0}
+.gen-mini{border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:26px 0;background:#fff}
 .gen-label{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 10px}
 .gen-total{font-size:14.5px;color:var(--muted)}
 .tool-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:26px 0}
