@@ -302,7 +302,7 @@ html{scroll-behavior:auto}
 .vat-box{background:#fff8e1;border:1px solid #f0d48a;border-radius:14px;padding:24px 26px;margin:34px 0}
 .vat-box h3{font-family:var(--serif);font-weight:500;font-size:22px;margin:0 0 8px}
 .mini-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 6px}
-.mini-form input[type=email]{flex:1;min-width:220px;padding:13px 16px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-family:var(--sans)}
+.mini-form input[type=email],.mini-form input[type=text]{flex:1;min-width:220px;padding:13px 16px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-family:var(--sans)}
 .mini-form .btn{white-space:nowrap}
 /* Item 4 of 7 (17 Dec 2026): the calculator's "email my savings report" form
    lives inside the dark .calc-result panel, where the light-page .form-msg

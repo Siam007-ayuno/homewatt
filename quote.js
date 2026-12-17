@@ -176,6 +176,10 @@
       // revealed right here. Email sending does NOT work yet (FormSubmit 403,
       // needs SAIF's one-time browser activation) — the copy must never
       // promise an email.
+      // 17 Dec 2026: two OPTIONAL fields — name and city/town. They ride
+      // along only when the visitor fills them in; email-only still works.
+      if (fields.name && fields.name.trim()) data.name = fields.name.trim();
+      if (fields.town && fields.town.trim()) data.town = fields.town.trim();
       data.message = "Solar buyer checklist download — email saved so the checklist can be sent once email is set up.";
       okText = "Saved — your checklist download is below. Email sending isn't set up yet, so we can't email it today; your email is saved so it can be sent once email is set up.";
       onOk = function () {
