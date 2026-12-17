@@ -168,16 +168,33 @@
     var data = { type: type, email: email, source_url: location.href, name: "" };
     var okText;
     var onOk = null;
-    if (type === "alert") {
+    if (type === "checklist") {
+      // Item 5 of 7 (17 Dec 2026) — "solar buyer checklist" PDF. The email is
+      // saved as a "checklist" lead (Blob/admin) and the PDF download is
+      // revealed right here. Email sending does NOT work yet (FormSubmit 403,
+      // needs SAIF's one-time browser activation) — the copy must never
+      // promise an email.
+      data.message = "Solar buyer checklist download — email saved so the checklist can be sent once email is set up.";
+      okText = "Saved — your checklist download is below. Email sending isn't set up yet, so we can't email it today; your email is saved so it can be sent once email is set up.";
+      onOk = function () {
+        var dl = document.getElementById("checklistDownload");
+        if (dl) {
+          dl.hidden = false;
+          if (dl.scrollIntoView) dl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      };
+    } else if (type === "alert") {
       var alertFor = (fields.alert_for || "").trim();
       var isVat = !alertFor || /vat/i.test(alertFor) || !!form.closest(".vat-box");
       if (isVat) {
         data.message = "VAT deadline alert signup \u2014 email me one reminder before the 0% VAT rate ends on 31 March 2027.";
-        okText = "Thanks \u2014 you\u2019re signed up. We\u2019ll email you one reminder before the 0% VAT rate ends on 31 March 2027.";
+        // Item 5 honest-wording fix (17 Dec 2026): email sending is NOT set
+        // up yet, so never promise the reminder email is on its way.
+        okText = "Saved \u2014 your reminder is saved. Email sending isn't set up yet, so we can't email it today; your email is saved so one reminder can be sent once email is set up.";
       } else {
         data.message = "Price alert for " + alertFor + " \u2014 tell me if solar prices change in " + alertFor + ".";
         data.town = alertFor;
-        okText = "Thanks \u2014 we\u2019ll email you if solar prices change in " + alertFor + ".";
+        okText = "Saved \u2014 your price alert for " + alertFor + " is saved. Email sending isn't set up yet, so we can't email it today; your email is saved so it can be sent once email is set up.";
       }
     } else {
       // Item 4 of 7 (17 Dec 2026) — "email my savings report". The email +

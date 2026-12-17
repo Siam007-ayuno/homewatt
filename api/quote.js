@@ -136,7 +136,7 @@ module.exports = async (req, res) => {
   if (body.website) return res.status(200).json({ ok: true });
 
   const lead = {
-    type: ["quote", "estimate", "alert", "quiz"].includes(body.type) ? body.type : "quote",
+    type: ["quote", "estimate", "alert", "quiz", "checklist"].includes(body.type) ? body.type : "quote",
     name: clean(body.name, 60),
     email: clean(body.email, 120),
     phone: clean(body.phone, 30),
@@ -154,7 +154,7 @@ module.exports = async (req, res) => {
     user_agent: clean(req.headers["user-agent"], 200),
     ip,
   };
-  if (lead.type === "estimate" || lead.type === "alert") {
+  if (lead.type === "estimate" || lead.type === "alert" || lead.type === "checklist") {
     // One-field captures: no name needed, but a valid email is required.
     if (!lead.email) {
       return res.status(400).json({ ok: false, error: "Please give an email address." });

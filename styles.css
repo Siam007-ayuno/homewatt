@@ -327,6 +327,18 @@ html{scroll-behavior:auto}
 .share-nums b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.2}
 .share-nums span{font-size:12.5px;color:var(--muted)}
 .share-place{font-size:14px;color:var(--muted);margin:0 0 14px}
+/* Item 5 of 7 (17 Dec 2026): solar buyer checklist page. Tick-box list
+   (empty square drawn with a border, so it prints), email-gate box and the
+   download button that is revealed only after the email is saved. */
+.cl-list{list-style:none;margin:0 0 8px;padding:0}
+.cl-list li{display:flex;gap:12px;align-items:flex-start;margin:0 0 12px;font-size:16px;line-height:1.6}
+.cl-box{flex:0 0 20px;width:20px;height:20px;border:2px solid var(--ink);border-radius:4px;margin-top:3px;background:#fff}
+.checklist-gate{background:var(--mist);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin:26px 0}
+.town-body .checklist-gate h2{margin:0 0 8px;padding:0;border:0}
+.checklist-gate p{margin:0 0 12px}
+.checklist-dl{border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:26px 0;background:#fff}
+.checklist-dl[hidden]{display:none}
+@media(max-width:640px){.cl-list li{font-size:15px}.checklist-gate{padding:20px}}
 .share-btns{display:flex;flex-wrap:wrap;gap:10px}
 .gen-mini{border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:26px 0;background:#fff}
 .gen-label{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 10px}
