@@ -44,7 +44,7 @@
 ]
 }
 </script>
-<link rel="stylesheet" href="/styles.css?v=7">
+<link rel="stylesheet" href="/styles.css?v=8">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -150,13 +150,13 @@
 <section class="est-sec" aria-labelledby="est-heading"><div class="wrap">
 <div class="hw-est">
 <div class="hw-est-form">
-<p class="est-eyebrow">Quick check \u2014 10 seconds, no sign-up</p>
+<p class="est-eyebrow">Quick check — 10 seconds, no sign-up</p>
 <h2 id="est-heading">What could <span class="it">your bill</span> save?</h2>
-<p>One question. A typical 4\u00a0kWp system, worked out from the figures already on this site \u2014 nothing invented.</p>
+<p>One question. A typical 4 kWp system, worked out from the figures already on this site — nothing invented.</p>
 <label class="f" for="estBill">Your monthly electricity bill</label>
-<div class="bill-row"><output id="estBillOut" for="estBill">\u00a390<small>per month</small></output>
+<div class="bill-row"><output id="estBillOut" for="estBill">£90<small>per month</small></output>
 <input type="range" id="estBill" min="30" max="250" step="5" value="90" aria-label="Monthly electricity bill in pounds"></div>
-<p class="est-hint">Most UK households pay \u00a360\u2013\u00a3150 a month. Below about \u00a345 a month, a 4\u00a0kWp system makes more electricity than you can use \u2014 so more of it is exported instead.</p>
+<p class="est-hint">Most UK households pay £60–£150 a month. Below about £45 a month, a 4 kWp system makes more electricity than you can use — so more of it is exported instead.</p>
 </div>
 <div class="hw-est-result" id="estResult" aria-live="polite"></div>
 </div>
@@ -398,7 +398,7 @@ resultEl.innerHTML='<p class="result-label">Your estimate</p><div class="big-num
 +'<p class="assump">Assumes 24p/kWh electricity, 12p/kWh export, '+(battery?"70":"50")+'% self-use. Estimates only — get three written quotes before deciding.</p>'
 +'<button type="button" class="btn" id="quoteCtaBtn">Your estimate: '+moneyRange(costMid)+' — get exact quotes for it →</button>'
 +'<button type="button" class="btn copy" id="copyBtn">Copy my estimate</button>'
-+'<form class="mini-form estimate-form" data-type="estimate"><label for="estEmail">Email me this estimate</label><input type="email" id="estEmail" name="email" required placeholder="you@example.com" autocomplete="email"><input type="hidden" name="est_cost" value="'+moneyRange(costMid)+'"><input type="hidden" name="est_saving" value="'+money(saving)+'/year"><input type="hidden" name="system_size" value="'+(kw<=3.5?"3":(kw<=5?"4":"6"))+'"><input type="hidden" name="postcode" value="'+postcode+'"><input type="hidden" name="battery" value="'+(battery?"yes":"no")+'"><button class="btn copy" type="submit">Email me this estimate →</button><p class="form-msg" role="status"></p><p class="small">No quote, no spam — just your estimate, emailed to you.</p></form>';
++'<form class="mini-form estimate-form" data-type="estimate"><label for="estEmail">Email me this estimate</label><input type="email" id="estEmail" name="email" required placeholder="you@example.com" autocomplete="email"><input type="hidden" name="est_cost" value="'+moneyRange(costMid)+'"><input type="hidden" name="est_saving" value="'+money(saving)+'/year"><input type="hidden" name="system_size" value="'+(kw<=3.5?"3":(kw<=5?"4":"6"))+'"><input type="hidden" name="monthly_bill" value="'+bill+'"><input type="hidden" name="postcode" value="'+postcode+'"><input type="hidden" name="battery" value="'+(battery?"yes":"no")+'"><button class="btn copy" type="submit">Email me this estimate →</button><p class="form-msg" role="status"></p><p class="small">Your report appears on screen straight away. We save your email with this estimate so it can be sent once email is set up — no quote, no spam.</p></form>';
 var summary="HomeWatt estimate: "+kw.toFixed(1)+"kW solar ("+panels+" panels)"+(battery?" with battery":"")+" in the "+region.label+" — "+moneyRange(costMid)+" installed, saving about "+money(saving)+"/year, payback ~"+payback.toFixed(1)+" years.";
 var hwEv=new CustomEvent("hw:estimate",{detail:{kw:kw,panels:panels,costMid:costMid,saving:saving,payback:payback,generation:generation,region:region.label,postcode:postcode,battery:!!battery,bill:bill}});resultEl.dataset.estimate=JSON.stringify(hwEv.detail);document.dispatchEvent(hwEv);
 var qbtn=document.getElementById("quoteCtaBtn");

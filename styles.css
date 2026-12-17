@@ -304,6 +304,12 @@ html{scroll-behavior:auto}
 .mini-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 6px}
 .mini-form input[type=email]{flex:1;min-width:220px;padding:13px 16px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-family:var(--sans)}
 .mini-form .btn{white-space:nowrap}
+/* Item 4 of 7 (17 Dec 2026): the calculator's "email my savings report" form
+   lives inside the dark .calc-result panel, where the light-page .form-msg
+   greens/reds and .small muted grey are unreadable — light versions here. */
+.calc-result .form-msg.ok{color:#7ddba8}
+.calc-result .form-msg.err{color:#ffb4b4}
+.calc-result .mini-form .small{color:#b9cec2}
 .qf-progress{display:flex;align-items:center;gap:14px;margin:0 0 20px;font-size:13.5px;font-weight:600;color:var(--muted)}
 .qf-bar{flex:1;height:4px;background:var(--line);border-radius:99px;overflow:hidden}
 .qf-fill{display:block;height:100%;width:50%;background:var(--amber);border-radius:99px;transition:width .3s ease}

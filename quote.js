@@ -112,6 +112,39 @@
     });
   }
 
+
+  /* ---------- item 4 of 7 (17 Dec 2026): on-screen savings report ----------
+     After an estimate email is saved, show the full report right here — the
+     calculator's own numbers (read from #result's dataset, set by calculate()
+     on every run). Email sending is NOT set up yet (FormSubmit 403 from
+     Vercel), so the copy never promises an email. */
+  function escHtml(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+  function money(n) { return "£" + Math.round(n).toLocaleString("en-GB"); }
+  function moneyRange(mid) { return money(mid * 0.88) + "–" + money(mid * 1.12); }
+  function showEstimateReport(form, email) {
+    var old = document.getElementById("estReport");
+    if (old) old.remove();
+    var res = document.getElementById("result"), d = null;
+    try { d = res && res.dataset.estimate ? JSON.parse(res.dataset.estimate) : null; } catch (e) {}
+    if (!d) return;
+    var div = document.createElement("div");
+    div.className = "share-card";
+    div.id = "estReport";
+    div.innerHTML = '<p class="share-label">Your savings report — saved for ' + escHtml(email) + '</p>' +
+      '<div class="share-nums"><div><b>' + d.kw.toFixed(1) + ' kW</b><span>' + d.panels + ' panels' + (d.battery ? ' + battery' : '') + '</span></div>' +
+      '<div><b>' + moneyRange(d.costMid) + '</b><span>estimated cost</span></div>' +
+      '<div><b>' + money(d.saving) + ' / yr</b><span>estimated saving</span></div>' +
+      '<div><b>~' + d.payback.toFixed(1) + ' yrs</b><span>payback (typical 10–13)</span></div></div>' +
+      '<p class="share-place">' + escHtml(d.region) + ' · monthly bill £' + d.bill + ' · about ' + Math.round(d.generation).toLocaleString("en-GB") + ' kWh a year</p>' +
+      '<p class="small">Estimates only — your roof, daytime use and tariff change the number. Email sending isn’t set up yet, so this report is shown here instead of emailed; your email is saved with this estimate so it can be sent once email is ready.</p>';
+    form.parentNode.insertBefore(div, form.nextSibling);
+    if (div.scrollIntoView) div.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
   /* ---------- one-field mini forms: estimate requests + alert signups ---------- */
   document.addEventListener("submit", function (ev) {
     var form = ev.target;
@@ -134,6 +167,7 @@
     }
     var data = { type: type, email: email, source_url: location.href, name: "" };
     var okText;
+    var onOk = null;
     if (type === "alert") {
       var alertFor = (fields.alert_for || "").trim();
       var isVat = !alertFor || /vat/i.test(alertFor) || !!form.closest(".vat-box");
@@ -146,19 +180,28 @@
         okText = "Thanks \u2014 we\u2019ll email you if solar prices change in " + alertFor + ".";
       }
     } else {
+      // Item 4 of 7 (17 Dec 2026) — "email my savings report". The email +
+      // calculator inputs are saved as an "estimate" lead (Blob/admin); the
+      // full report is shown on screen at once (showEstimateReport). Email
+      // sending does NOT work yet (FormSubmit 403, needs SAIF's one-time
+      // browser activation) — the copy must never promise an email.
+      var bill = /^\d{2,4}$/.test(fields.monthly_bill || "") ? fields.monthly_bill : "";
       data.message = "Estimate request \u2014 cost " + (fields.est_cost || "not given") +
         ", saving " + (fields.est_saving || "not given") +
         ", system " + (fields.system_size || "not given") + " kWp" +
+        ", monthly bill £" + (bill || "not given") +
         ", postcode " + (fields.postcode || "not given") +
         ", battery " + (fields.battery || "no") + ".";
       if (fields.est_cost) data.est_cost = fields.est_cost;
       if (fields.est_saving) data.est_saving = fields.est_saving;
       if (fields.system_size) data.system_size = fields.system_size;
+      if (bill) data.monthly_bill = bill;
       if (fields.postcode) data.postcode = fields.postcode;
       if (fields.town) data.town = fields.town;
-      okText = "Thanks \u2014 your estimate request is saved. We\u2019ll email your estimate to " + email + ".";
+      okText = "Saved \u2014 your full report is below. Email sending isn't set up yet, so we can't email it today; your email is saved with this estimate so it can be sent once email is set up.";
+      onOk = function () { showEstimateReport(form, email); };
     }
-    postLead(data, form, btn, origText, okText, null);
+    postLead(data, form, btn, origText, okText, onOk);
   });
 
   /* ---------- sticky mobile CTA ---------- */
