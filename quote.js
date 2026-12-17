@@ -92,6 +92,7 @@
       new FormData(form).forEach(function (v, k) { data[k] = String(v); });
       if (data.website) {
         setMsg(form, "Thank you \u2014 your request is in. A local installer will be in touch shortly.", true);
+        try { sessionStorage.setItem("hw-quote-used", "1"); } catch (e) {}
         form.reset(); showStep(1);
         return;
       }
@@ -107,6 +108,7 @@
         "Thank you \u2014 your request is in. A local installer will be in touch shortly.",
         function () {
           showStep(1);
+          try { sessionStorage.setItem("hw-quote-used", "1"); } catch (e) {}
           try { sessionStorage.removeItem("hw-quiz-type"); } catch (e) {}
         });
     });

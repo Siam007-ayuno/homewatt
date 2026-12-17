@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=9">
+<link rel="stylesheet" href="/styles.css?v=10">
 <style>
 /* Town / hub page extras — reuses homepage variables in styles.css */
 .crumb{font-size:13px;color:var(--muted);margin:26px 0 0}
@@ -265,7 +265,31 @@ if(gscore>0)return gen.ans;
 return FALLBACK;
 }
 function addMsg(html,who){var d=document.createElement('div');d.className='hw-msg '+who;if(who==='user'){d.textContent=html;}else{d.innerHTML=html;}body.appendChild(d);body.scrollTop=body.scrollHeight;}
-function reply(q){setTimeout(function(){addMsg(answer(q),'bot');},250);}
+/* Quote prompt (item 7 of 7, 17 Dec 2026) — one gentle offer, once per session,
+   after the 2nd answered question (free text or quick reply). Dismissible, never
+   repeats in the session, and never shown if the quote form was already used
+   this session. No fake urgency, no pressure. */
+var QP_OFFERED='hw-watt-quote-offered',QP_DISMISSED='hw-watt-quote-dismissed',QP_USED='hw-quote-used';
+function qpStored(k){try{return sessionStorage.getItem(k)==='1';}catch(e){return false;}}
+function qpStore(k){try{sessionStorage.setItem(k,'1');}catch(e){}}
+var answered=0,quotePromptShown=false;
+function goToQuote(){
+  var f=document.querySelector('form.quote-form');
+  if(f){closeChat();var t=f.closest('section')||f;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});var pc=f.querySelector('[name="postcode"]');if(pc)pc.focus({preventScroll:true});},60);}
+  else{window.location.href='/#quote';}
+}
+function maybeQuotePrompt(ans){
+  if(quotePromptShown||qpStored(QP_OFFERED)||qpStored(QP_DISMISSED)||qpStored(QP_USED))return;
+  if(answered<2)return;
+  if(ans.indexOf('/#quote')!==-1){qpStore(QP_OFFERED);return;}
+  quotePromptShown=true;qpStore(QP_OFFERED);
+  var d=document.createElement('div');d.className='hw-msg bot hw-quote-prompt';
+  d.innerHTML='<span class="hw-qp-text">Want quotes from local installers? It is free, with no obligation \u2014 up to 3 local MCS-certified installers can quote for your home.</span><span class="hw-qp-actions"><button type="button" class="hw-qp-go">Get 3 free quotes \u2192</button><button type="button" class="hw-qp-dismiss">Not now</button></span>';
+  body.appendChild(d);body.scrollTop=body.scrollHeight;
+  d.querySelector('.hw-qp-go').addEventListener('click',goToQuote);
+  d.querySelector('.hw-qp-dismiss').addEventListener('click',function(){qpStore(QP_DISMISSED);d.remove();});
+}
+function reply(q){answered++;var a=answer(q);setTimeout(function(){addMsg(a,'bot');maybeQuotePrompt(a);},250);}
 function ask(q){if(!q)return;addMsg(q,'user');reply(q);}
 function openChat(){panel.classList.add('open');fab.classList.add('open');fab.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');if(!greeted){greeted=true;setTimeout(function(){addMsg('Hi, I am Watt — the HomeWatt guide. I answer from our guides only, so every number comes with its source. What would you like to know?','bot');},200);}setTimeout(function(){input.focus({preventScroll:true});},250);}
 function closeChat(){panel.classList.remove('open');fab.classList.remove('open');fab.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
