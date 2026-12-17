@@ -424,3 +424,23 @@ html{scroll-behavior:auto}
 .hw-finder-list a:hover{border-color:var(--amber)}
 .hw-finder-list span{color:#b9cec2;font-weight:400;font-size:13.5px}
 @media(max-width:560px){.hw-finder-row{flex-direction:column}.hw-finder-row .btn{width:100%;text-align:center}.hw-finder{margin-bottom:36px}}
+
+/* Bill savings estimator (homepage, next to the calculator) — item 2 of 7, 17 Dec 2026.
+   One input, fixed 4 kWp maths from the calculator (24p import, 12p export,
+   50% self-use, 3,680 kWh/yr) — the result always lands inside the site's
+   verified £450–£700/yr range for bills of £30+/month. */
+.est-sec{padding:24px 0 0}
+.hw-est{display:grid;grid-template-columns:1fr 1.08fr;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 40px 90px rgba(10,31,23,.10);margin:0 0 34px}
+.hw-est-form{padding:48px}
+.hw-est-form .est-eyebrow{font-size:.82rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--amber-d);margin:0 0 12px}
+.hw-est-form h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.01em;line-height:1.1;margin:0 0 10px}
+.hw-est-form h2 .it{font-style:italic;color:var(--amber-d)}
+.hw-est-form>p{margin:0;color:var(--muted);font-size:.97rem}
+.hw-est-form .est-hint{font-size:.88rem;color:var(--muted);margin:22px 0 0;line-height:1.6}
+.hw-est-result{background:var(--ink);color:#fff;padding:48px;display:flex;flex-direction:column;min-width:0}
+.hw-est-result .btn{width:100%;margin-top:12px}
+.hw-est-result .btn:first-of-type{margin-top:26px}
+.est-range{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);padding:14px 0;margin-top:22px;font-size:.9rem}
+.est-range span{color:#9db8ab}
+.est-range b{font-family:var(--serif);font-weight:500;font-size:1.15rem;font-variant-numeric:tabular-nums}
+@media(max-width:920px){.hw-est{grid-template-columns:1fr}.hw-est-form,.hw-est-result{padding:34px 26px}}

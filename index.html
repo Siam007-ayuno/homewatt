@@ -44,7 +44,7 @@
 ]
 }
 </script>
-<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/styles.css?v=6">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -146,6 +146,21 @@
 </div>
 <div class="calc-result" id="result" aria-live="polite"></div>
 </div></div></section>
+
+<section class="est-sec" aria-labelledby="est-heading"><div class="wrap">
+<div class="hw-est">
+<div class="hw-est-form">
+<p class="est-eyebrow">Quick check \u2014 10 seconds, no sign-up</p>
+<h2 id="est-heading">What could <span class="it">your bill</span> save?</h2>
+<p>One question. A typical 4\u00a0kWp system, worked out from the figures already on this site \u2014 nothing invented.</p>
+<label class="f" for="estBill">Your monthly electricity bill</label>
+<div class="bill-row"><output id="estBillOut" for="estBill">\u00a390<small>per month</small></output>
+<input type="range" id="estBill" min="30" max="250" step="5" value="90" aria-label="Monthly electricity bill in pounds"></div>
+<p class="est-hint">Most UK households pay \u00a360\u2013\u00a3150 a month. Below about \u00a345 a month, a 4\u00a0kWp system makes more electricity than you can use \u2014 so more of it is exported instead.</p>
+</div>
+<div class="hw-est-result" id="estResult" aria-live="polite"></div>
+</div>
+</div></section>
 
 <div class="wrap"><div class="quote-box"><h3>Your estimate is a starting point — get the exact price</h3><p>Local installers will quote your actual roof, for free. Your calculator numbers carry over automatically.</p><p><a class="btn" href="#quote">Get my 3 quotes →</a></p><p class="small">Shared only with up to 3 local MCS-certified installers for your quotes. No spam, no obligation.</p></div></div>
 
@@ -474,6 +489,38 @@ form.addEventListener("submit",function(ev){
   var extra=pc?" Postcodes alone don\u2019t find a town yet \u2014 add your town name.":"";
   show("We couldn\u2019t find \u201c"+esc(raw)+"\u201d in our 400 towns \u2014 check the spelling."+extra+" "+hubLink()+".",true);
 });
+})();
+</script>
+
+
+<script>
+(function(){
+var bill=document.getElementById("estBill"),out=document.getElementById("estBillOut"),res=document.getElementById("estResult");
+if(!bill||!res)return;
+var GEN=3680,IMP=0.24,EXP=0.12,SELF=0.5;
+function gbp(n){return "\u00a3"+Math.round(n).toLocaleString("en-GB");}
+function render(){
+  var b=parseInt(bill.value,10);
+  out.innerHTML="\u00a3"+b+"<small>per month</small>";
+  bill.style.setProperty("--fill",((b-bill.min)/(bill.max-bill.min)*100)+"%");
+  var onBill=Math.min(GEN*SELF*IMP,b*12*0.95);
+  var total=Math.min(onBill+GEN*(1-SELF)*EXP,b*12*0.95+GEN*0.05);
+  var onExport=Math.max(0,total-onBill);
+  res.innerHTML='<p class="result-label">Your estimate \u2014 not a quote</p>'
+    +'<div class="big-num">about '+gbp(total)+' <i style="font-size:.45em;font-style:italic;color:#b9cec2">a year</i></div>'
+    +'<p class="result-sub">for a typical <strong>4 kWp system</strong> \u2014 about '+gbp(onBill)+' off your bill + about '+gbp(onExport)+' from export. That sits inside the typical '+gbp(450)+'\u2013'+gbp(700)+' a year for a 4 kWp system.</p>'
+    +'<div class="est-range"><span>Typical 4 kWp system</span><b>\u00a35,500\u2013\u00a37,500 installed</b></div>'
+    +'<p class="assump">Assumes a 4 kWp system making about 3,680 kWh a year (Midlands, south-facing), half used at home saving 24p/kWh, half exported at 12p/kWh. Payback is typically 10\u201313 years. Estimates only \u2014 your roof, daytime use and tariff change the number.</p>'
+    +'<a class="btn" href="#calculator">Run the full calculator \u2192</a>'
+    +'<button type="button" class="btn copy" id="estQuoteBtn">Get 3 quotes for this estimate \u2192</button>';
+  var q=document.getElementById("estQuoteBtn");
+  if(q){q.addEventListener("click",function(){
+    var f=document.getElementById("qf-est-saving");if(f)f.value=gbp(total)+"/year";
+    document.getElementById("quote").scrollIntoView({behavior:"smooth"});
+  });}
+}
+bill.addEventListener("input",render);
+render();
 })();
 </script>
 
