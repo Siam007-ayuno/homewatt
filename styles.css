@@ -444,3 +444,25 @@ html{scroll-behavior:auto}
 .est-range span{color:#9db8ab}
 .est-range b{font-family:var(--serif);font-weight:500;font-size:1.15rem;font-variant-numeric:tabular-nums}
 @media(max-width:920px){.hw-est{grid-template-columns:1fr}.hw-est-form,.hw-est-result{padding:34px 26px}}
+
+/* Grant deadline countdown (homepage, after the bill estimator) — item 3 of 7, 17 Dec 2026.
+   Calm and factual: a live countdown to the one verified deadline (0% VAT ends
+   31 March 2027) plus the Boiler Upgrade Scheme mention. No invented urgency,
+   no fake scarcity — the real date does the work. */
+.cd-sec{padding:0 0 34px}
+.hw-cd{background:var(--ink);color:#fff;border-radius:24px;padding:36px 40px;box-shadow:0 40px 90px rgba(10,31,23,.10)}
+.hw-cd-eyebrow{font-size:.82rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#ffd34d;margin:0 0 10px}
+.hw-cd h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;line-height:1.15;margin:0 0 6px}
+.hw-cd h2 .it{font-style:italic;color:#ffd34d}
+.hw-cd>p{margin:0;color:#b9cec2;font-size:.97rem;line-height:1.6;max-width:60ch}
+.hw-cd-units{display:flex;gap:12px;margin:26px 0 8px;flex-wrap:wrap}
+.hw-cd-unit{flex:1;min-width:72px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 10px;text-align:center}
+.hw-cd-unit b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,4vw,2.4rem);line-height:1;font-variant-numeric:tabular-nums;color:#fff}
+.hw-cd-unit span{display:block;margin-top:8px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#9db8ab}
+.hw-cd-date{margin:0 0 18px;color:#9db8ab;font-size:.9rem}
+.hw-cd-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hw-cd-links .btn{margin:0}
+.hw-cd-links a.txt-link{color:#ffd34d;font-weight:700;text-underline-offset:2px}
+.hw-cd-bus{margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);color:#b9cec2;font-size:.92rem;line-height:1.65}
+.hw-cd-bus a{color:#ffd34d;font-weight:700;text-underline-offset:2px}
+@media(max-width:560px){.hw-cd{padding:28px 22px}.hw-cd-units{gap:8px}.hw-cd-unit{min-width:0;padding:14px 6px}.hw-cd-links .btn{width:100%;text-align:center}}

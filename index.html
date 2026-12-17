@@ -44,7 +44,7 @@
 ]
 }
 </script>
-<link rel="stylesheet" href="/styles.css?v=6">
+<link rel="stylesheet" href="/styles.css?v=7">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -159,6 +159,26 @@
 <p class="est-hint">Most UK households pay \u00a360\u2013\u00a3150 a month. Below about \u00a345 a month, a 4\u00a0kWp system makes more electricity than you can use \u2014 so more of it is exported instead.</p>
 </div>
 <div class="hw-est-result" id="estResult" aria-live="polite"></div>
+</div>
+</div></section>
+
+<section class="cd-sec" aria-labelledby="cd-heading"><div class="wrap">
+<div class="hw-cd">
+<p class="hw-cd-eyebrow">Deadline — 31 March 2027</p>
+<h2 id="cd-heading">0% VAT on solar ends <span class="it">31 March 2027</span></h2>
+<p>Home solar installation currently carries 0% VAT. From 1 April 2027 the rate goes back to 5% — roughly £300–£450 more on a typical system. That is the date that matters; everything else on this page is the same either way.</p>
+<div class="hw-cd-units" id="hwCdUnits" role="timer" aria-label="Time left until 0% VAT on solar ends on 31 March 2027">
+<div class="hw-cd-unit"><b id="hwCdDays">—</b><span>days</span></div>
+<div class="hw-cd-unit"><b id="hwCdHours">—</b><span>hours</span></div>
+<div class="hw-cd-unit"><b id="hwCdMins">—</b><span>minutes</span></div>
+<div class="hw-cd-unit"><b id="hwCdSecs">—</b><span>seconds</span></div>
+</div>
+<p class="hw-cd-date">Counting down to 1 April 2027, 00:00 — the moment the 0% rate ends.</p>
+<div class="hw-cd-links">
+<a class="btn" href="#quote">Get 3 quotes before the deadline →</a>
+<a class="txt-link" href="/guides/solar-vat-ends-march-2027/">Read the VAT guide →</a>
+</div>
+<p class="hw-cd-bus">Also available: the <strong>Boiler Upgrade Scheme</strong> pays <strong>£7,500</strong> towards a heat pump — <strong>£9,000</strong> for off-gas-grid homes heated by oil or LPG, for applications made by 31 March 2027. The scheme closes to applications on 30 December 2029 (GOV.UK). <a href="/guides/heat-pump-cost-uk/">Heat pump costs and the grant →</a></p>
 </div>
 </div></section>
 
@@ -521,6 +541,32 @@ function render(){
 }
 bill.addEventListener("input",render);
 render();
+})();
+</script>
+
+
+<script>
+(function(){
+var d=document.getElementById("hwCdDays"),h=document.getElementById("hwCdHours"),
+    m=document.getElementById("hwCdMins"),s=document.getElementById("hwCdSecs"),
+    units=document.getElementById("hwCdUnits");
+if(!d||!units)return;
+var TARGET=Date.UTC(2027,3,1,0,0,0); /* 1 Apr 2027 00:00 UTC: the 0% VAT rate ends at the end of 31 Mar 2027 */
+function pad(n){return String(n).padStart(2,"0");}
+function tick(){
+  var diff=TARGET-Date.now();
+  if(diff<=0){
+    units.innerHTML="<p style=\"margin:0;color:#b9cec2\">The 0% VAT rate has ended \u2014 the rate on solar installation is now 5% (HMRC).</p>";
+    return;
+  }
+  var total=Math.floor(diff/1000);
+  d.textContent=Math.floor(total/86400);
+  h.textContent=pad(Math.floor(total%86400/3600));
+  m.textContent=pad(Math.floor(total%3600/60));
+  s.textContent=pad(total%60);
+}
+tick();
+setInterval(tick,1000);
 })();
 </script>
 
