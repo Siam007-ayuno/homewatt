@@ -404,3 +404,23 @@ html{scroll-behavior:auto}
 .hw-chat-send svg{width:20px;height:20px;fill:currentColor}
 .hw-chat-note{font-size:12px;color:var(--muted);text-align:center;padding:0 14px 10px;background:#fff}
 @media(prefers-reduced-motion:reduce){.hw-chat,.hw-chat-fab{transition:none}}
+
+/* Postcode/town finder (homepage hero, dark background) — item 1 of 7, 17 Dec 2026.
+   Town-name search only: the 400-town data pack has no postcode mapping, so a
+   postcode alone is never guessed at — the finder says so honestly. */
+.hw-finder{margin:0 0 44px;max-width:560px}
+.hw-finder label{display:block;font-size:.86rem;font-weight:600;letter-spacing:.04em;color:#b9cec2;margin:0 0 10px}
+.hw-finder-row{display:flex;gap:10px}
+.hw-finder-row input{flex:1;min-width:0;padding:14px 18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;font-size:16px;font-family:var(--sans);background:#fff;color:var(--ink)}
+.hw-finder-row input:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:var(--amber)}
+.hw-finder-row .btn{white-space:nowrap}
+.hw-finder-note{font-size:13px;color:#b9cec2;margin:10px 2px 0;line-height:1.5}
+.hw-finder-result{margin-top:14px;border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.06);color:#fff;font-size:15px;line-height:1.55;overflow-wrap:break-word}
+.hw-finder-result .hw-fr-fig{font-family:var(--serif);font-size:19px;margin:6px 0 4px}
+.hw-finder-result a{color:#ffd34d;font-weight:700;text-underline-offset:2px}
+.hw-finder-result.err{border-color:#e8a0a0;background:rgba(180,40,40,.18)}
+.hw-finder-list{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.hw-finder-list a{display:block;padding:10px 12px;border:1px solid rgba(255,255,255,.22);border-radius:10px;color:#fff;text-decoration:none;font-weight:600}
+.hw-finder-list a:hover{border-color:var(--amber)}
+.hw-finder-list span{color:#b9cec2;font-weight:400;font-size:13.5px}
+@media(max-width:560px){.hw-finder-row{flex-direction:column}.hw-finder-row .btn{width:100%;text-align:center}.hw-finder{margin-bottom:36px}}

@@ -206,6 +206,16 @@
         sessionStorage.removeItem("hw-quiz-type");
       }
     } catch (e) {}
+    /* Postcode prefill (17 Dec 2026): the homepage town finder carries a
+       postcode typed with a town to the town page as ?postcode= — fill the
+       quote form's postcode field with it (validated, never invented). */
+    try {
+      var qp = new URLSearchParams(location.search).get("postcode");
+      if (qp && UK_POSTCODE.test(qp.trim())) {
+        var pcVal = qp.trim().toUpperCase();
+        $all('form.quote-form [name="postcode"]').forEach(function (el) { if (!el.value) el.value = pcVal; });
+      }
+    } catch (e) {}
     $all("form.quote-form").forEach(bindQuoteForm);
     initSticky();
   }
