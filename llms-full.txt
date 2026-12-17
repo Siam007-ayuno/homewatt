@@ -46,6 +46,8 @@
 - Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-seg/
 - EV charger installation cost UK 2026: https://homewatt.tech/guides/ev-charger-installation-cost-uk/
 - 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
+- How many solar panels do I need?: https://homewatt.tech/guides/how-many-solar-panels-do-i-need/
+- Solar panel cost for a 3 bed house UK 2026: https://homewatt.tech/guides/solar-panel-cost-3-bed-house/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -73,6 +75,10 @@
   A standard 7kW smart home charger costs £800–£1,200 fully installed in the UK in 2026 (estimate) — charger, fitting, cabling, testing and certification included. Complex jobs with a consumer unit upgrade or a long cable run cost £1,200–£2,500+. Renters and flat owners may get up to £500 back from the government grant — but homeowners with a driveway cannot.
 - 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
   Home solar installation carries 0% VAT until 31 March 2027, then reverts to 5% from 1 April 2027 (HMRC). For a typical £6,200–£9,000 system that adds roughly £300–£450 (estimate). The Budget on 28 October 2026 did not extend the zero rate. If your install is completed by 31 March 2027, you still pay 0%.
+- How many solar panels do I need?: https://homewatt.tech/guides/how-many-solar-panels-do-i-need/
+  Short answer: Most UK homes need 9–10 modern 440W panels — about a 4 kWp system. The rule is simple: take your annual electricity use in kWh and divide by about 900 to get the kWp you need, then divide by 0.44 to get the panel count. A home using Ofgem’s medium 2,500 kWh a year lands on about 3 kWp (7 panels); a 3-bed home using 3,000–3,500 kWh lands on about 4 kWp (9–10 panels). Allow about 2 m² of clear roof per panel, so 10 panels need roughly 20 m².
+- Solar panel cost for a 3 bed house: https://homewatt.tech/guides/solar-panel-cost-3-bed-house/
+  Short answer: A 3-bed house in the UK typically needs a 4 kWp solar system costing about £6,200 installed at the government’s DESNZ median — most 3-bed homes land between £5,500 and £7,500 for panels alone, or £8,000–£12,500 with a battery added. It saves roughly £450–£700 a year and pays back in 10–13 years. All figures are estimates.
 
 ## Tools
 
