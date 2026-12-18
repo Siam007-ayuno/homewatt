@@ -48,6 +48,11 @@
 - 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
 - How many solar panels do I need?: https://homewatt.tech/guides/how-many-solar-panels-do-i-need/
 - Solar panel cost for a 3 bed house UK 2026: https://homewatt.tech/guides/solar-panel-cost-3-bed-house/
+- Solar panels in winter UK 2026: https://homewatt.tech/guides/solar-panels-winter-uk/
+- Boiler Upgrade Scheme 2026: https://homewatt.tech/guides/boiler-upgrade-scheme-uk/
+- Heat pump vs boiler running costs UK 2026: https://homewatt.tech/guides/heat-pump-vs-boiler-running-costs/
+- Battery storage cost UK 2026: https://homewatt.tech/guides/battery-storage-cost-uk/
+- Do solar panels need planning permission UK 2026: https://homewatt.tech/guides/solar-planning-permission-uk/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/

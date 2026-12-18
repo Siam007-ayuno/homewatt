@@ -48,6 +48,11 @@
 - 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
 - How many solar panels do I need?: https://homewatt.tech/guides/how-many-solar-panels-do-i-need/
 - Solar panel cost for a 3 bed house UK 2026: https://homewatt.tech/guides/solar-panel-cost-3-bed-house/
+- Solar panels in winter UK 2026: https://homewatt.tech/guides/solar-panels-winter-uk/
+- Boiler Upgrade Scheme 2026: https://homewatt.tech/guides/boiler-upgrade-scheme-uk/
+- Heat pump vs boiler running costs UK 2026: https://homewatt.tech/guides/heat-pump-vs-boiler-running-costs/
+- Battery storage cost UK 2026: https://homewatt.tech/guides/battery-storage-cost-uk/
+- Do solar panels need planning permission UK 2026: https://homewatt.tech/guides/solar-planning-permission-uk/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -79,6 +84,16 @@
   Short answer: Most 3-bed homes need 9–10 modern 440W panels — about a 4 kWp system. The rule is simple: take your annual electricity use in kWh and divide by about 900 to get the kWp you need, then divide by 0.44 to get the panel count. A home using Ofgem’s medium 2,500 kWh a year lands on about 3 kWp (7 panels); a 3-bed home using 3,000–3,500 kWh lands on about 4 kWp (9–10 panels). Allow about 2 m² of clear roof per panel, so 10 panels need roughly 20 m².
 - Solar panel cost for a 3 bed house: https://homewatt.tech/guides/solar-panel-cost-3-bed-house/
   Short answer: A 3-bed house in the UK typically needs a 4 kWp solar system costing about £6,200 installed at the government’s DESNZ median — most 3-bed homes land between £5,500 and £7,500 for panels alone, or £8,000–£12,500 with a battery added. It saves roughly £450–£700 a year and pays back in 10–13 years. All figures are estimates.
+- Solar panels in winter: what UK homes really generate: https://homewatt.tech/guides/solar-panels-winter-uk/
+  Short answer: Yes, solar panels work in winter — they run on daylight, not heat — but they make far less: a 4 kWp system generates about 140 kWh in December against about 488 kWh in July (PVGIS, south-facing, central England). November to February together is only about 17% of the year's output, so winter is when the grid does the heavy lifting.
+- Boiler Upgrade Scheme: who qualifies and how much you get: https://homewatt.tech/guides/boiler-upgrade-scheme-uk/
+  Short answer: The Boiler Upgrade Scheme pays &pound;7,500 off an air source or ground source heat pump, &pound;2,500 off an air-to-air heat pump and &pound;5,000 off a biomass boiler in England and Wales. Homes heated by oil or LPG with no mains gas can get &pound;9,000 if they apply by 31 March 2027. Your MCS-certified installer applies for you — you never apply yourself.
+- Heat pump vs boiler running costs: https://homewatt.tech/guides/heat-pump-vs-boiler-running-costs/
+  Short answer: At Ofgem's October–December 2026 cap rates a heat pump at SCOP 3.0 makes heat at about 8.8p per kWh against about 9.4p for a gas boiler at 85% efficiency — roughly a tie. From January 2027 the gap widens (10.9p vs 12.9p) because gas rises faster than electricity. The &pound;7,500 Boiler Upgrade Scheme grant is what makes the switch pay, not the running cost alone.
+- Battery storage cost in the UK by size: https://homewatt.tech/guides/battery-storage-cost-uk/
+  Short answer: A home battery fitted on its own costs a median of &pound;1,300 per kWh under 6 kWh, &pound;890 per kWh for 6–11 kWh and &pound;630 per kWh above 11 kWh (DESNZ 2025/26, MCS-certified installs). So a 5 kWh battery is about &pound;6,500 fitted and a 10 kWh battery about &pound;8,900. Fitted with new panels at the same time, the add-on is usually cheaper — &pound;2,500–&pound;5,000 for 5–10 kWh.
+- Do solar panels need planning permission?: https://homewatt.tech/guides/solar-planning-permission-uk/
+  Short answer: Usually not. Rooftop solar on a house in England is normally permitted development — no planning application — as long as the panels sit within 200mm of the roof slope and no higher than the ridge. You do need permission or consent for listed buildings, and extra rules apply in conservation areas.
 
 ## Tools
 
