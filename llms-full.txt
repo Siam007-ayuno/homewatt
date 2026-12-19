@@ -53,6 +53,11 @@
 - Heat pump vs boiler running costs UK 2026: https://homewatt.tech/guides/heat-pump-vs-boiler-running-costs/
 - Battery storage cost UK 2026: https://homewatt.tech/guides/battery-storage-cost-uk/
 - Do solar panels need planning permission UK 2026: https://homewatt.tech/guides/solar-planning-permission-uk/
+- MCS-certified installers UK 2026: https://homewatt.tech/guides/mcs-certified-installers/
+- Solar quotes compared UK 2026: https://homewatt.tech/guides/solar-quotes-red-flags/
+- East-west roofs and solar UK 2026: https://homewatt.tech/guides/east-west-roof-solar/
+- Solar panels for flats UK 2026: https://homewatt.tech/guides/solar-panels-flats-uk/
+- Home battery payback UK 2026: https://homewatt.tech/guides/home-battery-payback/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -94,6 +99,16 @@
   Short answer: A home battery fitted on its own costs a median of &pound;1,300 per kWh under 6 kWh, &pound;890 per kWh for 6–11 kWh and &pound;630 per kWh above 11 kWh (DESNZ 2025/26, MCS-certified installs). So a 5 kWh battery is about &pound;6,500 fitted and a 10 kWh battery about &pound;8,900. Fitted with new panels at the same time, the add-on is usually cheaper — &pound;2,500–&pound;5,000 for 5–10 kWh.
 - Do solar panels need planning permission?: https://homewatt.tech/guides/solar-planning-permission-uk/
   Short answer: Usually not. Rooftop solar on a house in England is normally permitted development — no planning application — as long as the panels sit within 200mm of the roof slope and no higher than the ridge. You do need permission or consent for listed buildings, and extra rules apply in conservation areas.
+- MCS-certified installers: why it matters: https://homewatt.tech/guides/mcs-certified-installers/
+  Short answer: use an MCS-certified installer fitting MCS-certified products. Without that, you cannot get Smart Export Guarantee payments for the electricity you export — and you cannot add certification to a finished job afterwards. Check any installer free at mcscertified.com/find-an-installer/.
+- Solar quotes compared: red flags: https://homewatt.tech/guides/solar-quotes-red-flags/
+  Short answer: get 3 written, itemised quotes and compare them line by line. Walk away from pressure sales, 'today only' prices, no MCS number, no panel or inverter models named, and no VAT breakdown. A 4 kWp quote far below the DESNZ median of about &pound;6,200 with no explanation is a warning, not a bargain.
+- East-west roofs and solar: https://homewatt.tech/guides/east-west-roof-solar/
+  Short answer: east or west-facing panels make about 80% of what south-facing panels make at a typical 35&deg; pitch (PVGIS: 817 kWh east and 787 kWh west per kWp a year in London, against 1,019 south). A split east-west roof makes about the same total but spreads it across morning and evening — when most homes actually use power.
+- Solar for flats and leasehold homes: https://homewatt.tech/guides/solar-panels-flats-uk/
+  Short answer: you usually cannot put panels on your block's roof — the roof belongs to the freeholder, and you need their written consent under your lease. Planning got easier in England on 27 August 2026, but that changes nothing about the lease. The realistic routes are a communal rooftop system, a plug-in balcony kit up to 800W, or a battery with no panels.
+- Home battery payback maths: https://homewatt.tech/guides/home-battery-payback/
+  Short answer: a battery only pays when it moves cheap electricity into expensive hours. On solar shifting alone, a 10 kWh battery saves about &pound;97 a year — a &pound;8,900 standalone battery would take about 90 years. Charged overnight at about 7p/kWh and used at peak, it saves about &pound;570 a year — about 16 years standalone, or about 6 years as a &pound;3,500 add-on with panels.
 
 ## Tools
 
