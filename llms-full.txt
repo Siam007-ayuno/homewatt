@@ -58,6 +58,11 @@
 - East-west roofs and solar UK 2026: https://homewatt.tech/guides/east-west-roof-solar/
 - Solar panels for flats UK 2026: https://homewatt.tech/guides/solar-panels-flats-uk/
 - Home battery payback UK 2026: https://homewatt.tech/guides/home-battery-payback/
+- EV charger with solar panels UK 2026: https://homewatt.tech/guides/ev-charger-solar-together/
+- Solar panel maintenance cost UK 2026: https://homewatt.tech/guides/solar-panel-maintenance-cost-uk/
+- Solar inverter replacement cost UK 2026: https://homewatt.tech/guides/solar-inverter-replacement-cost-uk/
+- Solar panel warranty UK 2026: https://homewatt.tech/guides/solar-panel-warranty-uk/
+- Ground-mounted solar panels UK 2026: https://homewatt.tech/guides/ground-mounted-solar-panels-uk/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -109,6 +114,16 @@
   Short answer: you usually cannot put panels on your block's roof — the roof belongs to the freeholder, and you need their written consent under your lease. Planning got easier in England on 27 August 2026, but that changes nothing about the lease. The realistic routes are a communal rooftop system, a plug-in balcony kit up to 800W, or a battery with no panels.
 - Home battery payback maths: https://homewatt.tech/guides/home-battery-payback/
   Short answer: a battery only pays when it moves cheap electricity into expensive hours. On solar shifting alone, a 10 kWh battery saves about &pound;97 a year — a &pound;8,900 standalone battery would take about 90 years. Charged overnight at about 7p/kWh and used at peak, it saves about &pound;570 a year — about 16 years standalone, or about 6 years as a &pound;3,500 add-on with panels.
+- EV charger with solar panels: https://homewatt.tech/guides/ev-charger-solar-together/
+  Short answer: a 7kW home charger (&pound;800–&pound;1,200 fitted) and 4 kWp of solar (&pound;5,500–&pound;7,500) work well together — but buy them as two separate jobs with two separate prices. There is no standard bundled price. A 4 kWp system makes about 3,400 kWh a year, and smart charging sends the spare solar to the car instead of exporting it at 12p.
+- Solar panel maintenance cost UK 2026: https://homewatt.tech/guides/solar-panel-maintenance-cost-uk/
+  Short answer: solar panels need very little looking after. Rain does most of the cleaning, and a professional clean costs about &pound;60–&pound;100 every year or two. Budget about &pound;150–&pound;300 for a full service every few years — and about &pound;800 for a new inverter once, after about 12 years.
+- Solar inverter replacement cost UK 2026: https://homewatt.tech/guides/solar-inverter-replacement-cost-uk/
+  Short answer: expect about &pound;800 to replace a solar inverter — the Energy Saving Trust's figure. A like-for-like string inverter usually costs &pound;500–&pound;1,200 fitted; a hybrid (battery-ready) inverter &pound;1,200–&pound;2,500. Plan for it once, after about 10–15 years.
+- Solar panel warranty UK 2026: https://homewatt.tech/guides/solar-panel-warranty-uk/
+  Short answer: there is no single 'solar warranty' — there are four. Product warranty 12–25 years (mainstream panels now 25), performance warranty 25–30 years (typically 80–85% output at year 25), inverter 5–10 years, and workmanship at least 2 years under RECC.
+- Ground-mounted solar panels UK 2026: https://homewatt.tech/guides/ground-mounted-solar-panels-uk/
+  Short answer: a 4 kWp ground-mounted system costs about &pound;8,000–&pound;13,000 fitted — more than the same system on a roof (&pound;5,500–&pound;7,500) because of the frame, foundations and cable trench. And planning permission is almost always needed: permitted development in England covers only 9 m&sup2; of panels, while a typical 4 kWp array needs 25–30 m&sup2; of ground.
 
 ## Tools
 
