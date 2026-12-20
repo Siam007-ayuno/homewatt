@@ -142,7 +142,7 @@
       '<div><b>' + money(d.saving) + ' / yr</b><span>estimated saving</span></div>' +
       '<div><b>~' + d.payback.toFixed(1) + ' yrs</b><span>payback (typical 10–13)</span></div></div>' +
       '<p class="share-place">' + escHtml(d.region) + ' · monthly bill £' + d.bill + ' · about ' + Math.round(d.generation).toLocaleString("en-GB") + ' kWh a year</p>' +
-      '<p class="small">Estimates only — your roof, daytime use and tariff change the number. Email sending isn’t set up yet, so this report is shown here instead of emailed; your email is saved with this estimate so it can be sent once email is ready.</p>';
+      '<p class="small">Estimates only — your roof, daytime use and tariff change the number. Email sending isn’t switched on yet, so this report is shown here instead of emailed; your email is saved with this estimate and we’ll send it when email sending is switched on.</p>';
     form.parentNode.insertBefore(div, form.nextSibling);
     if (div.scrollIntoView) div.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
@@ -180,8 +180,8 @@
       // along only when the visitor fills them in; email-only still works.
       if (fields.name && fields.name.trim()) data.name = fields.name.trim();
       if (fields.town && fields.town.trim()) data.town = fields.town.trim();
-      data.message = "Solar buyer checklist download — email saved so the checklist can be sent once email is set up.";
-      okText = "Saved — your checklist download is below. Email sending isn't set up yet, so we can't email it today; your email is saved so it can be sent once email is set up.";
+      data.message = "Solar buyer checklist download — email saved; the checklist will be emailed when email sending is switched on.";
+      okText = "Saved — your checklist download is below. Email sending isn't switched on yet, so we can't email it today; your email is saved and we'll send it when it is.";
       onOk = function () {
         var dl = document.getElementById("checklistDownload");
         if (dl) {
@@ -196,11 +196,11 @@
         data.message = "VAT deadline alert signup \u2014 email me one reminder before the 0% VAT rate ends on 31 March 2027.";
         // Item 5 honest-wording fix (17 Dec 2026): email sending is NOT set
         // up yet, so never promise the reminder email is on its way.
-        okText = "Saved \u2014 your reminder is saved. Email sending isn't set up yet, so we can't email it today; your email is saved so one reminder can be sent once email is set up.";
+        okText = "Saved \u2014 your reminder is saved. Email sending isn't switched on yet, so we can't email it today; your email is saved and we'll send the one reminder when it is.";
       } else {
         data.message = "Price alert for " + alertFor + " \u2014 tell me if solar prices change in " + alertFor + ".";
         data.town = alertFor;
-        okText = "Saved \u2014 your price alert for " + alertFor + " is saved. Email sending isn't set up yet, so we can't email it today; your email is saved so it can be sent once email is set up.";
+        okText = "Saved \u2014 your price alert for " + alertFor + " is saved. Email sending isn't switched on yet, so we can't email it today; your email is saved and we'll send the alert when it is.";
       }
     } else {
       // Item 4 of 7 (17 Dec 2026) — "email my savings report". The email +
@@ -221,7 +221,7 @@
       if (bill) data.monthly_bill = bill;
       if (fields.postcode) data.postcode = fields.postcode;
       if (fields.town) data.town = fields.town;
-      okText = "Saved \u2014 your full report is below. Email sending isn't set up yet, so we can't email it today; your email is saved with this estimate so it can be sent once email is set up.";
+      okText = "Saved \u2014 your full report is below. Email sending isn't switched on yet, so we can't email it today; your email is saved with this estimate and we'll send the report when it is.";
       onOk = function () { showEstimateReport(form, email); };
     }
     postLead(data, form, btn, origText, okText, onOk);
@@ -233,9 +233,15 @@
     if (!bar) return;
     try { if (sessionStorage.getItem("hw-sticky-dismissed")) return; } catch (e) {}
     bar.hidden = false;
+    /* Premium fix, 21 Dec 2026: reserve the bar's height at the bottom of
+       the page (body.has-sticky-cta) so it never covers content, and lift
+       the chat button above it. The class is removed on dismiss and while
+       a quote form is on screen (the bar slides away then too). */
+    document.body.classList.add("has-sticky-cta");
     var x = $("#stickyCtaX");
     if (x) x.addEventListener("click", function () {
       bar.hidden = true;
+      document.body.classList.remove("has-sticky-cta");
       try { sessionStorage.setItem("hw-sticky-dismissed", "1"); } catch (e) {}
     });
     var cta = $("#stickyCtaBtn");
@@ -255,6 +261,7 @@
         var obs = new IntersectionObserver(function (entries) {
           var anyVisible = entries.some(function (en) { return en.isIntersecting; });
           bar.classList.toggle("off", anyVisible);
+          document.body.classList.toggle("has-sticky-cta", !anyVisible);
         }, { threshold: 0.15 });
         forms.forEach(function (f) { obs.observe(f); });
       }

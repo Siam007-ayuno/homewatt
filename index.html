@@ -44,7 +44,7 @@
 ]
 }
 </script>
-<link rel="stylesheet" href="/styles.css?v=11">
+<link rel="stylesheet" href="/styles.css?v=12">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -397,9 +397,9 @@ resultEl.innerHTML='<p class="result-label">Your estimate</p><div class="big-num
 +'<div class="stat"><b>'+Math.round(generation).toLocaleString("en-GB")+' <i>kWh</i></b><span>generated per year</span></div>'
 +'<div class="stat"><b>'+money(saving*25-costMid)+'</b><span>net over 25 years, est.</span></div></div>'
 +'<p class="assump">Assumes 24p/kWh electricity, 12p/kWh export, '+(battery?"70":"50")+'% self-use. Estimates only — get three written quotes before deciding.</p>'
-+'<button type="button" class="btn" id="quoteCtaBtn">Your estimate: '+moneyRange(costMid)+' — get exact quotes for it →</button>'
++'<button type="button" class="btn" id="quoteCtaBtn"><span class="qcb-price">Your estimate: '+moneyRange(costMid)+'</span><span>Get exact quotes for it →</span></button>'
 +'<button type="button" class="btn copy" id="copyBtn">Copy my estimate</button>'
-+'<form class="mini-form estimate-form" data-type="estimate"><label for="estEmail">Email me this estimate</label><input type="email" id="estEmail" name="email" required placeholder="you@example.com" autocomplete="email"><input type="hidden" name="est_cost" value="'+moneyRange(costMid)+'"><input type="hidden" name="est_saving" value="'+money(saving)+'/year"><input type="hidden" name="system_size" value="'+(kw<=3.5?"3":(kw<=5?"4":"6"))+'"><input type="hidden" name="monthly_bill" value="'+bill+'"><input type="hidden" name="postcode" value="'+postcode+'"><input type="hidden" name="battery" value="'+(battery?"yes":"no")+'"><button class="btn copy" type="submit">Email me this estimate →</button><p class="form-msg" role="status"></p><p class="small">Your report appears on screen straight away. We save your email with this estimate so it can be sent once email is set up — no quote, no spam.</p></form>';
++'<form class="mini-form estimate-form" data-type="estimate"><label for="estEmail">Email me this estimate</label><input type="email" id="estEmail" name="email" required placeholder="you@example.com" autocomplete="email"><input type="hidden" name="est_cost" value="'+moneyRange(costMid)+'"><input type="hidden" name="est_saving" value="'+money(saving)+'/year"><input type="hidden" name="system_size" value="'+(kw<=3.5?"3":(kw<=5?"4":"6"))+'"><input type="hidden" name="monthly_bill" value="'+bill+'"><input type="hidden" name="postcode" value="'+postcode+'"><input type="hidden" name="battery" value="'+(battery?"yes":"no")+'"><button class="btn copy" type="submit">Email me this estimate →</button><p class="form-msg" role="status"></p><p class="small">Your report appears on screen straight away. Your email is saved with this estimate — email sending isn’t switched on yet, so nothing is sent for now. No quote, no spam.</p></form>';
 var summary="HomeWatt estimate: "+kw.toFixed(1)+"kW solar ("+panels+" panels)"+(battery?" with battery":"")+" in the "+region.label+" — "+moneyRange(costMid)+" installed, saving about "+money(saving)+"/year, payback ~"+payback.toFixed(1)+" years.";
 var hwEv=new CustomEvent("hw:estimate",{detail:{kw:kw,panels:panels,costMid:costMid,saving:saving,payback:payback,generation:generation,region:region.label,postcode:postcode,battery:!!battery,bill:bill}});resultEl.dataset.estimate=JSON.stringify(hwEv.detail);document.dispatchEvent(hwEv);
 var qbtn=document.getElementById("quoteCtaBtn");
@@ -419,20 +419,20 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
 }
 function fallbackCopy(text){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}document.body.removeChild(ta);}
 var TOWN_DATA=[
-{name:"London",region:"south",slug:"london",low:6150,high:8400,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=70&auto=format&fit=crop"},
-{name:"Brighton",region:"south",slug:"brighton",low:5850,high:7950,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1655300256335-beef51a914fe?w=600&q=70&auto=format&fit=crop"},
-{name:"Bristol",region:"southwest",slug:"bristol",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70&auto=format&fit=crop"},
-{name:"Exeter",region:"southwest",slug:"exeter",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=600&q=70&auto=format&fit=crop"},
-{name:"Birmingham",region:"midlands",slug:"birmingham",low:5400,high:7350,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?w=600&q=70&auto=format&fit=crop"},
-{name:"Cardiff",region:"midlands",slug:"cardiff",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1723066108565-c97ad671a18c?w=600&q=70&auto=format&fit=crop"},
-{name:"Nottingham",region:"midlands",slug:"nottingham",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=600&q=70&auto=format&fit=crop"},
-{name:"Leicester",region:"midlands",slug:"leicester",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1761158495585-eac721decf1b?w=600&q=70&auto=format&fit=crop"},
-{name:"Manchester",region:"north",slug:"manchester",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1545209463-e2825498edbf?w=600&q=70&auto=format&fit=crop"},
-{name:"Leeds",region:"north",slug:"leeds",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1623696613585-7319e61a5659?w=600&q=70&auto=format&fit=crop"},
-{name:"Sheffield",region:"north",slug:"sheffield",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=600&q=70&auto=format&fit=crop"},
-{name:"Newcastle",region:"north",slug:"newcastle-upon-tyne",low:5150,high:7050,saveLow:450,saveHigh:600,photo:"https://images.unsplash.com/photo-1694327672187-74aa0605314d?w=600&q=70&auto=format&fit=crop"},
-{name:"Edinburgh",region:"scotland",slug:"edinburgh",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70&auto=format&fit=crop"},
-{name:"Glasgow",region:"scotland",slug:"glasgow",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"https://images.unsplash.com/photo-1661930941624-f4b43e3079f1?w=600&q=70&auto=format&fit=crop"}
+{name:"London",region:"south",slug:"london",low:6150,high:8400,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-01.jpg"},
+{name:"Brighton",region:"south",slug:"brighton",low:5850,high:7950,saveLow:450,saveHigh:700,photo:"/assets/towns/photo-02.jpg"},
+{name:"Bristol",region:"southwest",slug:"bristol",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"/assets/towns/photo-03.jpg"},
+{name:"Exeter",region:"southwest",slug:"exeter",low:5500,high:7500,saveLow:450,saveHigh:700,photo:"/assets/towns/photo-04.jpg"},
+{name:"Birmingham",region:"midlands",slug:"birmingham",low:5400,high:7350,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-05.jpg"},
+{name:"Cardiff",region:"midlands",slug:"cardiff",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-06.jpg"},
+{name:"Nottingham",region:"midlands",slug:"nottingham",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-07.jpg"},
+{name:"Leicester",region:"midlands",slug:"leicester",low:5350,high:7300,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-08.jpg"},
+{name:"Manchester",region:"north",slug:"manchester",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-09.jpg"},
+{name:"Leeds",region:"north",slug:"leeds",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-10.jpg"},
+{name:"Sheffield",region:"north",slug:"sheffield",low:5300,high:7200,saveLow:450,saveHigh:650,photo:"/assets/towns/photo-11.jpg"},
+{name:"Newcastle",region:"north",slug:"newcastle-upon-tyne",low:5150,high:7050,saveLow:450,saveHigh:600,photo:"/assets/towns/photo-12.jpg"},
+{name:"Edinburgh",region:"scotland",slug:"edinburgh",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"/assets/towns/photo-13.jpg"},
+{name:"Glasgow",region:"scotland",slug:"glasgow",low:5400,high:7350,saveLow:400,saveHigh:600,photo:"/assets/towns/photo-14.jpg"}
 ];
 var table=document.getElementById("townTable"),rows=[];
 TOWN_DATA.forEach(function(t){
@@ -465,7 +465,7 @@ window.calculate = calculate;
 calculate();
 })();
 </script>
-<script src="/quote.js" defer></script>
+<script src="/quote.js?v=2" defer></script>
 <script src="/tools.js" defer></script>
 <div class="sticky-cta" id="stickyCta" hidden><span class="sticky-text">Get 3 local solar quotes — free</span><button type="button" class="btn" id="stickyCtaBtn">Get my 3 quotes →</button><button type="button" class="sticky-x" id="stickyCtaX" aria-label="Dismiss">×</button></div>
 

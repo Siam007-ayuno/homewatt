@@ -384,6 +384,33 @@ html{scroll-behavior:auto}
 .popular-towns{font-size:14px;margin-top:10px;line-height:1.9}.popular-towns a{text-decoration:underline;text-underline-offset:2px}.popular-towns a:hover{color:var(--amber)}
 .quiz-note{font-size:14px;color:var(--muted);background:var(--mist);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:0 0 18px}
 @media(max-width:640px){.share-nums{grid-template-columns:repeat(2,1fr)}.tool-box{padding:20px 18px}.sticky-cta .sticky-text{font-size:.85rem}}
+/* Premium fixes, 21 Dec 2026 — Fix 1: the sticky bar must never cover content.
+   The [hidden] rule matters: .sticky-cta sets display:flex, which overrides
+   the UA [hidden] style, so without it the dismiss button did nothing. The
+   body padding (set from quote.js via .has-sticky-cta) reserves the bar's
+   height at the bottom of the page; the chat button drops to the corner
+   when the bar is gone and sits above it while it is shown. */
+.sticky-cta[hidden]{display:none}
+@media(max-width:640px){
+  body.has-sticky-cta{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  body .hw-chat-fab{bottom:16px}
+  body.has-sticky-cta .hw-chat-fab{bottom:100px}
+}
+/* Fix 3: guide hero photo + export-rate chart */
+.guide-hero{margin:6px 0 22px}
+.guide-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}
+.guide-hero figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.rate-chart{margin:8px 0 22px}
+.rate-chart h3{font-size:15px;margin:0 0 12px}
+.rate-row{display:grid;grid-template-columns:minmax(170px,230px) 1fr 64px;gap:10px;align-items:center;margin:0 0 10px;font-size:14.5px}
+.rate-row .rate-bar{height:14px;background:var(--mist);border-radius:99px;overflow:hidden}
+.rate-row .rate-bar i{display:block;height:100%;background:var(--amber);border-radius:99px}
+.rate-row .rate-bar i.best{background:var(--green)}
+.rate-row b{text-align:right;white-space:nowrap}
+@media(max-width:560px){.rate-row{grid-template-columns:1fr 56px}.rate-row .rate-label{grid-column:1/-1}}
+/* Fix 4: the calculator's quote button wraps instead of clipping at 390px */
+.calc-result .btn#quoteCtaBtn{white-space:normal;flex-direction:column;gap:2px;line-height:1.35;height:auto;padding:14px 18px}
+.calc-result .btn#quoteCtaBtn .qcb-price{font-weight:800}
 @media(prefers-reduced-motion:reduce){.town-card,.tool-card{transition:none}.town-card:hover .tc-img img{transform:none}}
 
 /* Watt — the HomeWatt guide (rule-based helper, no backend, no cost) */
