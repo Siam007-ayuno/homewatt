@@ -63,6 +63,16 @@
 - Solar inverter replacement cost UK 2026: https://homewatt.tech/guides/solar-inverter-replacement-cost-uk/
 - Solar panel warranty UK 2026: https://homewatt.tech/guides/solar-panel-warranty-uk/
 - Ground-mounted solar panels UK 2026: https://homewatt.tech/guides/ground-mounted-solar-panels-uk/
+- Octopus vs E.ON solar panels compared 2026: https://homewatt.tech/guides/octopus-vs-eon-solar/
+- Energy price cap January 2027: https://homewatt.tech/guides/energy-price-cap-january-2027/
+- Are solar panels worth it in the UK in 2027?: https://homewatt.tech/guides/are-solar-panels-worth-it-uk-2027/
+- Solar panel grants UK 2027: https://homewatt.tech/guides/solar-panel-grants-uk-2027/
+- Best solar export tariffs UK 2027: https://homewatt.tech/guides/best-export-tariffs-uk-2027/
+- Octopus Flux with a battery: https://homewatt.tech/guides/octopus-flux-battery/
+- Plug-in solar panels UK: https://homewatt.tech/guides/plug-in-solar-panels-uk/
+- Solar panel cost for a 4-bed house UK 2026: https://homewatt.tech/guides/solar-panel-cost-4-bed-house/
+- Do solar panels increase house value in the UK?: https://homewatt.tech/guides/solar-panels-house-value-uk/
+- EV charger grant UK 2027: https://homewatt.tech/guides/ev-charger-grant-uk-2027/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -124,6 +134,26 @@
   Short answer: there is no single 'solar warranty' — there are four. Product warranty 12–25 years (mainstream panels now 25), performance warranty 25–30 years (typically 80–85% output at year 25), inverter 5–10 years, and workmanship at least 2 years under RECC.
 - Ground-mounted solar panels UK 2026: https://homewatt.tech/guides/ground-mounted-solar-panels-uk/
   Short answer: a 4 kWp ground-mounted system costs about &pound;8,000–&pound;13,000 fitted — more than the same system on a roof (&pound;5,500–&pound;7,500) because of the frame, foundations and cable trench. And planning permission is almost always needed: permitted development in England covers only 9 m&sup2; of panels, while a typical 4 kWp array needs 25–30 m&sup2; of ground.
+- Octopus vs E.ON solar panels compared: https://homewatt.tech/guides/octopus-vs-eon-solar/
+  Short answer: E.ON is cheaper to buy, Octopus is better on tariffs. E.ON Next publishes 6 panels from &pound;4,995 and 12 panels from &pound;6,495; Octopus publishes from &pound;5,130 for 2 panels and &pound;11,845 for its most popular 12-panel + 10 kWh battery system. But Octopus's Flux tariff pays about 30p per kWh for evening exports, while E.ON's best export rate is 17.5p for 12 months.
+- Energy price cap January 2027: https://homewatt.tech/guides/energy-price-cap-january-2027/
+  Short answer: from 1 January to 31 March 2027 the energy price cap rises 26%, to &pound;2,166 a year for a typical household paying by Direct Debit (was &pound;1,723). Electricity rises to 32.69p per kWh (was 26.32p) and gas to 10.96p per kWh (was 7.97p). Ofgem announced it on 25 November 2026.
+- Are solar panels worth it in the UK in 2027?: https://homewatt.tech/guides/are-solar-panels-worth-it-uk-2027/
+  Short answer: yes, for most homes with a decent roof &mdash; and more so from January 2027, when electricity rises to 32.69p per kWh. A typical 4 kWp system costs &pound;5,500&ndash;&pound;7,500 (about &pound;6,200 at the government median), saves roughly &pound;450&ndash;&pound;700 a year, and pays for itself in 10&ndash;13 years. Panels keep generating for 25 years or more.
+- Solar panel grants UK 2027: https://homewatt.tech/guides/solar-panel-grants-uk-2027/
+  Short answer: there is no universal solar panel grant in 2027. Free panels exist only for low-income households: the Warm Homes: Local Grant in England (EPC D&ndash;G, income usually &pound;36,000 or less, to March 2028). Everyone else gets 0% VAT until 31 March 2027 and can borrow up to &pound;15,000 through the government-backed Warm Homes Loan Scheme &mdash; a loan, not a grant.
+- Best solar export tariffs UK 2027: https://homewatt.tech/guides/best-export-tariffs-uk-2027/
+  Short answer: the best export rate with no strings is Fuse Energy at 13p per kWh &mdash; open to anyone, no import switch needed. The highest rate of all is Good Energy at 25p, but only if Good Energy fitted your solar and battery. Octopus pays 12p flat, or about 30p at the evening peak on Flux with a battery. Rates change &mdash; check the supplier's own page before you switch.
+- Octopus Flux with a battery: https://homewatt.tech/guides/octopus-flux-battery/
+  Short answer: Octopus Flux pays about 30p per kWh for electricity you export between 4pm and 7pm (London 30.31p; Great Britain range 28.90&ndash;31.75p), and charges 16.17p for electricity you import between 2am and 5am. You need solar panels and a battery, Flux as your import tariff, and a half-hourly smart meter. Without a battery, Flux does not make sense.
+- Plug-in solar panels UK: https://homewatt.tech/guides/plug-in-solar-panels-uk/
+  Short answer: plug-in solar is legal in England, Scotland and Wales since 27 August 2026 (SI 2026/848) &mdash; a certified kit of up to 800W AC output that plugs into an ordinary socket. It is not yet legal in Northern Ireland, you may fit only one kit per home, and the kit must be on the ENA Type Test Register and meet the government's product specification. A kit saves roughly &pound;70&ndash;&pound;77 a year south-facing.
+- Solar panel cost for a 4-bed house: https://homewatt.tech/guides/solar-panel-cost-4-bed-house/
+  Short answer: a 4-bed house typically needs 5&ndash;6 kWp of solar panels, costing about &pound;7,500&ndash;&pound;10,000 fitted. The maths: DESNZ's 2025/26 median for 4&ndash;10 kW systems is &pound;1,546 per kW, so 5 kWp works out at about &pound;7,700 and 6 kWp at about &pound;9,300. A 4-bed home uses more electricity than a 3-bed, so it needs a bigger system than the 4 kWp (&pound;5,500&ndash;&pound;7,500) a 3-bed usually gets.
+- Do solar panels increase house value in the UK?: https://homewatt.tech/guides/solar-panels-house-value-uk/
+  Short answer: probably a little, but do not count on it. The two UK studies that measure solar panels directly found a sale-price premium of +0.9&ndash;2% (Solar Energy UK, 2021) and +6.1&ndash;7.1% (Swansea and Birmingham universities, 2024). On a &pound;300,000 home that is roughly &pound;2,700 to &pound;21,300. But estate agents told Which? in April 2026 that valuers often add nothing formally for panels &mdash; they make a home easier to sell, not dearer.
+- EV charger grant UK 2027: https://homewatt.tech/guides/ev-charger-grant-uk-2027/
+  Short answer: the government still pays 75% of the cost, up to &pound;500, towards a home EV charger &mdash; but only if you rent, own a flat, or have only on-street parking. Homeowners with a house and a driveway get nothing. The grants are in their final year and close on 31 March 2027. You must use an OZEV-authorised installer and apply before any work starts.
 
 ## Tools
 
