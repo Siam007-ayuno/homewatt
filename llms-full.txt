@@ -73,6 +73,16 @@
 - Solar panel cost for a 4-bed house UK 2026: https://homewatt.tech/guides/solar-panel-cost-4-bed-house/
 - Do solar panels increase house value in the UK?: https://homewatt.tech/guides/solar-panels-house-value-uk/
 - EV charger grant UK 2027: https://homewatt.tech/guides/ev-charger-grant-uk-2027/
+- Solar panels for new build homes 2026: https://homewatt.tech/guides/solar-panels-new-build-homes/
+- Battery storage without solar UK 2026: https://homewatt.tech/guides/battery-without-solar/
+- Heat pump grants UK 2027: https://homewatt.tech/guides/heat-pump-grants-uk-2027/
+- Solar panel removal cost UK 2026: https://homewatt.tech/guides/solar-panel-removal-cost-uk/
+- Air source vs ground source heat pump UK 2026: https://homewatt.tech/guides/air-source-vs-ground-source-heat-pump/
+- How long do solar panels last? UK lifespan 2026: https://homewatt.tech/guides/how-long-do-solar-panels-last/
+- Solar panel installation process UK 2026: https://homewatt.tech/guides/solar-panel-installation-process-uk/
+- Do solar panels affect home insurance? UK 2026: https://homewatt.tech/guides/solar-panels-home-insurance-uk/
+- How much electricity do solar panels generate UK 2026: https://homewatt.tech/guides/how-much-electricity-do-solar-panels-generate/
+- Solar feed in tariff UK 2026: https://homewatt.tech/guides/solar-feed-in-tariff-uk/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -154,6 +164,26 @@
   Short answer: probably a little, but do not count on it. The two UK studies that measure solar panels directly found a sale-price premium of +0.9&ndash;2% (Solar Energy UK, 2021) and +6.1&ndash;7.1% (Swansea and Birmingham universities, 2024). On a &pound;300,000 home that is roughly &pound;2,700 to &pound;21,300. But estate agents told Which? in April 2026 that valuers often add nothing formally for panels &mdash; they make a home easier to sell, not dearer.
 - EV charger grant UK 2027: https://homewatt.tech/guides/ev-charger-grant-uk-2027/
   Short answer: the government still pays 75% of the cost, up to &pound;500, towards a home EV charger &mdash; but only if you rent, own a flat, or have only on-street parking. Homeowners with a house and a driveway get nothing. The grants are in their final year and close on 31 March 2027. You must use an OZEV-authorised installer and apply before any work starts.
+- Solar panels on new build homes: https://homewatt.tech/guides/solar-panels-new-build-homes/
+  Short answer: solar is now normal on new builds &mdash; almost one in three MCS-certified solar installations in 2026 went on to new-build homes, and 2026 is already a record year with 269,000+ installs. From 2028 the Future Homes Standard means the vast majority of new homes in England get solar panels by default. If you are buying new, check the MCS certificate, who owns the system, and which export tariff it is on.
+- Battery storage without solar: https://homewatt.tech/guides/battery-without-solar/
+  Short answer: yes, a battery can work without solar &mdash; you charge it on cheap overnight electricity (from 6.5p/kWh) and use it in the evening instead of buying at the 32.69p/kWh January 2027 price cap. But the battery alone costs roughly &pound;6,500 for 5 kWh or &pound;8,900 for 10 kWh (DESNZ medians), and the saving is only about 26p per stored kWh, so payback is usually 10 years or more.
+- Heat pump grants UK 2027: https://homewatt.tech/guides/heat-pump-grants-uk-2027/
+  Short answer: the main grant is the Boiler Upgrade Scheme &mdash; &pound;7,500 towards an air source or ground source heat pump in England and Wales, or &pound;9,000 if you are off the gas grid replacing oil or LPG (applications to 31 March 2027). On top of that there is the Warm Homes: Local Grant for lower-income homes, and separate schemes in Scotland and Wales. There is no grant that covers the whole cost.
+- Solar panel removal cost UK: https://homewatt.tech/guides/solar-panel-removal-cost-uk/
+  Short answer: taking a domestic array off and putting it back on the same roof typically costs &pound;500&ndash;&pound;1,200 for the solar work, plus &pound;600&ndash;&pound;2,000 for scaffolding &mdash; roughly &pound;1,000&ndash;&pound;2,900 all-in for a typical 4 kW system. Moving the panels to a different house costs &pound;4,000&ndash;&pound;6,000+ and is almost never worth it.
+- Air source vs ground source heat pump: https://homewatt.tech/guides/air-source-vs-ground-source-heat-pump/
+  Short answer: an air source heat pump costs &pound;8,000&ndash;&pound;14,000 fitted and suits most UK homes; a ground source heat pump costs &pound;15,000&ndash;&pound;35,000 because of the groundworks, but runs more efficiently (SCOP 3.5&ndash;4.5 vs 2.5&ndash;3.5). Both get the same &pound;7,500 Boiler Upgrade Scheme grant. For most homes, air source is the right answer.
+- How long do solar panels last: https://homewatt.tech/guides/how-long-do-solar-panels-last/
+  Short answer: the Energy Saving Trust says solar panels should last 25 years or more &mdash; and well-kept panels keep generating after that, losing only about 0.5% of their output a year. The inverter is the part you will replace, after about 10&ndash;15 years, and a battery after about 10&ndash;12 years.
+- Solar panel installation process UK: https://homewatt.tech/guides/solar-panel-installation-process-uk/
+  Short answer: the panels themselves go on in 1&ndash;2 days, but the full process &mdash; quotes, survey, scaffolding, grid notification and MCS certificate &mdash; usually takes 4&ndash;8 weeks. Your power is off for 1&ndash;2 hours while the electrician connects to the consumer unit. The installer handles the paperwork; you register for export payments yourself.
+- Do solar panels affect home insurance: https://homewatt.tech/guides/solar-panels-home-insurance-uk/
+  Short answer: yes, tell your insurer before the panels go in &mdash; adding solar is a material change to your home, and not declaring it can void a claim even for damage that has nothing to do with the panels. Roof panels are covered by buildings insurance once declared, and the premium usually rises by only &pound;20&ndash;&pound;50 a year, sometimes nothing at all.
+- How much electricity do solar panels generate: https://homewatt.tech/guides/how-much-electricity-do-solar-panels-generate/
+  Short answer: each kWp of panels on an unshaded, south-facing UK roof makes about 850&ndash;1,120 kWh a year, depending on where you live. A typical 4 kWp system makes 3,400&ndash;4,500 kWh a year &mdash; in London about 4,075 kWh, in Birmingham 3,872 kWh, in Glasgow 3,410 kWh. Two-thirds of it comes between April and September.
+- Solar feed in tariff UK: https://homewatt.tech/guides/solar-feed-in-tariff-uk/
+  Short answer: the Feed-in Tariff closed to new applicants on 1 April 2019 &mdash; you cannot join it now. But if your panels were accredited before then, you keep getting paid for up to 20&ndash;25 years, with rates rising each April. You can switch the export half to a Smart Export Guarantee tariff and keep the generation payments.
 
 ## Tools
 
