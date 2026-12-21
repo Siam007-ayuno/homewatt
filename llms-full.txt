@@ -43,7 +43,7 @@
 - Is a solar battery worth it: https://homewatt.tech/guides/solar-battery-worth-it/
 - Heat pump cost UK 2026: https://homewatt.tech/guides/heat-pump-cost-uk/
 - Solar payback period UK 2026: https://homewatt.tech/guides/solar-payback-period-uk/
-- Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-seg/
+- Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-uk-2027/
 - EV charger installation cost UK 2026: https://homewatt.tech/guides/ev-charger-installation-cost-uk/
 - 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/
 - How many solar panels do I need?: https://homewatt.tech/guides/how-many-solar-panels-do-i-need/
@@ -104,8 +104,6 @@
   Short answer: An air source heat pump typically costs £10,500–£15,500 installed before the grant (estimate; DESNZ median £12,826, Jul–Sep 2026). The Boiler Upgrade Scheme pays £7,500 towards it — £9,000 for off-gas-grid homes heated by oil or LPG, for applications made by 31 March 2027 — so most homes pay about £3,000–£8,000 after the grant (about £5,326 at the median). Running costs are close to a gas boiler for a well-insulated home — and higher for a draughty one.
 - Solar payback period UK 2026: https://homewatt.tech/guides/solar-payback-period-uk/
   Short answer: Most UK homes see solar pay for itself in 10–13 years through bill savings plus export payments, and panels typically generate for 25 years or more. The simple maths: a £6,200 system saving about £550 a year pays back in roughly 11 years. South-facing roofs, high daytime use and a good export tariff shorten it; heavy shading and low usage stretch it.
-- Best export tariffs (SEG) UK 2026: https://homewatt.tech/guides/best-export-tariffs-seg/
-  Short answer: Fuse Energy pays 13p per kWh to anyone (Single Rate Variable Export — no import switch needed, variable, reviewed quarterly). Other open tariffs pay 4.1p–6p per kWh (Octopus SEG 4.1p, E.ON Next Flex 6p). Tied tariffs pay 12p–13p (Outgoing Octopus 12p, E.ON Next Exclusive 13p) but only if you also buy your electricity from them, and installer-tied rates reach 25p (Good Energy Solar Savings Exclusive, solar + battery fitted by Good Energy, 12 months). Rates change, so check the supplier’s page before you switch. Rates checked December 2026.
 - EV charger installation cost UK 2026: https://homewatt.tech/guides/ev-charger-installation-cost-uk/
   A standard 7kW smart home charger costs £800–£1,200 fully installed in the UK in 2026 (estimate) — charger, fitting, cabling, testing and certification included. Complex jobs with a consumer unit upgrade or a long cable run cost £1,200–£2,500+. Renters and flat owners may get up to £500 back from the government grant — but homeowners with a driveway cannot.
 - 0% VAT on solar ends 31 March 2027: https://homewatt.tech/guides/solar-vat-ends-march-2027/

@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/guides/best-export-tariffs-seg/",
+      "destination": "/guides/best-export-tariffs-uk-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/best-export-tariffs-seg",
+      "destination": "/guides/best-export-tariffs-uk-2027/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

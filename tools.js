@@ -277,7 +277,7 @@ function initCompare() {
     expOut.innerHTML = '<table class="cmp-table"><tr><th>Export tariff</th><th>Rate</th><th>You earn (at ' + fmt(kwh) + ' kWh exported)</th></tr>' + rows +
       '<tr><td><strong>Other suppliers</strong><br><span class="small">Rates change often.</span></td><td>Check supplier</td><td>\u2014</td></tr></table>' +
       '<p class="small">Rates as published by the suppliers, checked December 2026. SEG rates change \u2014 check the supplier\u2019s own SEG page before deciding. ' +
-      '<a href="/guides/best-export-tariffs-seg/">Best export tariffs, explained</a>.</p>';
+      '<a href="/guides/best-export-tariffs-uk-2027/">Best export tariffs, explained</a>.</p>';
   }
   on(expKwh, 'input', expCalc); on(expKwh, 'change', expCalc);
   expCalc();
