@@ -439,7 +439,7 @@ TOWN_DATA.forEach(function(t){
 var region=REGIONS[t.region],generation=4*region.yieldPerKw;
 var card=document.createElement("a");card.className="town-card";card.href="/solar-panels/"+t.slug+"/";
 card.setAttribute("data-town",t.name.toLowerCase());card.setAttribute("data-region",t.region);
-card.innerHTML='<span class="tc-img"><img src="'+t.photo+'" alt="Solar panels on a UK rooftop" loading="lazy" decoding="async" width="600" height="400" onerror="this.remove()"></span>'
+card.innerHTML='<span class="tc-img"><img src="'+t.photo+'" alt="Solar panels on a UK rooftop — solar panel costs in "+t.name+"" loading="lazy" decoding="async" width="600" height="400" onerror="this.remove()"></span>'
 +'<span class="tc-body"><span class="tc-name">Solar panels in '+t.name+'</span>'
 +'<span class="tc-cost">4 kWp from '+money(t.low)+'</span>'
 +'<span class="tc-save">Save '+money(t.saveLow)+'–'+money(t.saveHigh)+'/yr · '+generation.toLocaleString("en-GB")+' kWh/yr</span></span>';

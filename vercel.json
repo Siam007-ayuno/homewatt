@@ -1,4 +1,5 @@
 {
+  "trailingSlash": true,
   "redirects": [
     {
       "source": "/guides/best-export-tariffs-seg/",
@@ -8,6 +9,16 @@
     {
       "source": "/guides/best-export-tariffs-seg",
       "destination": "/guides/best-export-tariffs-uk-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/solar-panel-cost/",
+      "destination": "/guides/solar-panel-cost-uk/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/solar-panel-cost",
+      "destination": "/guides/solar-panel-cost-uk/",
       "permanent": true
     }
   ],

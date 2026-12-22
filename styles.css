@@ -400,6 +400,10 @@ html{scroll-behavior:auto}
 .guide-hero{margin:6px 0 22px}
 .guide-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}
 .guide-hero figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+/* Town hero photo (23 Dec 2026): one self-hosted photo per town page. */
+.town-photo{margin:6px 0 22px}
+.town-photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block}
+.town-photo figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .rate-chart{margin:8px 0 22px}
 .rate-chart h3{font-size:15px;margin:0 0 12px}
 .rate-row{display:grid;grid-template-columns:minmax(170px,230px) 1fr 64px;gap:10px;align-items:center;margin:0 0 10px;font-size:14.5px}
