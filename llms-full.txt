@@ -83,6 +83,16 @@
 - Do solar panels affect home insurance? UK 2026: https://homewatt.tech/guides/solar-panels-home-insurance-uk/
 - How much electricity do solar panels generate UK 2026: https://homewatt.tech/guides/how-much-electricity-do-solar-panels-generate/
 - Solar feed in tariff UK 2026: https://homewatt.tech/guides/solar-feed-in-tariff-uk/
+- Best Solar Panels UK 2027: The Ones Installers Actually Fit: https://homewatt.tech/guides/best-solar-panels-uk-2027/
+- What Size Solar Battery Do I Need? UK Sizing Guide 2026: https://homewatt.tech/guides/what-size-solar-battery-do-i-need/
+- How Noisy Are Heat Pumps? The 37 dB Rule, Explained: https://homewatt.tech/guides/heat-pump-noise-uk/
+- How Much Does It Cost to Charge an EV at Home? UK 2026: https://homewatt.tech/guides/ev-home-charging-cost-uk/
+- Intelligent Octopus Go 2026: 6.5p Charging, Three Versions and the Catch: https://homewatt.tech/guides/intelligent-octopus-go/
+- Solar Panel Scams UK: The 7 Red Flags and the 60-Second Check: https://homewatt.tech/guides/solar-panel-scams-uk/
+- Solar Panels on a North-Facing Roof: What You Actually Get: https://homewatt.tech/guides/north-facing-roof-solar-uk/
+- Do Solar Panels Work on Cloudy Days? The Real Numbers: https://homewatt.tech/guides/solar-panels-cloudy-weather-uk/
+- Heat Pump or Solar Panels First? The Decision Framework: https://homewatt.tech/guides/heat-pump-or-solar-panels-first/
+- Solar Panels in Scotland: Grants, Rules and Output: https://homewatt.tech/guides/solar-panels-scotland/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -182,6 +192,26 @@
   Short answer: each kWp of panels on an unshaded, south-facing UK roof makes about 850&ndash;1,120 kWh a year, depending on where you live. A typical 4 kWp system makes 3,400&ndash;4,500 kWh a year &mdash; in London about 4,075 kWh, in Birmingham 3,872 kWh, in Glasgow 3,410 kWh. Two-thirds of it comes between April and September.
 - Solar feed in tariff UK: https://homewatt.tech/guides/solar-feed-in-tariff-uk/
   Short answer: the Feed-in Tariff closed to new applicants on 1 April 2019 &mdash; you cannot join it now. But if your panels were accredited before then, you keep getting paid for up to 20&ndash;25 years, with rates rising each April. You can switch the export half to a Smart Export Guarantee tariff and keep the generation payments.
+- Best solar panels in the UK for 2027: https://homewatt.tech/guides/best-solar-panels-uk-2027/
+  Short answer: the most efficient home panels in the UK for 2027 are the Aiko Neostar 3S+ (24.5%) and the LONGi Hi-MO X10 (24.74%), both back-contact designs. The REC Alpha Pure-RX (22.6%) is less efficient but guarantees the most output after 25 years (92%). For most roofs a 22–23% panel from JA Solar, Jinko or Trina is the better buy &mdash; efficiency only matters when roof space is the limit.
+- What size solar battery do I need?: https://homewatt.tech/guides/what-size-solar-battery-do-i-need/
+  Short answer: most UK homes need a 5&ndash;10 kWh battery. Size it to your evening use &mdash; the electricity you use after the sun goes down &mdash; not to your whole day's use. A typical home uses 2,500 kWh a year (Ofgem), about 6.8 kWh a day, so a 5 kWh battery covers a low-use evening and 10 kWh covers a busy one. Bigger than that usually wastes money.
+- How noisy are heat pumps?: https://homewatt.tech/guides/heat-pump-noise-uk/
+  Short answer: a heat pump is about as loud as a quiet conversation or a fridge hum at your neighbour's window &mdash; the planning limit in England and Wales is 37 dB(A), measured 1 metre from your neighbour's nearest habitable-room window or door. Most modern units pass it if they are sited sensibly. The old 42 dB figure you will still see online is not the current limit in England.
+- How much does it cost to charge an EV at home?: https://homewatt.tech/guides/ev-home-charging-cost-uk/
+  Short answer: a full charge of a typical 60 kWh EV costs &pound;3.90 on an overnight EV tariff (Intelligent Octopus Go Max, 6.5p/kWh) &mdash; about 2p a mile. The same charge on the January 2027 price cap (32.69p/kWh) costs &pound;19.61, about 9p a mile. Home charging is cheap only if you charge overnight on the right tariff; on the standard rate it costs five times as much.
+- Intelligent Octopus Go explained: https://homewatt.tech/guides/intelligent-octopus-go/
+  Short answer: Intelligent Octopus Go charges your EV at 6.5p/kWh overnight on the Max version &mdash; the rate Octopus advertises as &ldquo;from 6.5p&rdquo; &mdash; for six hours a night, 23:30&ndash;05:30, for the whole home. But there are three versions on sale (6.5p, 9.9p and an 8.2p 12-month fix), the day rate is higher than the price cap, and smart charging is capped at six hours a day. The headline rate is real; the catch is everything around it.
+- Solar panel scams in the UK: https://homewatt.tech/guides/solar-panel-scams-uk/
+  Short answer: the fastest scam test takes 60 seconds &mdash; search the company on mcscertified.com/find-an-installer and check it is MCS-certified for solar, then check RECC membership at recc.org.uk. If it is not on both lists, walk away. MCS never cold-calls, no real installer asks for more than a 25% deposit, and no genuine quote is written without a site survey.
+- Solar panels on a north-facing roof: https://homewatt.tech/guides/north-facing-roof-solar-uk/
+  Short answer: a north-facing roof does generate solar power &mdash; about half what a south-facing roof makes at the usual 35&deg; pitch (London 53%, Manchester 56%, Edinburgh 52%). But pitch matters more than direction: a shallow north roof at 15&deg; makes 70&ndash;75% of south-facing output. The payback roughly doubles, to about 17 years, so north-facing solar only makes sense if the roof is shallow, the system is cheap, or you use most of the power yourself.
+- Do solar panels work on cloudy days?: https://homewatt.tech/guides/solar-panels-cloudy-weather-uk/
+  Short answer: yes &mdash; solar panels still work on cloudy days, just at lower output. Heavy overcast gives 10&ndash;25% of peak output, light or broken cloud gives 50&ndash;80%. And cloud is not the problem people think it is: more than half of Scotland's annual sunlight arrives as diffuse light, and panels use it. The season matters far more than any single cloudy day &mdash; November to February together make only about a sixth of the year's generation.
+- Heat pump or solar panels first?: https://homewatt.tech/guides/heat-pump-or-solar-panels-first/
+  Short answer: there is no single winner &mdash; it depends on your home. If your boiler is dying, the heat pump comes first (with the &pound;7,500 Boiler Upgrade Scheme grant). If your boiler is fine and your roof is good, solar comes first (4 kWp at &pound;5,500&ndash;&pound;7,500, paying back in 10&ndash;13 years). And if your home leaks heat, neither comes first &mdash; insulation does. Work through the framework below, in order.
+- Solar panels in Scotland: https://homewatt.tech/guides/solar-panels-scotland/
+  Short answer: Scotland has no grant for standard solar panels &mdash; Home Energy Scotland stopped funding solar PV and batteries on 6 June 2024. What still helps is 0% VAT until 31 March 2027, the UK-wide Warm Homes Loan (up to &pound;15,000 for solar), and Warmer Homes Scotland for eligible low-income households. And Scottish panels still work well: Glasgow makes about 853 kWh per kWp a year, roughly 84% of London.
 
 ## Tools
 
