@@ -93,6 +93,16 @@
 - Do Solar Panels Work on Cloudy Days? The Real Numbers: https://homewatt.tech/guides/solar-panels-cloudy-weather-uk/
 - Heat Pump or Solar Panels First? The Decision Framework: https://homewatt.tech/guides/heat-pump-or-solar-panels-first/
 - Solar Panels in Scotland: Grants, Rules and Output: https://homewatt.tech/guides/solar-panels-scotland/
+- Solar Panels in Wales: Nest, Grants and the Rules: https://homewatt.tech/guides/solar-panels-wales/
+- Solar Panels in Northern Ireland: Grants, VAT and Export: https://homewatt.tech/guides/solar-panels-northern-ireland/
+- What Size Heat Pump Do I Need? kW by Home Type: https://homewatt.tech/guides/what-size-heat-pump-do-i-need/
+- Best Home Batteries UK 2027: Powerwall 3 vs the Rest: https://homewatt.tech/guides/best-solar-batteries-uk-2027/
+- Solar Panels + Battery Cost UK: Package Prices by Size: https://homewatt.tech/guides/solar-panels-battery-cost-uk/
+- Best Heat Pump Tariffs UK 2027: Cosy vs the Rest: https://homewatt.tech/guides/best-heat-pump-tariffs-uk/
+- Solar Panel Cost for a 2-Bed House UK 2026: https://homewatt.tech/guides/solar-panel-cost-2-bed-house/
+- Do Solar Panels Improve Your EPC Rating? UK: https://homewatt.tech/guides/solar-panels-epc-rating/
+- Heat Pump Installation: The Process, Day by Day: https://homewatt.tech/guides/heat-pump-installation-process-uk/
+- Tethered vs Untethered EV Charger: Which Should You Buy?: https://homewatt.tech/guides/tethered-vs-untethered-ev-charger/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/

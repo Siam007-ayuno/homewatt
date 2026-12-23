@@ -93,6 +93,16 @@
 - Do Solar Panels Work on Cloudy Days? The Real Numbers: https://homewatt.tech/guides/solar-panels-cloudy-weather-uk/
 - Heat Pump or Solar Panels First? The Decision Framework: https://homewatt.tech/guides/heat-pump-or-solar-panels-first/
 - Solar Panels in Scotland: Grants, Rules and Output: https://homewatt.tech/guides/solar-panels-scotland/
+- Solar Panels in Wales: Nest, Grants and the Rules: https://homewatt.tech/guides/solar-panels-wales/
+- Solar Panels in Northern Ireland: Grants, VAT and Export: https://homewatt.tech/guides/solar-panels-northern-ireland/
+- What Size Heat Pump Do I Need? kW by Home Type: https://homewatt.tech/guides/what-size-heat-pump-do-i-need/
+- Best Home Batteries UK 2027: Powerwall 3 vs the Rest: https://homewatt.tech/guides/best-solar-batteries-uk-2027/
+- Solar Panels + Battery Cost UK: Package Prices by Size: https://homewatt.tech/guides/solar-panels-battery-cost-uk/
+- Best Heat Pump Tariffs UK 2027: Cosy vs the Rest: https://homewatt.tech/guides/best-heat-pump-tariffs-uk/
+- Solar Panel Cost for a 2-Bed House UK 2026: https://homewatt.tech/guides/solar-panel-cost-2-bed-house/
+- Do Solar Panels Improve Your EPC Rating? UK: https://homewatt.tech/guides/solar-panels-epc-rating/
+- Heat Pump Installation: The Process, Day by Day: https://homewatt.tech/guides/heat-pump-installation-process-uk/
+- Tethered vs Untethered EV Charger: Which Should You Buy?: https://homewatt.tech/guides/tethered-vs-untethered-ev-charger/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -212,6 +222,26 @@
   Short answer: there is no single winner &mdash; it depends on your home. If your boiler is dying, the heat pump comes first (with the &pound;7,500 Boiler Upgrade Scheme grant). If your boiler is fine and your roof is good, solar comes first (4 kWp at &pound;5,500&ndash;&pound;7,500, paying back in 10&ndash;13 years). And if your home leaks heat, neither comes first &mdash; insulation does. Work through the framework below, in order.
 - Solar panels in Scotland: https://homewatt.tech/guides/solar-panels-scotland/
   Short answer: Scotland has no grant for standard solar panels &mdash; Home Energy Scotland stopped funding solar PV and batteries on 6 June 2024. What still helps is 0% VAT until 31 March 2027, the UK-wide Warm Homes Loan (up to &pound;15,000 for solar), and Warmer Homes Scotland for eligible low-income households. And Scottish panels still work well: Glasgow makes about 853 kWh per kWp a year, roughly 84% of London.
+- Solar panels in Wales: https://homewatt.tech/guides/solar-panels-wales/
+  Short answer: Wales has no grant that pays for solar panels for every homeowner — but two Welsh schemes do most of the work. Nest can fit solar panels free as part of a package for owners and private renters on a means-tested benefit or low income, in a home rated EPC 54 (E) or less. Everyone else can borrow &pound;1,000&ndash;&pound;25,000 interest-free through Green Homes Wales. On top of that, solar carries 0% VAT until 31 March 2027 and the Smart Export Guarantee pays for exported electricity.
+- Solar panels in Northern Ireland: https://homewatt.tech/guides/solar-panels-northern-ireland/
+  Short answer: Northern Ireland has no general grant for solar panels — nidirect says so plainly. The one fully funded route, NISEP's Toasty Homes package (heat pump + solar + battery), is fully allocated for 2026/27 and its waiting list is full. What still helps is 0% VAT until 31 March 2027, the UK-wide Warm Homes Loan (up to &pound;15,000), and Power NI's export tariff of 11.88p per kWh for the tariff year to 30 September 2027. The Smart Export Guarantee does not apply in Northern Ireland.
+- What size heat pump do I need?: https://homewatt.tech/guides/what-size-heat-pump-do-i-need/
+  Short answer: size a heat pump by your home's design heat loss — the heat it loses on the coldest day — not by the kW rating of the boiler it replaces. The median air source heat pump fitted under the Boiler Upgrade Scheme in 2026 was 8 kW, with the middle half between 6 and 10.8 kW. A modern 3-bed semi usually needs 6&ndash;8 kW; an older, poorly insulated 4-bed detached can need 10&ndash;14 kW. The only number that counts is the one from a room-by-room heat loss survey.
+- Best home batteries in the UK for 2027: https://homewatt.tech/guides/best-solar-batteries-uk-2027/
+  Short answer: the best home battery in the UK for 2027 is the Tesla Powerwall 3 — 13.5 kWh usable, up to 11.04 kW of output, a built-in hybrid inverter, a live 10-year warranty, and a published installed price of &pound;7,999 from Octopus. The budget pick is Fox ESS (5.12&ndash;10.24 kWh, LFP, 10-year warranty, about &pound;3,500&ndash;&pound;7,000 installed). Do not buy GivEnergy for a new install: GivEnergy Ltd entered administration on 9 April 2026, stopped trading, and its hardware warranties are no longer honoured.
+- Solar panels and battery cost in the UK: https://homewatt.tech/guides/solar-panels-battery-cost-uk/
+  Short answer: a typical 4 kWp solar system with a 5 kWh battery costs &pound;8,500&ndash;&pound;11,500 fitted, and the same panels with a 10 kWh battery cost &pound;10,500&ndash;&pound;13,000 — both at 0% VAT, from 15–16 published prices read on 20 December 2026. Adding a battery at the same time as the panels costs about &pound;2,500&ndash;&pound;6,000; adding one later costs &pound;800&ndash;&pound;2,000 more, because the scaffold and some of the labour are paid twice.
+- Best heat pump tariffs in the UK for 2027: https://homewatt.tech/guides/best-heat-pump-tariffs-uk/
+  Short answer: the best heat pump tariff in the UK is Cosy Octopus — about 14.0p per kWh in its eight cheap hours a day, against about 28.5p at the standard rate and 42.8p at the 16:00&ndash;19:00 peak. The runner-up is E.ON Next Pumped at about 18.3p overnight (22:00&ndash;06:00). Both need a smart meter with half-hourly readings. OVO's Heat Pump Plus is not on this list: OVO withdrew it on 1 February 2026, so older comparisons that still list it are out of date.
+- Solar panel cost for a 2-bed house: https://homewatt.tech/guides/solar-panel-cost-2-bed-house/
+  Short answer: solar panels for a typical 2-bed house cost &pound;4,500&ndash;&pound;6,000 fitted for a 3 kWp system (6&ndash;8 panels at 440&ndash;500 W), or about &pound;4,800 at the government's DESNZ median of &pound;1,595 per kW. Add a 5 kWh battery and the package is &pound;8,000&ndash;&pound;11,000. A south-facing 3 kWp system in southern England makes about 2,400&ndash;3,000 kWh a year — close to a 2-bed home's annual use.
+- Do solar panels improve your EPC rating?: https://homewatt.tech/guides/solar-panels-epc-rating/
+  Short answer: yes — a typical 4 kWp solar system adds about 6&ndash;15 SAP points to your EPC score, with most homes landing around 8&ndash;12. That is often enough to move a band: a D-rated home at 62 plus 8 points becomes a C at 70. But the band only changes near a boundary, and the EPC does not update itself — you need a new assessment after the install. For landlords, the stakes are higher: rented homes must reach the equivalent of EPC C by 1 October 2030 under confirmed government policy (not yet law).
+- Heat pump installation: the process, day by day: https://homewatt.tech/guides/heat-pump-installation-process-uk/
+  Short answer: a heat pump install takes 2&ndash;5 days on site for an air source system (5&ndash;10 days for ground source), but the whole process from first survey to switch-on usually takes 4&ndash;8 weeks. Most of that time is the survey, the design and the grant paperwork — not the fitting. The one hard deadline is the Boiler Upgrade Scheme voucher: once it is issued, the work must be finished, commissioned and the voucher redeemed within 3 months for air source (6 months for ground source).
+- Tethered vs untethered EV charger: which should you buy?: https://homewatt.tech/guides/tethered-vs-untethered-ev-charger/
+  Short answer: a tethered charger has its cable fixed to the unit — grab it and plug in. An untethered charger is a socket, and you bring your own lead. They charge at the same speed, with the same smart features and the same tariffs. Tethered costs &pound;0&ndash;&pound;50 more than the same untethered unit at Pod Point, Ohme and myenergi — but an untethered charger needs a Type 2 cable of your own, which costs &pound;80&ndash;&pound;200. For most one-car driveway homes, tethered is the better buy.
 
 ## Tools
 
