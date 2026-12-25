@@ -463,7 +463,7 @@ html{scroll-behavior:auto}
 @media(prefers-reduced-motion:reduce){.hw-chat,.hw-chat-fab{transition:none}}
 
 /* Postcode/town finder (homepage hero, dark background) — item 1 of 7, 17 Dec 2026.
-   Town-name search only: the 400-town data pack has no postcode mapping, so a
+   Town-name search only: the 450-town data pack has no postcode mapping, so a
    postcode alone is never guessed at — the finder says so honestly. */
 .hw-finder{margin:0 0 44px;max-width:560px}
 .hw-finder label{display:block;font-size:.86rem;font-weight:600;letter-spacing:.04em;color:#b9cec2;margin:0 0 10px}

@@ -9,7 +9,7 @@
 ## What HomeWatt is
 
 - Independent cost guide run by SAIF SIAM. Contact: hello@homewatt.tech
-- 400 UK towns with local solar costs, savings and installer quotes
+- 450 UK towns with local solar costs, savings and installer quotes
 - Free solar savings calculator (no sign-up, assumptions shown)
 - Honest guides, including when the answer is "don't buy yet"
 - Homeowners never pay. When a homeowner asks for quotes, installers pay
@@ -113,6 +113,106 @@
 - Solar Panel Bird Proofing Cost UK: Pigeon Proofing Prices: https://homewatt.tech/guides/solar-panel-bird-proofing-cost-uk/
 - Octopus Agile Explained: Plunge Pricing, Solar and Batteries: https://homewatt.tech/guides/octopus-agile-explained/
 - Heat Pump Servicing and Maintenance Cost UK 2026: https://homewatt.tech/guides/heat-pump-servicing-cost-uk/
+- Best Heat Pump Brands UK 2027: Daikin vs Vaillant vs Mitsubishi: https://homewatt.tech/guides/best-heat-pump-brands-uk-2027/
+- Solar Panels England 2027: Grants, Planning Rules and Output: https://homewatt.tech/guides/solar-panels-england/
+- How Long Do Solar Batteries Last UK? Lifespan, Cycles, Warranties: https://homewatt.tech/guides/how-long-do-solar-batteries-last-uk/
+- Do I Need New Radiators With a Heat Pump? UK Sizing and Costs: https://homewatt.tech/guides/heat-pump-radiators-uk/
+- Selling House With Solar Panels UK: Owned vs Leased Guide 2027: https://homewatt.tech/guides/selling-house-with-solar-panels-uk/
+- Microinverters vs String Inverters UK: Which Wins on Your Roof?: https://homewatt.tech/guides/microinverters-vs-string-inverters-uk/
+- Solar Panel Cost 5 Bed House UK: 6–8 kWp Worked Example 2027: https://homewatt.tech/guides/solar-panel-cost-5-bed-house/
+- Best Time to Install Solar Panels UK 2027: Spring Is the Sweet Spot: https://homewatt.tech/guides/best-time-to-install-solar-panels-uk/
+- EV Charger Types UK: 3-Pin vs 7 kW vs 22 kW Explained 2027: https://homewatt.tech/guides/ev-charger-types-uk/
+- New Consumer Unit Solar Panels EV Charger UK: Do You Need One?: https://homewatt.tech/guides/consumer-unit-solar-ev-charger-uk/
+- Solar Panel Cost 1 Bed Flat UK: Price, Size & Payback: https://homewatt.tech/guides/solar-panel-cost-1-bed-flat-uk/
+- Solar Panel Cost Bungalow UK: Price, Size & Scaffolding: https://homewatt.tech/guides/solar-panel-cost-bungalow-uk/
+- Solar Panel Cost Detached House UK: 5–6 kWp Prices: https://homewatt.tech/guides/solar-panel-cost-detached-house-uk/
+- Solar Panel Cost Semi-Detached House UK: 4 kW Prices: https://homewatt.tech/guides/solar-panel-cost-semi-detached-house-uk/
+- Solar Panel Cost Terraced House UK: 3–4 kW Prices: https://homewatt.tech/guides/solar-panel-cost-terraced-house-uk/
+- Solar Panels Slate Roof UK: Cost, Fixings & Breakages: https://homewatt.tech/guides/solar-panels-slate-roof-uk/
+- Solar Panels Tile Roof UK: Concrete vs Clay vs Pantile: https://homewatt.tech/guides/solar-panels-tile-roof-uk/
+- Solar Panels Metal Roof UK: Standing Seam vs Corrugated: https://homewatt.tech/guides/solar-panels-metal-roof-uk/
+- Solar Panels Conservatory Roof UK: Glass vs Solid Roofs: https://homewatt.tech/guides/solar-panels-conservatory-roof-uk/
+- Solar Panel Cleaning Cost UK: Per-Panel Prices & Is It Worth It: https://homewatt.tech/guides/solar-panel-cleaning-cost-uk/
+- Solar Panel Output by Month UK: Every Month, per kWp: https://homewatt.tech/guides/solar-panel-output-by-month-uk/
+- Solar Panels in Shade UK: How Much Output You Lose & Fixes: https://homewatt.tech/guides/solar-panels-in-shade-uk/
+- Solar Panel Degradation Rate UK: How Fast Output Falls: https://homewatt.tech/guides/solar-panel-degradation-rate-uk/
+- Solar Panel Size Dimensions UK: One Panel, Weight & Load: https://homewatt.tech/guides/solar-panel-size-dimensions-uk/
+- How Much Roof Space Do Solar Panels Need UK? By Size: https://homewatt.tech/guides/solar-panel-roof-space-needed-uk/
+- Solar Panels Garage Roof UK: Cost, Cable Run & Payback: https://homewatt.tech/guides/solar-panels-garage-roof-uk/
+- Solar Panels for Landlords UK: EPC C 2030, Costs & Returns: https://homewatt.tech/guides/solar-panels-for-landlords-uk/
+- Solar Panels Rented Home Tenants UK: Rights & Plug-In Kits: https://homewatt.tech/guides/solar-panels-rented-home-uk/
+- Solar Panels Heat Pump Together Cost UK: Combined Prices: https://homewatt.tech/guides/solar-panels-heat-pump-together-cost-uk/
+- Solar Panel Recycling UK: WEEE Rules, Who Pays & Costs: https://homewatt.tech/guides/solar-panel-recycling-uk/
+- Solar Panels Mortgage UK: Owned vs Leased & Green Deals: https://homewatt.tech/guides/solar-panels-mortgage-uk/
+- Solar Panel Monitoring App UK: SolarEdge vs Enphase & More: https://homewatt.tech/guides/solar-panel-monitoring-apps-uk/
+- Solar Panels Conservation Area UK: Permission & Fees: https://homewatt.tech/guides/solar-panels-conservation-area-uk/
+- Solar Panel Fire Risk UK: Evidence, Causes & How to Stay Safe: https://homewatt.tech/guides/solar-panel-fire-safety-uk/
+- Solar Panels Loft Conversion UK: Dormers, Planning & Output: https://homewatt.tech/guides/solar-panels-loft-conversion-uk/
+- Solar Panels Snow UK: Output Loss & What to Do: https://homewatt.tech/guides/solar-panels-snow-uk/
+- Solar Panel Payback by Region UK: South West to Scotland: https://homewatt.tech/guides/solar-panel-payback-by-region-uk/
+- Solar Panels Barn Farm Building UK: Planning & Payback: https://homewatt.tech/guides/solar-panels-barn-roof-uk/
+- Solar Panel Insurance Claim UK: Storm Damage & How to Claim: https://homewatt.tech/guides/solar-panel-insurance-claim-uk/
+- Solar Panels Shed Roof UK: Off-Grid Kits vs Grid-Tied: https://homewatt.tech/guides/solar-panels-shed-roof-uk/
+- Heat Pump Running Costs 3 Bed House UK: £1,121–£1,308 a Year: https://homewatt.tech/guides/heat-pump-running-costs-3-bed-house-uk/
+- Heat Pump Running Costs 4 Bed House UK: £1,541–£1,798 a Year: https://homewatt.tech/guides/heat-pump-running-costs-4-bed-house-uk/
+- Heat Pump Running Costs 2 Bed House UK: £701–£817 a Year: https://homewatt.tech/guides/heat-pump-running-costs-2-bed-house-uk/
+- Heat Pump vs Oil Boiler Running Costs UK: Break-Even SCOP 3.1: https://homewatt.tech/guides/heat-pump-vs-oil-boiler-running-costs-uk/
+- Heat Pump vs Electric Boiler UK: £1,090 vs £3,269 a Year: https://homewatt.tech/guides/heat-pump-vs-electric-boiler-uk/
+- Heat Pump vs Storage Heaters UK: Is Replacing Economy 7 Worth It?: https://homewatt.tech/guides/heat-pump-vs-storage-heaters-uk/
+- Hybrid Heat Pump Gas Boiler Cost UK: £7,000–£14,000, No Grant: https://homewatt.tech/guides/hybrid-heat-pump-gas-boiler-cost-uk/
+- Air to Air Heat Pump Cost UK: £1,500–£12,000 Fitted: https://homewatt.tech/guides/air-to-air-heat-pump-cost-uk/
+- Heat Pump in a Flat UK: Leasehold, Planning and Noise Rules: https://homewatt.tech/guides/heat-pump-in-a-flat-uk/
+- Heat Pump in Old House UK: Victorian and Solid-Wall Homes: https://homewatt.tech/guides/heat-pump-in-old-house-uk/
+- Heat Pump COP SCOP Explained UK: What the Numbers Really Mean: https://homewatt.tech/guides/heat-pump-cop-scop-explained-uk/
+- Heat Pump Defrost Cycle UK: Steam, Noise and When It Is a Fault: https://homewatt.tech/guides/heat-pump-defrost-cycle-uk/
+- Heat Pump Hot Water Cylinder Size UK: Litres by Household: https://homewatt.tech/guides/heat-pump-hot-water-cylinder-size-uk/
+- Heat Pump Underfloor Heating Cost UK: £40–£150 per m²: https://homewatt.tech/guides/heat-pump-underfloor-heating-cost-uk/
+- Heat Pump Grant Eligibility UK: BUS Checker for 2027: https://homewatt.tech/guides/heat-pump-grant-eligibility-uk/
+- Heat Pump Installer Quotes Red Flags UK: 7 Questions to Ask: https://homewatt.tech/guides/heat-pump-installer-quotes-red-flags-uk/
+- Heat Pump Maintenance Checklist UK: Monthly to Annual Tasks: https://homewatt.tech/guides/heat-pump-maintenance-checklist-uk/
+- Heat Pump Cold Weather Performance UK: How It Works at −7°C: https://homewatt.tech/guides/heat-pump-cold-weather-performance-uk/
+- Heat Pump Flow Temperature Explained UK: 35°C vs 45°C vs 55°C: https://homewatt.tech/guides/heat-pump-flow-temperature-explained-uk/
+- Heat Pump Solar Panels Together Savings UK: £207 Net a Year: https://homewatt.tech/guides/heat-pump-solar-panels-together-savings-uk/
+- Heat Pump Replace Oil Boiler Cost UK: £3,826 Net at the Median: https://homewatt.tech/guides/heat-pump-replace-oil-boiler-cost-uk/
+- Heat Pump New Build Homes UK: Future Homes Standard 2027: https://homewatt.tech/guides/heat-pump-new-build-homes-uk/
+- Cosy Octopus Heat Pump Tariff UK: 8 Cheap Hours a Day: https://homewatt.tech/guides/cosy-octopus-heat-pump-tariff-uk/
+- Heat Pump EPC Rating Improvement UK: 4–7 SAP Points (DESNZ): https://homewatt.tech/guides/heat-pump-epc-rating-improvement-uk/
+- Heat Pump Home Insurance UK: Do You Need to Tell Your Insurer?: https://homewatt.tech/guides/heat-pump-home-insurance-uk/
+- Heat Pump Planning Permission Noise Limit UK: The 37 dB Rule: https://homewatt.tech/guides/heat-pump-planning-permission-noise-uk/
+- Ground Source Heat Pump Ground Loop Size UK: Boreholes vs Trenches: https://homewatt.tech/guides/ground-source-heat-pump-ground-loop-size-uk/
+- Heat Pump vs Infrared Heating UK: 5.3p vs 26.32p per kWh: https://homewatt.tech/guides/heat-pump-vs-infrared-heating-uk/
+- Heat Pump Electricity Usage kWh UK: 3,000–4,000 a Year: https://homewatt.tech/guides/heat-pump-electricity-usage-kwh-uk/
+- Heat Pump Running Costs 5 Bed House UK: £2,055–£2,397 a Year: https://homewatt.tech/guides/heat-pump-running-costs-5-bed-house-uk/
+- Tesla Powerwall 3 vs Enphase IQ Battery 5P UK: which wins?: https://homewatt.tech/guides/tesla-powerwall-3-vs-enphase-iq-battery-5p-uk/
+- Fox ESS EVO battery review UK: the budget 10 kWh option: https://homewatt.tech/guides/fox-ess-evo-battery-review-uk/
+- 5 kWh vs 10 kWh battery UK: which size actually pays?: https://homewatt.tech/guides/5kwh-vs-10kwh-battery-uk/
+- Is 13.5 kWh battery enough UK? Powerwall-sized storage: https://homewatt.tech/guides/is-13-5kwh-battery-enough-uk/
+- Charge home battery from grid overnight UK: off-peak arbitrage: https://homewatt.tech/guides/charging-home-battery-from-grid-overnight-uk/
+- Home battery power cut backup UK: EPS and backup explained: https://homewatt.tech/guides/home-battery-backup-power-cut-uk/
+- Solar battery payback worked example UK: 4 kWp + 10 kWh: https://homewatt.tech/guides/solar-battery-payback-worked-example-uk/
+- Add battery to existing solar panels UK: retrofit cost: https://homewatt.tech/guides/adding-battery-to-existing-solar-panels-uk/
+- Add second battery later UK: can you expand storage?: https://homewatt.tech/guides/adding-second-battery-later-uk/
+- Charging two EVs at home UK: one charger or two?: https://homewatt.tech/guides/charging-two-evs-at-home-uk/
+- EV charger flat leaseholder permission UK: flats and grants: https://homewatt.tech/guides/ev-charger-flat-leaseholder-permission-uk/
+- EV charger cable run cost UK: how distance changes price: https://homewatt.tech/guides/ev-charger-cable-run-cost-uk/
+- EV charging cost per mile UK tariff: by tariff, worked out: https://homewatt.tech/guides/ev-charging-cost-per-mile-by-tariff-uk/
+- Intelligent Octopus Go vs Agile vs Flux UK: which tariff?: https://homewatt.tech/guides/intelligent-octopus-go-vs-agile-vs-flux-uk/
+- Octopus Flux vs Outgoing Fixed UK: which export pays more?: https://homewatt.tech/guides/octopus-flux-vs-outgoing-fixed-uk/
+- Best export tariff with battery vs without UK: the answer: https://homewatt.tech/guides/best-export-tariff-with-battery-vs-without-uk/
+- How to apply for Smart Export Guarantee UK: step by step: https://homewatt.tech/guides/smart-export-guarantee-how-to-apply-uk/
+- Smart meter for solar export UK: SMETS2 and half-hourly reads: https://homewatt.tech/guides/smart-meter-for-solar-export-uk/
+- Warm Homes Local Grant eligibility UK: who qualifies?: https://homewatt.tech/guides/warm-homes-local-grant-eligibility-uk/
+- ECO4 vs Great British Insulation Scheme closed: what's next?: https://homewatt.tech/guides/eco4-vs-gbis-what-replaces-them-uk/
+- Free solar panels UK scam check: who really qualifies?: https://homewatt.tech/guides/free-solar-panels-uk-scam-check/
+- How to check solar installer reviews UK: Trustpilot and MCS: https://homewatt.tech/guides/how-to-check-solar-installer-reviews-uk/
+- Comparing solar quotes UK what to check: 3 quotes, side by side: https://homewatt.tech/guides/comparing-solar-quotes-uk-what-to-check/
+- Solar panel finance loans UK: 0% finance and green loans: https://homewatt.tech/guides/solar-panel-finance-loans-uk/
+- Standing charge explained UK energy bill: what it pays for: https://homewatt.tech/guides/standing-charge-explained-uk-energy-bill/
+- Time of use tariffs UK explained: off-peak, peak and savings: https://homewatt.tech/guides/time-of-use-tariffs-uk-explained/
+- Solar battery EV bundle cost UK: the full package, priced: https://homewatt.tech/guides/solar-battery-ev-bundle-cost-uk/
+- Home battery grants UK 2027: is there a grant for storage?: https://homewatt.tech/guides/home-battery-grants-uk-2027/
+- EV charger grant renters flats UK: the £500 OZEV grant: https://homewatt.tech/guides/ev-charger-grant-renters-flats-uk/
+- Solar installer deposit rules UK: the 25% cap explained: https://homewatt.tech/guides/solar-installer-deposit-rules-uk/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -272,6 +372,206 @@
   Short answer: Octopus Agile charges a different price every half hour, tied to the wholesale market — 48 prices a day, published the afternoon before, usually around 4pm. Prices can go negative (you are paid to use electricity) and are capped at 100p/kWh. Over the 12 months to November 2026 it averaged 24.2p/kWh against 26.2p on the price cap — but November 2026 averaged 40.9p, 55% above the cap. Agile is not always cheaper, and in a cold, still winter month it can cost you more than the cap.
 - Heat pump servicing and maintenance cost in the UK: https://homewatt.tech/guides/heat-pump-servicing-cost-uk/
   Short answer: a one-off annual heat pump service costs &pound;150&ndash;&pound;250 in the UK — British Gas charges &pound;189 and Octopus charges &pound;275 off-plan, both published prices. A service plan costs roughly &pound;120&ndash;&pound;345 a year. The service itself is not the expensive part: what matters is that most manufacturer warranties require a documented annual service, and a missed service can void them.
+- Best heat pump brands in the UK for 2027: https://homewatt.tech/guides/best-heat-pump-brands-uk-2027/
+  Short answer: on efficiency, LG Therma V R290 (SCOP 5.23) leads the ~8 kW air source pack for 2027, ahead of Daikin Altherma 4 H (5.15), Vaillant aroTHERM plus (up to 5.03) and NIBE S2125 (5.00). But efficiency is not the whole choice: the warranty you actually get depends on the installer, and there is no verified installed price for any single brand — budget on the DESNZ median of &pound;12,826 fitted (&pound;5,326 after the &pound;7,500 Boiler Upgrade Scheme grant) and pick the brand your accredited installer knows best.
+- Solar panels in England: https://homewatt.tech/guides/solar-panels-england/
+  Short answer: England is good solar country. London makes about 1,019 kWh per kWp a year (PVGIS), and most of England sits in the 850&ndash;950 kWh/kWp a year band. A typical 4 kWp system costs &pound;5,500&ndash;&pound;7,500 fitted at 0% VAT, and planning permission is rarely needed — but there is no universal grant, and anyone offering &ldquo;free solar under ECO4&rdquo; in 2027 is not telling the truth.
+- How long do solar batteries last in the UK?: https://homewatt.tech/guides/how-long-do-solar-batteries-last-uk/
+  Short answer: a home solar battery typically lasts 10&ndash;12 years (Energy Saving Trust), and it does not die at year 10 — it keeps working at reduced capacity. Warranties usually promise 70&ndash;80% of capacity after 10&ndash;12 years. The cells themselves usually outlast the warranty: lithium iron phosphate (LFP) cells are rated for 6,000&ndash;10,000 cycles, and at about one cycle a day the 10-year calendar warranty expires before the cycle limit does.
+- Do I need new radiators with a heat pump?: https://homewatt.tech/guides/heat-pump-radiators-uk/
+  Short answer: probably not all of them. Most UK homes keep most of their radiators — a typical 3-bed semi needs 2&ndash;4 upgrades (one source says 5&ndash;7), at &pound;150&ndash;&pound;400 per radiator fitted. The reason is flow temperature: a gas boiler runs at 70&ndash;80&deg;C, a heat pump at 35&ndash;55&deg;C (typically 35&ndash;45&deg;C), so each radiator gives off less heat and the coldest rooms need bigger ones. Only a room-by-room heat-loss survey decides which radiators change — never accept a quote that replaces every radiator without one.
+- Selling a house with solar panels in the UK: https://homewatt.tech/guides/selling-house-with-solar-panels-uk/
+  Short answer: owned panels help you sell; leased panels complicate it. Homes with owned panels were marketed at a 6.1&ndash;7.1% premium in a UK study of about 1.5 million listings. Owned panels pass to the buyer like any fixture, with the feed-in tariff transferring too. Leased (&ldquo;rent-a-roof&rdquo;) panels are different: the company owns the kit, the roof lease (typically 20&ndash;25 years) transfers to the buyer, the company usually keeps the feed-in tariff income, and the buyer's mortgage lender must consent.
+- Microinverters vs string inverters in the UK: https://homewatt.tech/guides/microinverters-vs-string-inverters-uk/
+  Short answer: on a plain, unshaded, single-aspect roof, a string inverter wins — &pound;6,500&ndash;&pound;8,000 for a 4 kWp system — and the premium for the alternatives never pays back. Add shade and the picture flips: one 50%-shaded panel for half the day costs a pure string system 15&ndash;20% of annual output, against only ~3&ndash;4% with microinverters or optimisers. SolarEdge optimisers cost &pound;7,500&ndash;&pound;9,500; Enphase microinverters cost &pound;8,000&ndash;&pound;10,000.
+- Solar panel cost for a 5-bed house in the UK: https://homewatt.tech/guides/solar-panel-cost-5-bed-house/
+  Short answer: a 5-bed house typically needs 6&ndash;8 kWp of solar, costing about &pound;9,300&ndash;&pound;12,400 at the DESNZ median rate of &pound;1,546/kW. That is DESNZ-median maths, labelled as an estimate — the fitted price depends on your roof, scaffolding and whether you add a battery. Start from your annual electricity use, not a fixed system size: a high-use home at 3,800 kWh a year needs about 4.2 kWp just to match its use, and a 5-bed household usually uses more than that.
+- Best time of year to install solar panels in the UK: https://homewatt.tech/guides/best-time-to-install-solar-panels-uk/
+  Short answer: spring is the sweet spot — long days, mild temperatures, and your system is running before the summer peak. But there is no bad month to install: a winter install still earns, just slowly, and the real deadline is not the season but 31 March 2027, when 0% VAT ends and becomes 5%, adding roughly &pound;330&ndash;&pound;375 to a 4 kWp system. Do not wait for a winter discount that does not exist — no verified source shows prices dropping seasonally.
+- EV charger types in the UK: https://homewatt.tech/guides/ev-charger-types-uk/
+  Short answer: for nearly every UK home the answer is a 7 kW wallbox — about 28&ndash;31 miles of range per hour, a 60 kWh battery full in about 8&ndash;9 hours overnight, fitted for &pound;765&ndash;&pound;1,200. A 3-pin plug (2.3 kW) is a last resort only, and a 22 kW wallbox needs a three-phase supply that few UK homes have — plus a car that can actually take 22 kW AC.
+- Do you need a new consumer unit for solar panels or an EV charger?: https://homewatt.tech/guides/consumer-unit-solar-ev-charger-uk/
+  Short answer: most UK homes do not need a new consumer unit for a 7 kW EV charger — load-limiting chargers work behind a 60 A main fuse. You need an upgrade if the board has rewirable fuses, no RCD protection, or no spare ways. A like-for-like 12-way replacement fitted with the charger costs &pound;400&ndash;&pound;800 (typically &pound;500&ndash;&pound;800). If solar and a charger are both coming, fit one board with room for both.
+- Solar panel cost 1 bed flat UK: price, size and payback: https://homewatt.tech/guides/solar-panel-cost-1-bed-flat-uk/
+  Short answer: solar panels for a 1-bed flat cost &pound;3,800&ndash;&pound;6,500 fitted for a typical 3 kW system (7&ndash;8 panels), generating roughly 2,400&ndash;3,000 kWh a year. That is the combined range from installer guides checked 24 December 2026 — the low end is a budget quote, not the median. The bigger question for a flat is not price but permission: most leaseholders can only fit a balcony or plug-in kit without freeholder consent.
+- Solar panel cost bungalow UK: price, size and scaffolding: https://homewatt.tech/guides/solar-panel-cost-bungalow-uk/
+  Short answer: solar panels for a bungalow cost &pound;4,500&ndash;&pound;6,500 fitted for a typical 3 kW system, checked 24 December 2026. A bungalow does not get a different price table from a house — the saving is in the scaffolding, because installers work at single-storey height instead of two storeys.
+- Solar panel cost detached house UK: 5-6 kWp worked example: https://homewatt.tech/guides/solar-panel-cost-detached-house-uk/
+  Short answer: solar panels for a detached house cost &pound;6,500&ndash;&pound;11,500 fitted, by size: 5 kW at &pound;6,500&ndash;&pound;9,500 and 6 kWp at &pound;7,500&ndash;&pound;11,500. The top end is premium and high quotes, not the median — DESNZ median maths puts 5 kWp at about &pound;7,730 and 6 kWp at about &pound;9,280.
+- Solar panel cost semi-detached house UK: the most common install: https://homewatt.tech/guides/solar-panel-cost-semi-detached-house-uk/
+  Short answer: solar panels for a semi-detached house cost &pound;5,800&ndash;&pound;8,000 fitted for the usual 4 kW system (9&ndash;10 panels). Semi-detached is the UK's most common install, and the sources agree closely on this band — DESNZ median maths puts 4 kWp at about &pound;6,380.
+- Solar panel cost terraced house UK: 3-4 kW worked example: https://homewatt.tech/guides/solar-panel-cost-terraced-house-uk/
+  Short answer: solar panels for a terraced house cost &pound;3,800&ndash;&pound;6,000 fitted for 3 kWp and &pound;5,000&ndash;&pound;8,000 for 4 kWp. A terrace has the smallest usable roof of any house type — often one slope only, plus chimney shade — so size and shade, not price, are the real questions.
+- Solar panels slate roof UK: cost, fixings and what breaks: https://homewatt.tech/guides/solar-panels-slate-roof-uk/
+  Short answer: solar panels on a slate roof cost &pound;6,000&ndash;&pound;9,500 fitted for a 4 kW system — more than the same system on tile, because slate is brittle, slow to work on and breaks. Sources disagree on the size of the premium (&pound;500 to over &pound;3,000), so we show all three figures below with the reason.
+- Solar panels tile roof UK: concrete vs clay vs pantile: https://homewatt.tech/guides/solar-panels-tile-roof-uk/
+  Short answer: solar panels on a tile roof cost &pound;5,500&ndash;&pound;7,500 fitted for a 4 kW system. Tile is the baseline every quote assumes — there is no premium over the standard price. The only differences are in the hook type: concrete, clay and pantile each need their own fitting.
+- Solar panels metal roof UK: standing seam vs corrugated: https://homewatt.tech/guides/solar-panels-metal-roof-uk/
+  Short answer: solar panels on a metal roof cost about &pound;5,000&ndash;&pound;8,000 fitted for a 4 kWp system. Metal is one of the easiest roofs for solar: on a standing-seam roof the mounts clamp on with zero drilling, so there are no roof penetrations and the roof warranty is preserved.
+- Solar panels conservatory roof UK: glass, polycarbonate and solid roofs: https://homewatt.tech/guides/solar-panels-conservatory-roof-uk/
+  Short answer: usually no — standard solar panels cannot go on a glass or polycarbonate conservatory roof, because there is nothing solid to fix the hooks into and the structure was never engineered for the weight. A solid or tiled conservatory roof can take panels after a structural assessment, treated like a normal extension.
+- Solar panel cleaning cost UK: per-panel prices and is it worth it: https://homewatt.tech/guides/solar-panel-cleaning-cost-uk/
+  Short answer: a professional solar panel clean costs &pound;60&ndash;&pound;200 per visit for a typical home system. Per-panel prices disagree across sources (&pound;4&ndash;&pound;15 against &pound;10&ndash;&pound;20), so we show both — and a clean only pays when the panels are actually dirty, because light dust in the UK's wet climate costs just 2&ndash;5% of output.
+- Solar panel output by month UK: every month, per kWp: https://homewatt.tech/guides/solar-panel-output-by-month-uk/
+  Short answer: a south-facing 35&deg; system in central England makes 122 kWh per kWp in July and 35 kWh per kWp in December — July makes about 3.5 times December — and 982 kWh per kWp across the year. Two-thirds of the year's output comes between April and September; November to February together are only about 17%.
+- Solar panels in shade UK: how much output you lose: https://homewatt.tech/guides/solar-panels-in-shade-uk/
+  Short answer: shade hurts solar panels out of proportion — shading 5&ndash;10% of a string array can cut total output by 30&ndash;40% or more, because panels wired in series are dragged down by their weakest panel. Modern bypass diodes soften the blow, and optimisers or microinverters recover most of the loss on a shaded roof.
+- Solar panel degradation rate UK: how fast output falls: https://homewatt.tech/guides/solar-panel-degradation-rate-uk/
+  Short answer: solar panels lose about 0.5% of output a year on the NREL median of roughly 2,000 measured rates — so a panel makes about 95% of its new output at year 10 and about 88% at year 25. Modern manufacturer warranties promise slower decline (0.25&ndash;0.4% a year), while older UK systems measured faster (0.7&ndash;1%). We show all three layers below, because they measure different things.
+- Solar panel size dimensions UK: one panel, weight and roof load: https://homewatt.tech/guides/solar-panel-size-dimensions-uk/
+  Short answer: a standard 2026 home solar panel is about 1.72 m &times; 1.13 m &times; 30 mm, about 2 m&sup2;, 21&ndash;22 kg and 400&ndash;450 W. A 4 kWp system is 9&ndash;10 of them — about 240&ndash;260 kg over about 20 m&sup2; — which most UK roofs carry without modification.
+- How much roof space do solar panels need UK?: https://homewatt.tech/guides/solar-panel-roof-space-needed-uk/
+  Short answer: solar panels need about 5&ndash;6 m&sup2; of usable roof per kWp — so a 4 kWp system needs 20&ndash;23 m&sup2; for 9&ndash;10 panels. Usable roof is not total roof: take off about a third for edges, gaps and obstacles, and check the clearances before you count panels.
+- Solar panels garage roof UK: cost, cable run and payback: https://homewatt.tech/guides/solar-panels-garage-roof-uk/
+  Short answer: solar panels on a garage roof cost &pound;3,000&ndash;&pound;8,000 fitted for a grid-tied 2&ndash;4 kW system, plus &pound;300&ndash;&pound;1,000 for the cable run back to the house. It works — same 0% VAT and SEG eligibility as a house roof — but payback is often 11+ years, longer than a house roof, because the system is smaller and the cable adds cost.
+- Solar panels for landlords UK: EPC C 2030, costs and returns: https://homewatt.tech/guides/solar-panels-for-landlords-uk/
+  Short answer: solar panels cost a landlord &pound;5,000&ndash;&pound;9,000 for a 3&ndash;4 kWp system — but the landlord pays and the tenant gets the cheaper electricity. The return is EPC points, lettability and export income. And EPC C by 2030 is planned, not yet law: the current legal minimum to let in England and Wales is still E.
+- Solar panels rented home tenants UK: rights and plug-in kits: https://homewatt.tech/guides/solar-panels-rented-home-uk/
+  Short answer: as a tenant you cannot install roof panels without your landlord's written permission — and once fitted, the panels belong to the landlord and stay when you move. What you can do is ask formally, and fit a plug-in balcony kit (up to 800 W, saving &pound;100&ndash;&pound;210 a year) — though sources disagree on whether even that needs the landlord's permission.
+- Solar panels heat pump together cost UK: combined prices: https://homewatt.tech/guides/solar-panels-heat-pump-together-cost-uk/
+  Short answer: solar panels plus a heat pump cost &pound;9,500&ndash;&pound;26,000 after the &pound;7,500 Boiler Upgrade Scheme grant, depending on house size and whether a battery is included. Sources disagree because battery inclusion differs — so we show the cost by configuration and by house type, not as one blended number.
+- Solar panel recycling UK: WEEE rules, who pays and costs: https://homewatt.tech/guides/solar-panel-recycling-uk/
+  Short answer: solar panels are Category 14 WEEE under the WEEE Regulations 2013 — landfill is illegal, and the producer funds take-back. For a homeowner it is usually free through producer take-back or a council HWRC; where you pay, gate fees run &pound;5&ndash;&pound;28 per panel depending on the route.
+- Solar panels mortgage UK: owned vs leased and green deals: https://homewatt.tech/guides/solar-panels-mortgage-uk/
+  Short answer: owned panels are usually straightforward to remortgage — the lender typically wants the MCS certificate and proof of purchase only. Leased (rent-a-roof) panels are the problem: the lease must meet UK Finance Mortgage Lenders' Handbook clause 5.20, some lenders refuse, and a non-compliant lease needs a deed of variation costing about &pound;500+VAT in solicitor fees plus &pound;200&ndash;&pound;250 in solar-company admin, with a 2&ndash;6 week delay.
+- Solar panel monitoring app UK: SolarEdge vs Enphase and more: https://homewatt.tech/guides/solar-panel-monitoring-apps-uk/
+  Short answer: your solar panel monitoring app is set by your inverter or battery brand — you cannot use SolarEdge's app with a Huawei inverter. All manufacturer apps are free. Enphase Enlighten has the best per-panel data and interface; mySolarEdge is the panel-level alternative; Huawei FusionSolar is strongest on battery integration; SolisCloud is simple; myenergi covers solar, EV and hot water in one place.
+- Solar panels conservation area UK: permission and fees: https://homewatt.tech/guides/solar-panels-conservation-area-uk/
+  Short answer: in England, solar panels on a pitched roof in a conservation area are permitted development — no application, including a street-facing slope, under the rules amended 27 August 2026. A flat roof needs prior approval first, and wall or balcony panels fronting a highway need planning permission. The prior-approval fee is disputed (&pound;249 against &pound;310) — verify it at writing.
+- Solar panel fire risk UK: evidence, causes and safety: https://homewatt.tech/guides/solar-panel-fire-safety-uk/
+  Short answer: solar panel fires are rare but rising. The government's BRE study found 80 fire incidents involving solar PV over three years — about 0.01% of systems installed at the time. QBE's fire-service data counts 212 fires involving solar panels in 2025, up from 91 in 2022. The two datasets cover different periods and methods, so we show both and do not merge them.
+- Solar panels loft conversion UK: dormers, planning and output: https://homewatt.tech/guides/solar-panels-loft-conversion-uk/
+  Short answer: a dormer flat top can carry solar panels on a low tilted frame — often the best spot when the dormer has eaten the rear slope. At 10&deg; south a dormer frame makes about 875 kWh per kWp a year, about 90% of a 35&deg; slope. A dormer-only system costs about &pound;4,200&ndash;&pound;5,500 from one installer source — flag it as a single-source figure, not a national range.
+- Solar panels snow UK: output loss and what to do: https://homewatt.tech/guides/solar-panels-snow-uk/
+  Short answer: full snow cover cuts output to near zero — but the loss is tiny in money terms. A week of full December cover on a 4 kW system costs &pound;2&ndash;&pound;8 of value, and snow costs about 0.5&ndash;2% of annual output. Do not climb up to clear it: the fall risk exceeds &pound;2&ndash;&pound;10 of lost generation per event.
+- Solar panel payback by region UK: South West to Scotland: https://homewatt.tech/guides/solar-panel-payback-by-region-uk/
+  Short answer: the South West pays back fastest and Scotland slowest, with about 2.1 years between them on the ranking we use — but sources give 4.5 to 12.6 years for the same regions, because their assumptions differ (system cost, self-consumption, export rate, price escalation). We show the ranking order with the full spread and the assumptions behind each figure, never one blended number.
+- Solar panels barn farm building UK: planning and payback: https://homewatt.tech/guides/solar-panels-barn-roof-uk/
+  Short answer: rooftop solar on a working agricultural building is normally permitted development under Class J, Part 14 of the GPDO 2015 in England — no planning application. The old 1 MW cap was removed in December 2023, so there is no capacity ceiling now. Payback is typically 4&ndash;8 years — a single-source range, so treat it as indicative, not a verified national figure.
+- Solar panel insurance claim UK: storm damage and how to claim: https://homewatt.tech/guides/solar-panel-insurance-claim-uk/
+  Short answer: roof-mounted solar panels count as part of the building, so a claim goes on buildings insurance, not contents. Call the insurer before any repairs, photograph everything from the ground, and check your excess first — it often exceeds the cost of a single panel. Tell your insurer you have panels: non-disclosure can void or reduce a claim, including for unrelated roof or electrical damage.
+- Solar panels shed roof UK: off-grid kits vs grid-tied: https://homewatt.tech/guides/solar-panels-shed-roof-uk/
+  Short answer: a shed roof is the small off-grid end of the outbuilding market. An off-grid kit costs &pound;200&ndash;&pound;800 and powers lights and tools; a grid-tied system costs &pound;3,000&ndash;&pound;8,000 and needs an MCS installer. Most shed roofs fit 1&ndash;4 panels only — a kit, not a house system — so do the maths before you buy.
+- Heat Pump Running Costs 3 Bed House UK: What You Will Actually Pay: https://homewatt.tech/guides/heat-pump-running-costs-3-bed-house-uk/
+  Short answer: a heat pump in a typical 3-bed semi costs about &pound;1,121&ndash;&pound;1,308 a year to run at the January 2027 price cap (32.69p/kWh), for a home needing 12,000 kWh of heat a year. The range is the efficiency: SCOP 3.5 gives &pound;1,121, SCOP 3.0 gives &pound;1,308. On a smart time-of-use tariff at roughly 15 pence per kWh blended, the same home falls to about &pound;600 a year.
+- Heat Pump Running Costs 4 Bed House UK: https://homewatt.tech/guides/heat-pump-running-costs-4-bed-house-uk/
+  Short answer: a heat pump in a 4-bed detached house costs about &pound;1,541 a year at SCOP 3.5, or &pound;1,798 a year at SCOP 3.0, at the January 2027 price cap (32.69p/kWh) — worked on a 16,500 kWh heat demand. A well-insulated 4-bed (10,000&ndash;14,000 kWh demand) costs much less; a draughty one (up to 20,000 kWh) costs more.
+- Heat Pump Running Costs 2 Bed House UK: https://homewatt.tech/guides/heat-pump-running-costs-2-bed-house-uk/
+  Short answer: a heat pump in a 2-bed house or flat costs about &pound;701 a year at SCOP 3.5, or &pound;817 a year at SCOP 3.0, at the January 2027 price cap (32.69p/kWh) — worked on a 7,500 kWh heat demand. On the standard tariff it barely beats gas; the real saving comes from a heat-pump tariff or removing the gas standing charge.
+- Heat Pump vs Oil Boiler Running Costs UK: The Off-Grid Comparison: https://homewatt.tech/guides/heat-pump-vs-oil-boiler-running-costs-uk/
+  Short answer: a heat pump beats a modern oil boiler only if it runs above about SCOP 3.1 — the oil boiler break-even SCOP. At the January 2027 cap (32.69p) and oil at 98.32p a litre (28 November 2026), 12,000 kWh of heat costs &pound;1,267 a year on modern oil, &pound;1,425 on an older boiler, &pound;1,121 on a heat pump at SCOP 3.5 and &pound;1,401 at SCOP 2.8.
+- Heat Pump vs Electric Boiler UK: Running Costs and Replacement: https://homewatt.tech/guides/heat-pump-vs-electric-boiler-uk/
+  Short answer: a heat pump costs about &pound;1,090 a year to deliver 10,000 kWh of heat at the January 2027 cap (32.69p), while an electric boiler costs &pound;3,269 for the same heat. The electric boiler is three times more expensive to run — the heat pump is about three times more efficient, as the Energy Saving Trust puts it.
+- Heat Pump vs Storage Heaters UK: Is Replacing Economy 7 Worth It?: https://homewatt.tech/guides/heat-pump-vs-storage-heaters-uk/
+  Short answer: a heat pump still beats storage heaters, but the gap is narrower than against an electric boiler — because storage heaters charge at a cheap night rate. For 10,000 kWh of heat, storage heaters cost &pound;1,000&ndash;&pound;1,500 a year on example night rates, versus &pound;877 a year for a heat pump at SCOP 3.0 (October 2026 cap). A heat pump wins unless your night rate averages about 9.5 pence or less.
+- Hybrid Heat Pump Gas Boiler Cost UK: Cost, How It Works, and the Grant Catch: https://homewatt.tech/guides/hybrid-heat-pump-gas-boiler-cost-uk/
+  Short answer: a hybrid heat pump plus gas boiler costs &pound;7,000&ndash;&pound;14,000 fitted, depending on the source — and the hybrid heat pump grant catch is that the Boiler Upgrade Scheme explicitly excludes hybrids, so there is no &pound;7,500 grant. A standalone heat pump with the grant can end up cheaper than a hybrid without one.
+- Air to Air Heat Pump Cost UK: One Room, Multi-Split and Whole Home: https://homewatt.tech/guides/air-to-air-heat-pump-cost-uk/
+  Short answer: an air-to-air heat pump costs &pound;1,500&ndash;&pound;3,000 fitted for one room, &pound;3,500&ndash;&pound;7,000 for a 2&ndash;3 room multi-split, and &pound;6,000&ndash;&pound;12,000+ for a whole home. It is the cheapest heat pump to install because there are no radiators, no cylinder and no wet pipework — it is the air conditioner that also heats.
+- Heat Pump in a Flat UK: Leasehold, Planning and Noise Rules: https://homewatt.tech/guides/heat-pump-in-a-flat-uk/
+  Short answer: yes, you can fit a heat pump in a flat — but the hurdles come in a fixed order: lease, planning, noise, grant. In England only one heat pump per whole block gets permitted development, the outdoor unit must be no bigger than 0.6 m&sup3;, and it must pass the 37 dB noise test at a neighbour's window. Air-to-air is often the practical flat route.
+- Heat Pump in Old House UK: Victorian, Solid-Wall and Listed Homes: https://homewatt.tech/guides/heat-pump-in-old-house-uk/
+  Short answer: yes, a heat pump works in an old house — the design is the hard part, not the technology. Pre-1919 homes are about 1 in 5 English homes, almost all solid-walled, and a solid-brick wall loses roughly 2.5&ndash;3&times; as much heat per square metre as a cavity-filled wall. Expect a bigger unit, upsized radiators and planning checks — not a different kind of heat pump.
+- Heat Pump COP SCOP Explained UK: What the Numbers Really Mean: https://homewatt.tech/guides/heat-pump-cop-scop-explained-uk/
+  Short answer: COP is the efficiency at one test condition, SCOP is the lab average over a standard heating season, and SPF is what an installed system actually achieves over a year. The real-world anchor is the Energy Systems Catapult trial of 742 homes: median SPF 2.8. Always compare SCOPs at the same flow temperature.
+- Heat Pump Defrost Cycle UK: Steam, Noise and When It Is a Fault: https://homewatt.tech/guides/heat-pump-defrost-cycle-uk/
+  Short answer: a defrost cycle is normal — in damp sub-7&deg;C weather, frost forms on the outdoor coil and the unit reverses for 2&ndash;10 minutes to melt it, giving off a steam plume and a brief whoosh. The defrost cycle steam plume is the sign it is working. It is a fault only if the unit stays encased in ice, defrosts every few minutes, or makes loud thumping or metallic screeching.
+- Heat Pump Hot Water Cylinder Size UK: Litres Guide: https://homewatt.tech/guides/heat-pump-hot-water-cylinder-size-uk/
+  Short answer: size the cylinder by people and bathing habits, not house size — 150&ndash;200 litres for 1&ndash;2 people, 200&ndash;250 litres for 3&ndash;4 people, and 300 litres for 4&ndash;6 people. The cylinder litres per occupant rule of thumb is 35&ndash;45 litres per person (Hot Water Association).
+- Heat Pump Underfloor Heating Cost UK: Per m², New Build vs Retrofit: https://homewatt.tech/guides/heat-pump-underfloor-heating-cost-uk/
+  Short answer: wet underfloor heating costs &pound;40&ndash;&pound;140 per m&sup2; fitted, depending on new screed or retrofit overlay — and a full air source heat pump plus underfloor heating for a 3-bed semi runs &pound;16,300&ndash;&pound;27,900 before the grant, &pound;8,800&ndash;&pound;20,400 after it. The underfloor heating cost per m2 is worth it because UFH runs at 30&ndash;40&deg;C flow, where the heat pump is most efficient.
+- Heat Pump Grant Eligibility UK: BUS Eligibility Checker for 2027: https://homewatt.tech/guides/heat-pump-grant-eligibility-uk/
+  Short answer: you qualify for the &pound;7,500 Boiler Upgrade Scheme grant if you own a property in England or Wales and are replacing gas, oil, LPG, coal or electric heating with a heat pump. There is no EPC minimum, no insulation requirement and no income test since 28 April 2026. The grant eligibility checker below runs through every rule in order.
+- Heat Pump Installer Quotes Red Flags UK: 7 Questions to Ask: https://homewatt.tech/guides/heat-pump-installer-quotes-red-flags-uk/
+  Short answer: the installer matters more than the brand. Get at least 3 quotes, and walk away from anyone who quotes without visiting. The litmus test is a full room-by-room heat-loss survey (BS EN 12831), 2&ndash;4 hours, before quoting — sizing from house size or the old boiler's output is a red flag. The installer quotes red flags below are the seven questions that separate a good installer from a bad one.
+- Heat Pump Maintenance Checklist UK: Monthly, Seasonal and Annual Tasks: https://homewatt.tech/guides/heat-pump-maintenance-checklist-uk/
+  Short answer: service your heat pump once a year, like a boiler — missed services can void warranties. The heat pump maintenance checklist below splits the work into monthly owner checks, seasonal tasks and the annual professional service, which costs &pound;100&ndash;&pound;200 a year. Never DIY refrigerant work or electrics.
+- Heat Pump Cold Weather Performance UK: −7°C Performance Explained: https://homewatt.tech/guides/heat-pump-cold-weather-performance-uk/
+  Short answer: yes. Modern air source heat pumps are rated to &minus;15&deg;C to &minus;25&deg;C, and the UK design temperature is typically only &minus;2 to &minus;3&deg;C. Efficiency falls as it gets colder but stays above 2: about 2.0&ndash;2.8 at &minus;7&deg;C. The heat pumps in minus seven question has a field-data answer, not a marketing one.
+- Heat Pump Flow Temperature Explained UK: 35°C vs 45°C vs 55°C: https://homewatt.tech/guides/heat-pump-flow-temperature-explained-uk/
+  Short answer: flow temperature is the water temperature leaving the heat pump, and it is the single most consequential design decision. At 35&deg;C flow a Vaillant aroTHERM Split 7 kW runs at COP 4.70; at 55&deg;C flow the same unit, same day, runs at COP 2.70 — running at 55&deg;C when 35&deg;C would do uses about 74% more electricity for the same heat.
+- Heat Pump Solar Panels Together Savings UK: How Much Do They Save?: https://homewatt.tech/guides/heat-pump-solar-panels-together-savings-uk/
+  Short answer: together, a heat pump and solar panels cut the heat pump's net running cost to about &pound;207 a year — solar covers about half the heat pump's electricity, and the surplus export earns &pound;222 at the 12p Octopus Outgoing Fixed rate. The solar panels together savings work over a year, not every day: solar peaks in spring and autumn, when the heat pump mostly heats water.
+- Heat Pump Replace Oil Boiler Cost UK: Cost, Grant and What Changes: https://homewatt.tech/guides/heat-pump-replace-oil-boiler-cost-uk/
+  Short answer: replacing an oil boiler with a heat pump costs &pound;12,826 at the DESNZ median — or &pound;3,826 net after the &pound;9,000 off-gas Boiler Upgrade Scheme grant. One installer source puts the median post-grant cost at about &pound;4,041 — close to a new oil boiler's price. The replace oil boiler grant is the biggest in the scheme.
+- Heat Pump New Build Homes UK: Future Homes Standard 2027 Explained: https://homewatt.tech/guides/heat-pump-new-build-homes-uk/
+  Short answer: from 24 March 2027 the Future Homes Standard takes effect in England, and new homes will need low-carbon heating in practice — heat pumps are the default. The regulations were published 24 March 2026; the transition test is work commenced before 24 March 2028. The future homes standard 2027 is the rule change that makes heat pumps standard in new builds.
+- Cosy Octopus Heat Pump Tariff UK: Cheap Hours, Peak Price and Is It Worth It?: https://homewatt.tech/guides/cosy-octopus-heat-pump-tariff-uk/
+  Short answer: Cosy Octopus gives you 8 cheap hours a day in three windows — 04:00&ndash;07:00, 13:00&ndash;16:00 and 22:00&ndash;00:00 — at about 51% below the regional day rate. On a 3-bed semi it saves about &pound;271 a year on heating against the standard variable tariff (RetrofitPlanner, September 2026). The eight cheap hours a day are the whole point of the tariff.
+- Heat Pump EPC Rating Improvement UK: Points and Bands Explained: https://homewatt.tech/guides/heat-pump-epc-rating-improvement-uk/
+  Short answer: yes — DESNZ modelling (SAP 10.2, March&ndash;April 2026) says switching from gas to a heat pump raises your EPC by 4&ndash;7 SAP points, often enough to lift a D to a C. Bigger figures you will see online (+5&ndash;15, +10&ndash;20, even +15&ndash;25 points) are installer or guide estimates, not DESNZ modelling — the epc points heat pump story is a disagreement about method, not a settled number.
+- Heat Pump Home Insurance UK: Do You Need to Tell Your Insurer?: https://homewatt.tech/guides/heat-pump-home-insurance-uk/
+  Short answer: yes — tell your insurer, before installation day if possible. A heat pump is a material change: a new heating system, an outdoor unit and a changed rebuild value. Under the Consumer Insurance (Disclosure and Representations) Act 2012, an undeclared material change can give an insurer grounds to reduce or refuse a claim — even one unrelated to the heat pump. Tell your insurer heat pump plans early, in writing.
+- Heat Pump Planning Permission Noise Limit UK: The 37 dB Rule: https://homewatt.tech/guides/heat-pump-planning-permission-noise-uk/
+  Short answer: in England you need no planning application if all the permitted-development conditions are met — and the one that decides most cases is the noise test: the MCS 020(a) calculation must be 37.0 dB(A) or less at 1 m outside any neighbour's habitable-room window or door. The 37 db noise rule replaced the old 42-decibel test on 29 May 2025.
+- Ground Source Heat Pump Ground Loop Size UK: Boreholes vs Trenches: https://homewatt.tech/guides/ground-source-heat-pump-ground-loop-size-uk/
+  Short answer: a ground loop is sized by the ground, not the house. Boreholes give 29&ndash;39 W per metre of loop and need little land; trenches give 9.4&ndash;19 W per metre and need a large garden — about 10 m of trench per kW, and land of about 2&ndash;3 times the floor area. The ground loop sizing boreholes question starts with a ground survey, not a catalogue.
+- Heat Pump vs Infrared Heating UK: Running Costs, One Room vs Whole House: https://homewatt.tech/guides/heat-pump-vs-infrared-heating-uk/
+  Short answer: the physics settles it. Infrared panels are resistance heaters — COP 1.0, 1 kWh in gives 1 kWh of heat, so 26.32p per kWh of heat at the October&ndash;December 2026 cap. An air-to-air heat pump at SCOP 4.0&ndash;5.0 delivers the same kWh for 5.3&ndash;6.6p. The infrared panels cop 1 fact is not in dispute; the whole-house cost figures are, and this page shows both.
+- Heat Pump Electricity Usage kWh UK: kWh per Year and per Day: https://homewatt.tech/guides/heat-pump-electricity-usage-kwh-uk/
+  Short answer: a typical UK air source heat pump uses 3,000&ndash;6,000 kWh a year for heating and hot water (C-Lec). A 3-bed semi needing 12,000 kWh of heat uses 3,000&ndash;4,000 kWh a year at SCOP 3.0&ndash;4.0. The formula is simple: electricity (kWh) = heat demand &divide; SCOP.
+- Heat Pump Running Costs 5 Bed House UK: https://homewatt.tech/guides/heat-pump-running-costs-5-bed-house-uk/
+  Short answer: a heat pump in a 5-bed house costs about &pound;2,055 a year at SCOP 3.5, or &pound;2,397 a year at SCOP 3.0, at the January 2027 price cap (32.69p/kWh) — worked on a 22,000 kWh heat demand. At this size a ground source heat pump starts to compete: its running-cost edge of about 20&ndash;30% matters more at 20,000+ kWh. The 5-bed house heat demand is the largest in the by-size set.
+- Tesla Powerwall 3 vs Enphase IQ Battery 5P UK: https://homewatt.tech/guides/tesla-powerwall-3-vs-enphase-iq-battery-5p-uk/
+  Short answer: the Tesla Powerwall 3 (&pound;7,395&ndash;&pound;7,999 installed) wins if you want one big unit with high output for an EV or heat pump; the Enphase IQ Battery 5P (from &pound;5,336 fitted for two units) wins if you want to start small, expand in 5 kWh blocks, and hold the longest warranty — 15 years against Tesla's 10.
+- Fox ESS EVO battery review UK: https://homewatt.tech/guides/fox-ess-evo-battery-review-uk/
+  Short answer: the Fox ESS EVO 10 (10.24 kWh, about 9.7 kWh usable) is the cheapest honest way to a 10 kWh home battery in the UK — installed from &pound;5,336 via Octopus, about &pound;548 per usable kWh against about &pound;593 for a Powerwall 3. It is a solid budget pick, with one real caveat: warranty claims go through your installer, not Fox ESS directly.
+- 5 kWh vs 10 kWh battery UK: https://homewatt.tech/guides/5kwh-vs-10kwh-battery-uk/
+  Short answer: a 5 kWh battery (from &pound;3,947 installed) covers a typical evening for a low or medium user; a 10 kWh battery (from &pound;5,336 installed) covers a medium or high user, plus an EV top-up or a heat pump's evening load. Size by your evening kWh from your own bill — not by the headline number.
+- Is 13.5 kWh battery enough UK: https://homewatt.tech/guides/is-13-5kwh-battery-enough-uk/
+  Short answer: yes, for most 3&ndash;4 bed homes — a 13.5 kWh battery covers a full winter evening plus overnight, and roughly two days of evening-only use for a low user. But it is not enough for a whole dark winter day in a high-use home running an EV and a heat pump. The answer is a worked case, not a blanket yes.
+- Charge home battery from grid overnight UK: https://homewatt.tech/guides/charging-home-battery-from-grid-overnight-uk/
+  Short answer: yes, it works — charge a 10 kWh battery overnight at 6.5p/kWh on Intelligent Octopus Go Max and use it instead of peak electricity at the January 2027 cap of 32.69p/kWh, saving about &pound;2.62 a night before roughly 10% round-trip losses. You need a smart meter and a battery and tariff that support scheduled charging.
+- Home battery power cut backup UK: https://homewatt.tech/guides/home-battery-backup-power-cut-uk/
+  Short answer: a standard grid-tied battery shuts down in a power cut — it has to, so engineers can work on dead lines. Backup only works if you specified and paid for it: an EPS socket (a few hundred pounds), essential circuits on a backup board (about &pound;600&ndash;&pound;1,000), or whole-home backup via a gateway (about &pound;1,000+).
+- Solar battery payback worked example UK: https://homewatt.tech/guides/solar-battery-payback-worked-example-uk/
+  Short answer: for a 4 kWp + 10 kWh home costing &pound;10,500&ndash;&pound;13,000 fitted, the worked example gives an annual value of about &pound;993 a year at the 12p Outgoing Octopus export rate — a payback of roughly 10.6&ndash;13.1 years. Exporting at the 29p Flux peak rate lifts it to about &pound;1,115 a year. Every input is labelled below; change one and the answer moves.
+- Add battery to existing solar panels UK: https://homewatt.tech/guides/adding-battery-to-existing-solar-panels-uk/
+  Short answer: adding a battery to existing solar costs &pound;2,500&ndash;&pound;5,500 for 5 kWh or &pound;4,500&ndash;&pound;8,500 for 10 kWh installed, and &pound;6,390&ndash;&pound;10,500 for a 13.5 kWh Powerwall 3. AC-coupled is the default retrofit — your existing solar inverter stays untouched — and retrofitted batteries are 0% VAT until 31 March 2027.
+- Add second battery later UK: https://homewatt.tech/guides/adding-second-battery-later-uk/
+  Short answer: yes, you can usually add a second battery later — Enphase stacks in 5 kWh blocks, Powerwall 3 expands to 94.5 kWh, and Fox ESS first-generation systems expand by adding a whole unit. But no verified installed price for a second-battery add-on was found, so this guide gives you what affects the cost instead of an invented number — and the matching rule to check first.
+- Charging two EVs at home UK: https://homewatt.tech/guides/charging-two-evs-at-home-uk/
+  Short answer: two 7.4 kW chargers draw about 64A between them, and most UK homes have a 60/80/100A main fuse — so two at full rate can overload it without load management. The cheapest fix is one charger and a rota; the proper fix is two load-balanced chargers. And most two-EV homes do not need two full-rate chargers at all.
+- EV charger flat leaseholder permission UK: https://homewatt.tech/guides/ev-charger-flat-leaseholder-permission-uk/
+  Short answer: flat owners (including shared ownership) and renters with private off-street parking can get 75% of the cost, up to &pound;500 per socket, from the OZEV grant until 31 March 2027 — but only through an OZEV-authorised installer, and only if you apply before any work starts. Before that, check your lease and get written consent first: the permission rules were not fully verified in this run, and no specific legal rule is asserted here.
+- EV charger cable run cost UK: https://homewatt.tech/guides/ev-charger-cable-run-cost-uk/
+  Short answer: a standard EV charger install covers 10&ndash;15 m of cable (Octopus 10 m, Pod Point 15 m). Beyond that, Octopus charges &pound;125 to 20 m, &pound;250 to 30 m and &pound;350 over 30 m — and other guides quote &pound;10&ndash;&pound;18 per extra metre or &pound;80&ndash;&pound;150 per extra 5 m. The sources disagree on the per-metre figure, so this guide shows all three rather than picking one.
+- EV charging cost per mile UK tariff: https://homewatt.tech/guides/ev-charging-cost-per-mile-by-tariff-uk/
+  Short answer: home charging costs about 2p a mile on Intelligent Octopus Go Max (6.5p/kWh overnight), about 3p a mile on standard Intelligent Octopus Go (9.9p), and about 9&ndash;10p a mile at the January 2027 price cap (32.69p). Public rapid charging is 16&ndash;24p a mile. The tariff you charge on matters more than the car you drive.
+- Intelligent Octopus Go vs Agile vs Flux UK: https://homewatt.tech/guides/intelligent-octopus-go-vs-agile-vs-flux-uk/
+  Short answer: EV + compatible charger &rarr; Intelligent Octopus Go (6.5p overnight). Solar + battery + willing to schedule &rarr; Flux (peak export about 29&ndash;32p). Battery only + automation &rarr; Agile — but Agile averaged 40.9p in November 2026, above the price cap, so it can cost you more in a cold month.
+- Octopus Flux vs Outgoing Fixed UK: https://homewatt.tech/guides/octopus-flux-vs-outgoing-fixed-uk/
+  Short answer: Flux pays more — if you have a battery and use it: peak export of about 29&ndash;32p/kWh (16:00&ndash;19:00) against the flat 12p/kWh of Outgoing Octopus. Solar-only or hands-off &rarr; Outgoing Octopus; solar + battery + willing to export at peak &rarr; Flux.
+- Best export tariff with battery vs without UK: https://homewatt.tech/guides/best-export-tariff-with-battery-vs-without-uk/
+  Short answer: without a battery, take the highest flat rate — So Energy So Bright Export at 20p/kWh (September 2026 round-up). With a battery, take a time-of-use tariff — Flux peak export at about 29&ndash;32p/kWh. The battery changes the answer, because it lets you choose when you export.
+- How to apply for Smart Export Guarantee UK: https://homewatt.tech/guides/smart-export-guarantee-how-to-apply-uk/
+  Short answer: to apply for the Smart Export Guarantee you need an MCS certificate, a meter that records export every half hour, and an export MPAN — then you apply to a SEG supplier (who need not be your import supplier). There is no government fee to join. The five steps are below, in order.
+- Smart meter for solar export UK: https://homewatt.tech/guides/smart-meter-for-solar-export-uk/
+  Short answer: the Smart Export Guarantee pays only for metered export, so your meter must record export in half-hourly periods — in practice, a smart meter. SMETS2 (installed from 2018) does this reliably; most SMETS1 meters have been enrolled in the DCC network since 2019, but your supplier must confirm. If you have no smart meter, ask your supplier to fit one free.
+- Warm Homes Local Grant eligibility UK: https://homewatt.tech/guides/warm-homes-local-grant-eligibility-uk/
+  Short answer: the Warm Homes: Local Grant is for England only, a privately owned home with an EPC of D&ndash;G, and one of three income routes — an eligible postcode, a means-tested benefit, or gross household income of &pound;36,000 or less. It pays up to &pound;16,600 for energy measures plus &pound;16,600 for low-carbon heating, and runs to 31 March 2028.
+- ECO4 vs Great British Insulation Scheme closed: https://homewatt.tech/guides/eco4-vs-gbis-what-replaces-them-uk/
+  Short answer: neither scheme is open to new applicants in 2027. The Great British Insulation Scheme closed on 31 March 2026 and ECO4 closes on 31 December 2026. In England, the replacement is the Warm Homes: Local Grant (to 31 March 2028). Any "GBIS" offer in 2027 is a red flag.
+- Free solar panels UK scam check: https://homewatt.tech/guides/free-solar-panels-uk-scam-check/
+  Short answer: there is no universal free-solar scheme for an ordinary owner-occupier. The only real routes are the Warm Homes: Local Grant (England, to 31 March 2028) and ECO4 (work finished by 31 December 2026). Everything else sold as "free" is a roof lease, a subscription or loan, or a lead-gen form selling your details.
+- How to check solar installer reviews UK: https://homewatt.tech/guides/how-to-check-solar-installer-reviews-uk/
+  Short answer: check three registers — the MCS register (certified for solar specifically), RECC membership (25% deposit cap, insured), and HIES as the alternative consumer code — then read the reviews properly: 1- and 2-star reviews first, looking for the same complaint repeated. There is no verified "safe" Trustpilot score, so this guide gives you the method, not a number.
+- Comparing solar quotes UK what to check: https://homewatt.tech/guides/comparing-solar-quotes-uk-what-to-check/
+  Short answer: never compare quotes on headline price alone — compare &pound; per kWp and the named kit. Every quote must state the panel and inverter make and model, the kWp total, whether the MCS certificate is included, and whether scaffolding and bird proofing are included or extra. And a quote without a site survey is not a quote — walk away.
+- Solar panel finance loans UK: https://homewatt.tech/guides/solar-panel-finance-loans-uk/
+  Short answer: the cheapest routes are the Warm Homes Loan Scheme (up to &pound;15,000 for solar plus &pound;15,000 for a battery, with the government subsidising up to 5 percentage points off the lender's rate) and installer-tied 0% finance — but the 0% deals are captive to their own installs, so compare the installed price, not just the APR. Rates move fast: re-check each lender's own page. This is not financial advice.
+- Standing charge explained UK energy bill: https://homewatt.tech/guides/standing-charge-explained-uk-energy-bill/
+  Short answer: the standing charge is a fixed daily fee for being connected — network, metering and supplier costs — and you pay it even if you use zero energy. From January 2027 it is 54.77p a day for electricity and 29.65p a day for gas under the price cap: about &pound;200 a year for electricity alone, before a single kWh.
+- Time of use tariffs UK explained: https://homewatt.tech/guides/time-of-use-tariffs-uk-explained/
+  Short answer: a time-of-use tariff charges different prices at different times of day — cheap overnight, expensive at the 16:00&ndash;19:00 peak. You save if you can shift load (EV, battery, heat pump, dishwasher) into the cheap windows; you lose if most of your electricity is used at peak and cannot move. All of them need a smart meter with half-hourly readings.
+- Solar battery EV bundle cost UK: https://homewatt.tech/guides/solar-battery-ev-bundle-cost-uk/
+  Short answer: no verified bundled package price exists — so this guide prices the full package from verified parts: 4 kWp + 10 kWh fitted &pound;10,500&ndash;&pound;13,000, plus a 7 kW EV charger fitted &pound;765&ndash;&pound;1,200. One more thing to know before you add them up: the VAT is split — 0% on the solar and battery part, 20% on the charger.
+- Home battery grants UK 2027: https://homewatt.tech/guides/home-battery-grants-uk-2027/
+  Short answer: no standalone grant for a home battery exists as of December 2026. Batteries are funded only inside wider schemes — the Warm Homes: Local Grant and ECO4 — and what exists for everyone instead is 0% VAT until 31 March 2027 and the Warm Homes Loan Scheme (up to &pound;15,000 for a battery).
+- EV charger grant renters flats UK: https://homewatt.tech/guides/ev-charger-grant-renters-flats-uk/
+  Short answer: renters and flat owners with private off-street parking can get 75% of the cost, up to &pound;500 per socket, from the OZEV grant — one socket per household — and it closes on 31 March 2027. You must use an OZEV-authorised installer and apply before any work starts, because grants cannot be backdated.
+- Solar installer deposit rules UK: https://homewatt.tech/guides/solar-installer-deposit-rules-uk/
+  Short answer: if your installer is a RECC member, they may take no more than 25% of the contract price as a deposit, and it must be insured so another RECC member can finish the job if they fail. You also have a 14-day cooling-off period on contracts signed at home or online. But the 25% cap binds RECC members only — verify what protection a non-RECC installer offers, per job, before you pay.
 
 ## Tools
 
