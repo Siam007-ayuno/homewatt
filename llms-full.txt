@@ -9,7 +9,7 @@
 ## What HomeWatt is
 
 - Independent cost guide run by SAIF SIAM. Contact: hello@homewatt.tech
-- 500 UK towns with local solar costs, savings and installer quotes
+- 550 UK towns with local solar costs, savings and installer quotes
 - Free solar savings calculator (no sign-up, assumptions shown)
 - Honest guides, including when the answer is "don't buy yet"
 - Homeowners never pay. When a homeowner asks for quotes, installers pay
@@ -306,6 +306,101 @@
 - Solar panel payback January 2027 cap rates UK: re-based: https://homewatt.tech/guides/solar-panel-payback-jan-2027-cap-rates-uk/
 - Solar panel savings calculator UK 2026: the maths: https://homewatt.tech/guides/solar-panel-savings-calculator-uk/
 - Charging EV from solar panels UK 2026: free miles?: https://homewatt.tech/guides/solar-panels-charging-ev-from-solar-uk/
+- Solar Panel Cost 2kWp System UK Small Roof 2027: https://homewatt.tech/guides/solar-panel-cost-2kwp-system-uk/
+- Solar Panel Cost 5kWp System UK Installed Price 2027: https://homewatt.tech/guides/solar-panel-cost-5kwp-system-uk/
+- Solar Panel Cost 8kWp System UK Large Roof 2027: https://homewatt.tech/guides/solar-panel-cost-8kwp-system-uk/
+- Solar Panel Cost by Region UK per kW MCS 2027: https://homewatt.tech/guides/solar-panel-cost-by-region-uk/
+- Solar Panel Payback by City UK Brighton Glasgow 2027: https://homewatt.tech/guides/solar-panel-payback-by-city-uk/
+- What Is Included in a Solar Panel Quote UK Line by Line 2027: https://homewatt.tech/guides/what-is-included-in-a-solar-quote-uk/
+- Solar Panels in January UK Generation Diary kWh 2027: https://homewatt.tech/guides/solar-panels-in-january-generation-diary-uk/
+- Solar Panels Dormer Bungalow UK Cost 2027: https://homewatt.tech/guides/solar-panels-dormer-bungalow-uk/
+- Solar Panels Corrugated Roof UK Fixings Cost 2027: https://homewatt.tech/guides/solar-panels-corrugated-roof-uk/
+- Solar Panels Asbestos Roof UK Rules HSE 2027: https://homewatt.tech/guides/solar-panels-asbestos-roof-uk/
+- Solar Panels Green Living Roof UK Biosolar 2027: https://homewatt.tech/guides/solar-panels-green-living-roof-uk/
+- Solar Panels Holiday Let UK Tax EPC Rules 2027: https://homewatt.tech/guides/solar-panels-holiday-let-uk/
+- Solar Panels HMO UK Landlord Rules EPC 2027: https://homewatt.tech/guides/solar-panels-hmo-uk/
+- Solar Panels Granny Annexe UK Cost Planning 2027: https://homewatt.tech/guides/solar-panels-granny-annexe-uk/
+- Solar Panels Coach House UK Cost Planning 2027: https://homewatt.tech/guides/solar-panels-coach-house-uk/
+- Solar Panels Log Cabin UK Off Grid Cost 2027: https://homewatt.tech/guides/solar-panels-log-cabin-uk/
+- Solar Panels Farm Building UK Agricultural Roof 2027: https://homewatt.tech/guides/solar-panels-farm-building-uk/
+- Solar Panels Carport Cost UK per Bay 2027: https://homewatt.tech/guides/solar-panels-carport-uk/
+- Solar Panels Hail Damage UK Will Hail Crack Them 2027: https://homewatt.tech/guides/solar-panels-hail-damage-uk/
+- Solar Panel Scaffolding Cost UK per Week 2027: https://homewatt.tech/guides/solar-panel-scaffolding-cost-uk/
+- Solar Panel Structural Survey UK What It Checks 2027: https://homewatt.tech/guides/solar-panel-structural-survey-uk/
+- Solar Panels Stable Roof UK Cost Equestrian 2027: https://homewatt.tech/guides/solar-panels-stable-roof-uk/
+- Heat Pump After-Grant Price UK 2026: What You Actually Pay: https://homewatt.tech/guides/heat-pump-after-grant-price-uk/
+- Heat Pump Cottage Cost UK Rural 2026: Grants and Checks: https://homewatt.tech/guides/heat-pump-cottage-uk/
+- Heat Pump Stone Built House UK Cost 2026: Does It Work?: https://homewatt.tech/guides/heat-pump-stone-house-uk/
+- Heat Pump 1930s Semi Detached Cost UK 2026: Radiators: https://homewatt.tech/guides/heat-pump-1930s-semi-uk/
+- Heat Pump Maisonette UK Leaseholder 2026: Rules and Cost: https://homewatt.tech/guides/heat-pump-maisonette-uk/
+- Heat Pump and Wood Burner Together UK 2026: How It Works: https://homewatt.tech/guides/heat-pump-wood-burner-together-uk/
+- Heat Pump Solar Thermal Panels Together UK 2026: Worth It?: https://homewatt.tech/guides/heat-pump-solar-thermal-together-uk/
+- Heat Pump Village Hall Cost Grant UK 2026: Heating: https://homewatt.tech/guides/heat-pump-village-hall-uk/
+- Heat Pump School Installation Cost Grant UK 2026: https://homewatt.tech/guides/heat-pump-school-uk/
+- Heat Pump Care Home Cost Grant UK 2026: Hot Water: https://homewatt.tech/guides/heat-pump-care-home-uk/
+- Heat Pump Small Hotel Bed and Breakfast Grant UK 2026: https://homewatt.tech/guides/heat-pump-small-hotel-bb-uk/
+- Heat Pump Economy 7 Off Peak Tariff Worth It 2026: https://homewatt.tech/guides/heat-pump-economy-7-uk/
+- Heat Pump Engineer Call Out Cost UK 2026: Fees: https://homewatt.tech/guides/heat-pump-engineer-call-out-cost-uk/
+- Heat Pump Breakdown Repair Cost UK 2026: Each Fault: https://homewatt.tech/guides/heat-pump-breakdown-repair-cost-uk/
+- Heat Pump Refrigerant Leak Signs Repair Cost UK 2026: https://homewatt.tech/guides/heat-pump-refrigerant-leak-uk/
+- Heat Pump Outdoor Unit Wall Bracket UK 2026: Rules: https://homewatt.tech/guides/heat-pump-wall-bracket-outdoor-unit-uk/
+- Heat Pump Coastal Home Salt Air Corrosion UK 2026: https://homewatt.tech/guides/heat-pump-coastal-home-uk/
+- Heat Pump Condensate Drain Where Does It Go UK 2026: https://homewatt.tech/guides/heat-pump-condensate-drain-uk/
+- Heat Pump Hard Water Limescale UK 2026: Scale Fixes: https://homewatt.tech/guides/heat-pump-hard-water-scale-uk/
+- Heat Pump Zoning TRVs Thermostatic Radiator Valves UK 2026: https://homewatt.tech/guides/heat-pump-zoning-trvs-uk/
+- Heat Pump Buffer Tank Do I Need One Cost UK 2026: https://homewatt.tech/guides/heat-pump-buffer-tank-uk/
+- Heat Pump Grant Landlords Rental Property UK 2026: https://homewatt.tech/guides/heat-pump-grant-landlords-uk/
+- Heat Pump Grant Holiday Let Second Home UK 2026: https://homewatt.tech/guides/heat-pump-grant-holiday-let-uk/
+- Daikin Altherma Heat Pump Cost UK Installed 2026: https://homewatt.tech/guides/daikin-altherma-cost-uk/
+- Tesla Powerwall 3 fitted cost UK 2026: what you really pay: https://homewatt.tech/guides/tesla-powerwall-3-fitted-cost-uk/
+- Export tariff tiers open vs tied UK explained 2026: https://homewatt.tech/guides/export-tariff-tiers-open-vs-tied-uk/
+- GivEnergy warranty after administration what to do 2026: https://homewatt.tech/guides/givenergy-owners-warranty-after-administration-uk/
+- Home battery warranty throughput limit kWh explained 2026: https://homewatt.tech/guides/battery-warranty-throughput-limits-uk/
+- LFP vs NMC home battery chemistry UK 2026: which lasts?: https://homewatt.tech/guides/lfp-vs-nmc-home-battery-uk/
+- Home battery round-trip efficiency explained UK 2026: https://homewatt.tech/guides/battery-round-trip-efficiency-explained-uk/
+- AC-coupled vs DC-coupled battery UK 2026: which fits?: https://homewatt.tech/guides/ac-coupled-vs-dc-coupled-battery-uk/
+- Hybrid inverter explained UK solar battery 2026: https://homewatt.tech/guides/hybrid-inverter-explained-uk/
+- Sunsynk battery review UK 2026: is it worth it?: https://homewatt.tech/guides/sunsynk-battery-review-uk/
+- Huawei LUNA2000 battery review UK 2026: read this first: https://homewatt.tech/guides/huawei-luna2000-battery-review-uk/
+- BYD Battery-Box review UK Premium HVS HVM 2026: https://homewatt.tech/guides/byd-battery-box-review-uk/
+- SolarEdge Home Battery review UK 2026: worth it?: https://homewatt.tech/guides/solaredge-home-battery-review-uk/
+- Sigenergy SigenStor battery review UK 2026: https://homewatt.tech/guides/sigenergy-sigenstor-battery-review-uk/
+- Home battery three-phase supply UK 2026: what changes?: https://homewatt.tech/guides/home-battery-three-phase-supply-uk/
+- Home battery 100A fuse upgrade UK 2026: do you need one?: https://homewatt.tech/guides/home-battery-100a-fuse-upgrade-uk/
+- Home battery virtual power plant UK explained 2026: https://homewatt.tech/guides/home-battery-virtual-power-plant-uk/
+- EV charger terraced house UK 2026: options that work: https://homewatt.tech/guides/ev-charger-terraced-house-uk/
+- EV charger park home UK 2026: what owners need to know: https://homewatt.tech/guides/ev-charger-park-home-uk/
+- EV charger narrowboat houseboat UK 2026: is it possible?: https://homewatt.tech/guides/ev-charger-narrowboat-houseboat-uk/
+- EV charger holiday let UK 2026: guests, billing and tax: https://homewatt.tech/guides/ev-charger-holiday-let-uk/
+- EV charger HMO UK shared charging 2026: https://homewatt.tech/guides/ev-charger-hmo-uk/
+- Zappi vs Ohme vs Pod Point price comparison UK 2026: https://homewatt.tech/guides/zappi-vs-ohme-vs-pod-point-price-uk/
+- Ohme Home Pro cost UK 2026: price, install and running: https://homewatt.tech/guides/ohme-home-pro-cost-uk/
+- Pod Point Solo 3 cost UK 2026: price and installation: https://homewatt.tech/guides/pod-point-solo-3-cost-uk/
+- myenergi zappi cost UK 2026: price, install and solar: https://homewatt.tech/guides/myenergi-zappi-cost-uk/
+- ECO4 Closing 31 December 2026 What to Do: Checklist: https://homewatt.tech/guides/eco4-closing-31-december-2026-last-week-checklist-uk/
+- Switch Together Solar Panels Group Buying Scheme 2026: https://homewatt.tech/guides/collective-buying-solar-panels-switch-together-uk/
+- How Long to Wait Solar Panel Installation Spring 2027: https://homewatt.tech/guides/solar-panel-installation-lead-times-spring-2027-uk/
+- Solar Panels Village Hall Cost UK 2027: Funding: https://homewatt.tech/guides/solar-panels-village-hall-uk/
+- Solar Panels Sports Club Cost UK 2027: Grants: https://homewatt.tech/guides/solar-panels-sports-club-uk/
+- Solar Panels Farm Shop Cost UK 2027: Payback: https://homewatt.tech/guides/solar-panels-farm-shop-uk/
+- Solar Panels Dairy Farm Cost UK 2027: Per Cow: https://homewatt.tech/guides/solar-panels-dairy-farm-uk/
+- Solar Panels Vineyard Cost UK 2027: Payback: https://homewatt.tech/guides/solar-panels-vineyard-uk/
+- Solar Panels Garden Centre Cost UK 2027: https://homewatt.tech/guides/solar-panels-garden-centre-uk/
+- Solar Panels Pub Cost UK 2027: Savings & Payback: https://homewatt.tech/guides/solar-panels-pub-uk/
+- Solar Panels Restaurant Cost UK 2027: Payback: https://homewatt.tech/guides/solar-panels-restaurant-uk/
+- Solar Panels Hotel Cost UK 2027: Savings & Payback: https://homewatt.tech/guides/solar-panels-hotel-uk/
+- Solar Panels Holiday Park Caravan Park Cost UK 2027: https://homewatt.tech/guides/solar-panels-holiday-park-caravan-park-uk/
+- Solar Panels Wedding Venue Cost UK 2027: https://homewatt.tech/guides/solar-panels-wedding-venue-uk/
+- Solar Panels Small Office Cost UK 2027: Payback: https://homewatt.tech/guides/solar-panels-small-office-uk/
+- Solar Panels Warehouse Cost UK 2027: Payback: https://homewatt.tech/guides/solar-panels-warehouse-uk/
+- Solar Panels Retail Shop Cost UK 2027: Payback: https://homewatt.tech/guides/solar-panels-retail-shop-uk/
+- Solar Panels GP Surgery Dental Practice Cost UK 2027: https://homewatt.tech/guides/solar-panels-gp-surgery-dental-practice-uk/
+- Solar Panels Veterinary Practice Cost UK 2027: https://homewatt.tech/guides/solar-panels-veterinary-practice-uk/
+- Solar Panels Yoga Studio Gym Cost UK 2027: https://homewatt.tech/guides/solar-panels-yoga-studio-gym-uk/
+- Solar Panels Mosque Cost UK 2027: Funding & Rules: https://homewatt.tech/guides/solar-panels-mosque-uk/
+- Solar Panels Library Cost UK 2027: Funding: https://homewatt.tech/guides/solar-panels-library-uk/
+- Solar Panels Food Bank Charity Building Cost UK 2027: https://homewatt.tech/guides/solar-panels-food-bank-charity-building-uk/
+- Heat Battery Grant UK 2027: What Is Confirmed: https://homewatt.tech/guides/solar-panels-heat-battery-grant-uk/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
@@ -851,6 +946,196 @@
   Short answer: a calculator is only as honest as its inputs. The maths is: annual saving = self-consumed kWh &times; import rate + exported kWh &times; export rate. At the January 2027 cap (32.69p import, 12p export), a 4 kWp system is worth about &pound;804 a year on the stated assumptions.
 - Charging EV from solar panels UK: https://homewatt.tech/guides/solar-panels-charging-ev-from-solar-uk/
   Short answer: 1,000 kWh of solar into the car is about 3,500 miles — but those miles are not free. A solar kWh sent to the car forgoes 12p of export (about 3.4p a mile), while overnight grid charging at 6.5p costs about 1.9p a mile. Overnight grid charging is currently cheaper per mile than solar.
+- Solar panel cost 2kWp system UK small roof 2027: the smallest roof system: https://homewatt.tech/guides/solar-panel-cost-2kwp-system-uk/
+  Short answer: there is no verified installed price for a 2 kWp system in the UK, so none is invented here — DESNZ median maths puts it at about &pound;3,190 (2 &times; &pound;1,595/kW), and small systems cost more per kW than the 4 kW average, so real quotes will sit above that figure.
+- Solar panel cost 5kWp system UK installed price 2027: the family-home size: https://homewatt.tech/guides/solar-panel-cost-5kwp-system-uk/
+  Short answer: a 5 kWp solar system costs &pound;6,500&ndash;&pound;8,500 installed in the UK (goingsolaruk, October 2026) — 11&ndash;12 panels at 450W making 4,200&ndash;5,000 kWh a year. DESNZ median maths gives about &pound;7,730, inside the same band.
+- Solar panel cost 8kWp system UK large roof 2027: the big-array price: https://homewatt.tech/guides/solar-panel-cost-8kwp-system-uk/
+  Short answer: there is no verified installed price for an 8 kWp system in the UK, so none is invented here — DESNZ median maths puts it at about &pound;12,400 (8 &times; &pound;1,546/kW), before the per-kW discount large systems usually get. And the G99 question turns on the inverter, not the panels.
+- Solar panel cost by region UK per kW MCS 2027: England to Scotland: https://homewatt.tech/guides/solar-panel-cost-by-region-uk/
+  Short answer: solar costs least per kW in Wales and Northern Ireland and most in Scotland and London — MCS figures put England at &pound;1,586/kW, Scotland &pound;1,691, Wales &pound;1,376 and Northern Ireland &pound;1,329. The dearest DESNZ region is London at &pound;1,759/kW and the cheapest is Wales at &pound;1,424/kW.
+- Solar panel payback by city UK Brighton Glasgow 2027: the city table: https://homewatt.tech/guides/solar-panel-payback-by-city-uk/
+  Short answer: on the same 4 kWp system at &pound;6,500, Plymouth pays back in about 6.5 years and Glasgow in about 8.5 years — roughly two years apart, labelled as arithmetic from PVGIS city yields. Brighton sits at the fast end with the south coast; the south makes more, the north pays more per kWh saved.
+- What is included in a solar panel quote UK line by line 2027: every line priced: https://homewatt.tech/guides/what-is-included-in-a-solar-quote-uk/
+  Short answer: a proper quote lists the panels, inverter, mounting, scaffolding, MCS certificate, DNO notification and generation estimate as separate lines — and the lines installers hide are where the money goes. Scaffolding alone is typically &pound;450&ndash;&pound;1,400; check whether each line is included or extra.
+- Solar panels in January UK generation diary kWh 2027: a real January, day by day: https://homewatt.tech/guides/solar-panels-in-january-generation-diary-uk/
+  Short answer: a 4 kWp system makes about 152 kWh in January — roughly 5 kWh a day on average — against about 488 kWh in July. January is about 3.9% of the year's generation, and the month is a mix of bright days several times the average and dull days near zero.
+- Solar panels dormer bungalow UK cost 2027: dormers, snow and scaffolding: https://homewatt.tech/guides/solar-panels-dormer-bungalow-uk/
+  Short answer: the panels cost the same as any bungalow — about &pound;4,500&ndash;&pound;6,500 fitted for a typical 3 kW system — but a dormer bungalow is a different install: dormers are snow build-up features that can trigger a structural-engineer referral, and they shade the roof around them.
+- Solar panels corrugated roof UK fixings cost 2027: the asbestos check first: https://homewatt.tech/guides/solar-panels-corrugated-roof-uk/
+  Short answer: the first question on a corrugated roof is whether the sheets are asbestos cement — pre-2000, assume they are until tested. No corrugated-specific fixing price was verified, so none is invented here; anchor on the DESNZ medians of &pound;1,595/kW up to 4 kW and &pound;1,546/kW for 4&ndash;10 kW.
+- Solar panels asbestos roof UK rules HSE 2027: what the rules actually say: https://homewatt.tech/guides/solar-panels-asbestos-roof-uk/
+  Short answer: assume asbestos in any building built or refurbished before 2000 — asbestos was banned in the UK in 1999. Asbestos cement roofs are always fragile and cannot bear weight, so the HSE route is to overclad or re-roof first, never to drill the old sheets.
+- Solar panels green living roof UK biosolar 2027: the cooling bonus, honestly: https://homewatt.tech/guides/solar-panels-green-living-roof-uk/
+  Short answer: biosolar — a green roof with ballast-mounted solar, no roof penetrations — makes 0.5&ndash;5.3% more energy than solar on a black roof, because the plants cool the panels. Biosolar costs from about &pound;120/m&sup2;; treat the 8&ndash;16% efficiency-gain claim on one supplier page as unverified.
+- Solar panels holiday let UK tax EPC rules 2027: the FHL abolition changes everything: https://homewatt.tech/guides/solar-panels-holiday-let-uk/
+  Short answer: the furnished holiday let tax regime was abolished on 6 April 2025 (income tax) — there are no capital allowances on new solar or battery spend, and holiday-let income is now taxed like any residential letting. Solar still pays, but through the bill and the export tariff, not the tax return.
+- Solar panels HMO UK landlord rules EPC 2027: licensing, planning and billing: https://homewatt.tech/guides/solar-panels-hmo-uk/
+  Short answer: an HMO is a different solar job, not a harder one. A small HMO (Use Class C4) counts as a dwellinghouse for solar permitted development rights, room-lets with shared facilities currently need no EPC at all, and where bills are included in the rent the split incentive mostly disappears.
+- Solar panels granny annexe UK cost planning 2027: one roof or two dwellings?: https://homewatt.tech/guides/solar-panels-granny-annexe-uk/
+  Short answer: there is no verified granny-annexe-specific solar price, so none is invented here — anchor on the DESNZ medians (&pound;1,595/kW up to 4 kW; &pound;1,546/kW 4&ndash;10 kW). The real question is whether the annexe counts as a separate dwelling: that decides planning, the meter and SEG.
+- Solar panels coach house UK cost planning 2027: shallow roofs and PD limits: https://homewatt.tech/guides/solar-panels-coach-house-uk/
+  Short answer: there is no verified coach-house-specific solar price, so none is invented here — anchor on the DESNZ medians (&pound;1,595/kW up to 4 kW; &pound;1,546/kW 4&ndash;10 kW). The coach-house issue is the roof: they are often shallow-pitched, under 30&deg;, which triggers a structural-engineer referral under MIS 3002.
+- Solar panels log cabin UK off grid cost 2027: off-grid vs on-grid: https://homewatt.tech/guides/solar-panels-log-cabin-uk/
+  Short answer: there is no verified log-cabin-specific solar price, so none is invented here — anchor on the DESNZ medians (&pound;1,595/kW up to 4 kW; &pound;1,546/kW 4&ndash;10 kW). The first decision is off-grid or on-grid: SEG needs a grid connection and an MCS certificate, so there is no SEG off-grid.
+- Solar panels farm building UK agricultural roof 2027: big roofs, big rules: https://homewatt.tech/guides/solar-panels-farm-building-uk/
+  Short answer: farm buildings are the biggest domestic-scale solar opportunity — the DESNZ median falls to &pound;1,204/kW at 10&ndash;50 kW — but two checks come first: asbestos cement roofs are common on agricultural buildings (pre-2000, assume asbestos), and anything over about 11 kWp needs DNO G99 approval.
+- Solar panels carport cost UK per bay 2027: one car, two cars, and commercial: https://homewatt.tech/guides/solar-panels-carport-uk/
+  Short answer: a domestic solar carport costs from &pound;10,155 for one car (3 kW) and from &pound;12,155 for two cars (5.4 kW) fitted, including the frame, panels, inverter and structural calcs (Blue Ape Renewables, MCS installer). At about 2.4 kWp per bay, a carport is the dearest way to mount panels — you are paying for the structure, not just the solar.
+- Solar panels hail damage UK will hail crack them 2027: the test, the odds, the cover: https://homewatt.tech/guides/solar-panels-hail-damage-uk/
+  Short answer: almost certainly not. Panels are tested to IEC 61215 with 25 mm ice balls fired at 23 m/s (about 52 mph) at 11 points, and hail accounts for under 1 in 1,000 warranty claims in a study of 50,000+ installs. UK hail above 25 mm is rare and overwhelmingly a June&ndash;July event.
+- Solar panel scaffolding cost UK per week 2027: what the scaffold adds to the quote: https://homewatt.tech/guides/solar-panel-scaffolding-cost-uk/
+  Short answer: scaffolding for a solar install typically costs &pound;450&ndash;&pound;1,400 for a house, depending on size, height and access (solarpanelguide.co.uk, December 2026). It is usually included in the installer quote — check whether it is a separate line before you compare prices.
+- Solar panel structural survey UK what it checks 2027: the five triggers: https://homewatt.tech/guides/solar-panel-structural-survey-uk/
+  Short answer: MIS 3002 requires the roof structure to be checked by a suitably competent person on every pitched-roof install, and a qualified structural engineer where the roof is unusual or there is any doubt. A domestic array adds about 12&ndash;20 kg/m&sup2; including mounting.
+- Solar panels stable roof UK cost equestrian 2027: shallow roofs, asbestos and access: https://homewatt.tech/guides/solar-panels-stable-roof-uk/
+  Short answer: there is no verified stable-roof-specific solar price, so none is invented here — anchor on the DESNZ medians (&pound;1,595/kW up to 4 kW; &pound;1,546/kW 4&ndash;10 kW). The stable checks are asbestos cement (pre-2000, assume it is), a shallow pitch under 30&deg;, and single-storey scaffold access.
+- Heat Pump After-Grant Price UK 2026: What You Actually Pay: https://homewatt.tech/guides/heat-pump-after-grant-price-uk/
+  Short answer: the median air-to-water heat pump costs &pound;12,826 to install, so after the &pound;7,500 Boiler Upgrade Scheme grant you actually pay &pound;5,326. The middle half of installs cost &pound;10,717–£15,461 before the grant, so most people pay &pound;3,217–&pound;7,961 after it. Off-gas oil and LPG homes get &pound;9,000 and pay &pound;3,826 at the median.
+- Heat Pump in a Cottage UK 2026: Cost, Grants and What to Check: https://homewatt.tech/guides/heat-pump-cottage-uk/
+  Short answer: no verified cottage-specific heat-pump price exists, so do not trust a guide that quotes one — anchor on the DESNZ median install of &pound;12,826 (&pound;5,326 after the &pound;7,500 Boiler Upgrade Scheme grant). A rural cottage on oil or LPG with no mains gas gets the &pound;9,000 grant instead, so &pound;3,826 at the median. Get a named installer price from a heat-loss survey.
+- Heat Pump in a Stone-Built House UK 2026: Does It Work?: https://homewatt.tech/guides/heat-pump-stone-house-uk/
+  Short answer: yes, a heat pump works in a stone-built house — stone's high thermal mass actually suits low flow temperatures (35–45&deg;C), which is where a heat pump is most efficient. No verified stone-house-specific price exists: anchor on the DESNZ median install of &pound;12,826 (&pound;5,326 after the &pound;7,500 grant) and get a named installer price from a heat-loss survey.
+- Heat Pump in a 1930s Semi UK 2026: Cost and Radiator Upgrades: https://homewatt.tech/guides/heat-pump-1930s-semi-uk/
+  Short answer: a heat pump in a 1930s semi costs about &pound;9,000&ndash;&pound;12,500 installed before grant (installer guides, 2026), so &pound;1,500&ndash;&pound;5,000 after the &pound;7,500 Boiler Upgrade Scheme grant. That sits inside the DESNZ quartile band of &pound;10,717–£15,461, whose median is &pound;12,826 (&pound;5,326 after grant). Cavity-wall 1930s semis usually need some radiator upsizing, not a full re-pipe.
+- Heat Pump in a Maisonette UK 2026: Rules, Space and Cost: https://homewatt.tech/guides/heat-pump-maisonette-uk/
+  Short answer: a maisonette is a two-storey flat, so the flat rules apply — leaseholder consent first, then planning (only one heat pump per whole block gets permitted development in England), then the 37 dB noise test. No verified maisonette-specific price exists: anchor on the DESNZ median install of &pound;12,826 (&pound;5,326 after the &pound;7,500 grant). The maisonette differences are the two-storey layout and where the cylinder goes.
+- Heat Pump and Wood Burner Together UK 2026: How It Works: https://homewatt.tech/guides/heat-pump-wood-burner-together-uk/
+  Short answer: a heat pump and a wood burner work well together — the burner covers the coldest snaps, so the heat pump can run at lower flow temperatures where it is most efficient. Worked on 12,000 kWh of heat a year at SCOP 3.2, the heat pump uses 3,750 kWh of electricity and costs about &pound;1,226 a year at the January 2027 cap (32.69p). No verified combined-system price exists — anchor on the DESNZ median install of &pound;12,826.
+- Heat Pump and Solar Thermal Together UK 2026: Worth It?: https://homewatt.tech/guides/heat-pump-solar-thermal-together-uk/
+  Short answer: solar thermal pre-heats the hot-water cylinder, so the heat pump runs fewer hot-water cycles — but for most homes PV panels plus a diverter is the better pairing, because the same roof space also cuts your electricity bill. No verified solar-thermal add-on price exists: anchor on the DESNZ median heat-pump install of &pound;12,826 (&pound;5,326 after the &pound;7,500 grant) and get a named installer price.
+- Heat Pump for a Village Hall UK 2026: Cost, Grants and Heating: https://homewatt.tech/guides/heat-pump-village-hall-uk/
+  Short answer: yes — the Boiler Upgrade Scheme covers non-domestic buildings as well as homes, so a village hall gets &pound;7,500 towards an air-to-water or ground-source heat pump, or &pound;9,000 if it is off-gas oil or LPG (applications 21 July 2026–31 March 2027). No verified village-hall install price exists — anchor on the &pound;7,500 grant and get a named installer or community-energy price.
+- Heat Pump for a School UK 2026: Costs, Grants and Classrooms: https://homewatt.tech/guides/heat-pump-school-uk/
+  Short answer: the Boiler Upgrade Scheme covers non-domestic buildings, so a school gets &pound;7,500 per heat pump in England and Wales, or &pound;9,000 for an off-gas oil or LPG property (applications 21 July 2026–31 March 2027). No verified school install price exists — schools typically need multiple units or zones and holiday-period install windows, so get a named installer price.
+- Heat Pump for a Care Home UK 2026: Costs, Grants and Hot Water: https://homewatt.tech/guides/heat-pump-care-home-uk/
+  Short answer: the Boiler Upgrade Scheme covers non-domestic buildings, so a care home gets &pound;7,500 per heat pump in England and Wales, or &pound;9,000 for an off-gas oil or LPG property (applications 21 July 2026–31 March 2027). No verified care-home install price exists — care homes are hot-water heavy and need 24/7 heating continuity, so get a named installer price.
+- Heat Pump for a Small Hotel or B&B UK 2026: Costs and Grants: https://homewatt.tech/guides/heat-pump-small-hotel-bb-uk/
+  Short answer: yes — GOV.UK's eligibility wording expressly includes property owned by &ldquo;a business, a second home, or a property you rent out to tenants&rdquo;, so a small hotel or B&B qualifies for the &pound;7,500 Boiler Upgrade Scheme grant, or &pound;9,000 if off-gas oil or LPG (applications 21 July 2026–31 March 2027). One voucher per legally separate property. No verified hotel/B&B install price exists — get a named installer price.
+- Heat Pump on Economy 7 UK 2026: Does Off-Peak Heating Pay?: https://homewatt.tech/guides/heat-pump-economy-7-uk/
+  Short answer: Economy 7 can pay for a heat pump — off-peak electricity is about 10p/kWh for a 7-hour night window — but only if over 35% of your electricity use falls at night, and you need a hot-water cylinder to store the overnight heat. Worked on 12,000 kWh of heat at SCOP 3.2, the heat pump uses 3,750 kWh; at 10p off-peak that is about &pound;375 a year — but that figure used the old cap, so re-base it on your own E7 day and night rates.
+- Heat Pump Engineer Visit UK 2026: Call-Out Cost: https://homewatt.tech/guides/heat-pump-engineer-call-out-cost-uk/
+  Short answer: sources disagree, so this guide gives the honest range — a heat pump engineer's first visit costs &pound;95–&pound;300 before parts, depending on who you call and what the fee includes. The cheapest published rate is &pound;95 an hour + VAT (Thermal Earth, standard hours); the dearest is about &pound;300 before parts (TopRatedPlumbers). Always ask what the fee includes and whether VAT is on top.
+- Heat Pump Breakdown Repair Cost UK 2026: What Each Fault Costs: https://homewatt.tech/guides/heat-pump-breakdown-repair-cost-uk/
+  Short answer: most heat pump repairs land between &pound;150 and &pound;600, with an average of about &pound;500 — but a compressor replacement is about &pound;2,000. Small jobs (diagnosis and a simple fix) run &pound;150–£300, typical jobs (sensor, circulation pump, fan motor) &pound;300–£650, and large jobs (circuit board, expansion valve, refrigerant repair) &pound;650–£1,000+.
+- Heat Pump Refrigerant Leak UK 2026: Signs, Dangers and Cost: https://homewatt.tech/guides/heat-pump-refrigerant-leak-uk/
+  Short answer: a refrigerant leak is a large-job repair — &pound;650–&pound;1,000+, and well past &pound;1,000 for a serious leak — and only an F-Gas certified engineer may legally work on the sealed refrigerant circuit in the UK. The signs are falling efficiency, ice build-up that does not clear, hissing, and error codes. No verified standalone regas price exists — do not trust a guide that quotes one.
+- Heat Pump Outdoor Unit on a Wall Bracket UK 2026: Rules and Cost: https://homewatt.tech/guides/heat-pump-wall-bracket-outdoor-unit-uk/
+  Short answer: wall mounting is a permitted-development route in England and Wales only if the unit stays within the MCS 020(a) noise limit of 37 dB(A), assessed 1 m outside a neighbour's habitable-room window or door. The bracket must be fixed to sound masonry, with vibration isolation, and the condensate routed away from the wall. No verified wall-bracket supply-and-fit price exists — get a named installer price.
+- Heat Pump in a Coastal Home UK 2026: Salt Air, Rust and Costs: https://homewatt.tech/guides/heat-pump-coastal-home-uk/
+  Short answer: salt air accelerates corrosion of the outdoor unit's coil and casing, so a coastal install needs anti-corrosion coating, a sheltered siting away from direct sea spray, and more frequent cleaning. The annual service of &pound;150–&pound;300 is the floor, not the ceiling, for a coastal home. No verified coastal-specific install or coating price exists — get a named installer price.
+- Heat Pump Condensate Drain UK 2026: Where the Water Goes: https://homewatt.tech/guides/heat-pump-condensate-drain-uk/
+  Short answer: condensate from the outdoor unit — defrost water — must drain to a soakaway, drain or gulley, never onto a path where it can freeze into a slip hazard, and never into a rainwater butt used for drinking water. In cold snaps a frozen condensate pipe is a common no-heat call-out. No verified condensate-drain install price exists — get a named installer price.
+- Heat Pump and Hard Water UK 2026: Scale, Cylinders and Fixes: https://homewatt.tech/guides/heat-pump-hard-water-scale-uk/
+  Short answer: hard water scales the hot-water cylinder coil and any plate heat exchanger, cutting heat transfer and forcing higher flow temperatures — which cuts SCOP. The fixes are a water softener or scale inhibitor on the cold feed, and cylinder descaling at service. The annual service is &pound;150–&pound;300. No verified softener or inhibitor price for heat-pump systems exists — get a named installer price.
+- Heat Pump Zoning with TRVs UK 2026: Rooms, Controls and Cost: https://homewatt.tech/guides/heat-pump-zoning-trvs-uk/
+  Short answer: zoning lets a heat pump heat only occupied rooms, but TRVs closing down reduce the system's water volume and can cause short-cycling — so the design must keep enough volume open or add a buffer or volumiser. Low flow temperatures (35–45&deg;C) keep SCOP high; zoning that forces high flow temperatures undoes the saving. No verified TRV or zoning add-on price exists — get a named installer price.
+- Heat Pump Buffer Tank Explained UK 2026: Do You Need One?: https://homewatt.tech/guides/heat-pump-buffer-tank-uk/
+  Short answer: sources disagree on price, so this guide gives the honest band — a buffer tank costs &pound;300–&pound;1,500 installed. And most well-designed domestic systems do not need one at all: a buffer tank is a fix for a system with too little water volume, not a standard part. Get a named installer price — and ask whether your system actually needs one before you pay for it.
+- Heat Pump Grant for Landlords UK 2026: BUS Rules for Rentals: https://homewatt.tech/guides/heat-pump-grant-landlords-uk/
+  Short answer: yes — GOV.UK's eligibility wording expressly includes property owned by &ldquo;a business, a second home, or a property you rent out to tenants&rdquo;, so landlords get the &pound;7,500 Boiler Upgrade Scheme grant, or &pound;9,000 for off-gas oil or LPG properties (applications 21 July 2026–31 March 2027). Landlords apply through their MCS installer; tenants cannot apply themselves. One voucher per legally separate property.
+- Heat Pump Grant for a Holiday Let UK 2026: BUS Rules Explained: https://homewatt.tech/guides/heat-pump-grant-holiday-let-uk/
+  Short answer: yes — Ofgem lists holiday homes among eligible Boiler Upgrade Scheme property types, and GOV.UK includes second homes in the ownership wording, so a holiday let gets &pound;7,500, or &pound;9,000 for off-gas oil or LPG (applications 21 July 2026–31 March 2027). The practical catch is the 3-month voucher window (6 months ground source), which must fit around bookings — and the installer applies, not the owner.
+- Daikin Altherma Heat Pump Cost UK 2026: Models and Prices: https://homewatt.tech/guides/daikin-altherma-cost-uk/
+  Short answer: installer guides disagree, so this guide gives the honest band — a Daikin Altherma costs &pound;7,000–&pound;14,500 fully installed before grant, depending on size and source. After the &pound;7,500 Boiler Upgrade Scheme grant, sources put the net at roughly &pound;0–&pound;6,500. Daikin's own page puts the total at &pound;8,460–£15,000, about &pound;12,500 typical for a 3-bed home.
+- Tesla Powerwall 3 fitted cost UK: https://homewatt.tech/guides/tesla-powerwall-3-fitted-cost-uk/
+  Short answer: &pound;7,395&ndash;&pound;7,999 fitted for one 13.5 kWh Powerwall 3, from Heatable and Octopus Energy prices checked in December 2026. But ten sellers' starting prices run &pound;6,390&ndash;&pound;8,500 before the Backup Gateway, and a full job with backup can reach &pound;12,000. Tesla does not publish a UK price &mdash; every figure comes from installers.
+- Export tariff tiers open vs tied UK explained: https://homewatt.tech/guides/export-tariff-tiers-open-vs-tied-uk/
+  Short answer: the best export rate with no strings is Fuse Energy at 13p per kWh &mdash; open to anyone, no import switch needed, variable and reviewed quarterly (verified 25 December 2026). Octopus Outgoing Fixed pays 12p. Tied rates can match or beat 13p, but only if you buy your electricity &mdash; or your panels &mdash; from the same supplier.
+- GivEnergy warranty after administration: what to do: https://homewatt.tech/guides/givenergy-owners-warranty-after-administration-uk/
+  Short answer: your GivEnergy battery keeps working and the app still runs, but hardware warranties are not being honoured &mdash; GivEnergy Ltd has been in administration since 9 April 2026 with no buyer found. If something goes wrong, go to your installer first, then your consumer-code scheme, then your card provider under section 75.
+- Home battery warranty throughput limit kWh explained: https://homewatt.tech/guides/battery-warranty-throughput-limits-uk/
+  Short answer: most home battery warranties end at 10 years OR a set energy throughput, whichever comes first &mdash; and a busy battery can hit the throughput cap years early. Verified caps: Sunsynk L5.3 16 MWh, BYD HVS 10.2 30.82 MWh, Sigenergy BAT 10.0 30.66 MWh, Huawei S1 6.9 kWh 28.84 MWh, SolarEdge 400V 26 MWh only if a third party manages it.
+- LFP vs NMC home battery chemistry UK: https://homewatt.tech/guides/lfp-vs-nmc-home-battery-uk/
+  Short answer: LFP lasts longer on the numbers manufacturers publish &mdash; Sunsynk, BYD and Huawei all quote 6,000+ cycles for their LFP home batteries, with 10-year warranties. NMC typically offers higher energy density in a smaller box, but no generic NMC cycle count is verified &mdash; check the specific model's own datasheet before comparing.
+- Home battery round-trip efficiency explained UK: https://homewatt.tech/guides/battery-round-trip-efficiency-explained-uk/
+  Short answer: a home battery returns about 9 kWh for every 10 kWh you put in &mdash; roughly 90% round-trip efficiency. The lost 1 kWh costs about 33p at the January 2027 cap of 32.69p/kWh. SolarEdge publishes up to 94.5% for its Home Battery 400V; most systems sit in the 85&ndash;95% range.
+- AC-coupled vs DC-coupled battery UK: https://homewatt.tech/guides/ac-coupled-vs-dc-coupled-battery-uk/
+  Short answer: AC-coupled suits adding a battery to existing solar &mdash; it bolts onto the AC side and leaves your solar inverter alone. DC-coupled suits a new install with a hybrid inverter, and is a few points more efficient. Either way, budget on the DESNZ medians: about &pound;890/kWh for 6&ndash;11 kWh systems and &pound;1,300/kWh under 6 kWh. No fitted price per coupling route was verified.
+- Hybrid inverter explained UK solar battery: https://homewatt.tech/guides/hybrid-inverter-explained-uk/
+  Short answer: a hybrid inverter is one box that handles your solar panels and your battery &mdash; it converts solar DC to household AC and manages battery charging and discharging. Against a separate solar inverter plus battery inverter it saves space, wiring and a conversion loss, but it ties your battery choice to that inverter brand. No current model sizes or prices were verified for this guide.
+- Sunsynk battery review UK: https://homewatt.tech/guides/sunsynk-battery-review-uk/
+  Short answer: Sunsynk is the value pick of the UK battery market &mdash; LFP modules from 5.32 kWh with a 10-year warranty and 6,000+ cycles, and E.ON Next sells the Elite 5.12 kWh from &pound;3,995. No verified fitted price for a full install was found, so budget on the DESNZ median of about &pound;890/kWh for 6&ndash;11 kWh systems and get a named installer quote.
+- Huawei LUNA2000 battery review UK: https://homewatt.tech/guides/huawei-luna2000-battery-review-uk/
+  Short answer: do not try to buy a Huawei LUNA2000 new in the UK &mdash; Huawei ended UK residential distribution and new units have not been available since January 2026. If you already own one, you are not stranded: warranties are reported honoured and security support runs to 31 December 2029. New buyers should shortlist Fox ESS, Powerwall 3, BYD or Sigenergy instead.
+- BYD Battery-Box review UK: Premium HVS and HVM explained: https://homewatt.tech/guides/byd-battery-box-review-uk/
+  Short answer: the BYD Battery-Box is the most flexible home battery on the UK market &mdash; modular LFP stacks from 5.1 to 22.1 kWh in small steps, with a 10-year warranty and 6,000 cycles. Indicative installed prices run &pound;3,200&ndash;&pound;11,000 by stack size (April 2026 guide). The warranty is the industry baseline: 60% retained capacity, with a throughput cap.
+- SolarEdge Home Battery review UK: https://homewatt.tech/guides/solaredge-home-battery-review-uk/
+  Short answer: the SolarEdge Home Battery 400V is a 9.7 kWh DC-coupled battery with 5 kW output, a 10-year warranty and up to 94.5% round-trip efficiency &mdash; one of the most efficient home batteries you can buy. But it only works with a SolarEdge Home inverter, and no reliable UK fitted price was found, so budget on the DESNZ median of about &pound;890/kWh and get itemised quotes.
+- Sigenergy SigenStor battery review UK: https://homewatt.tech/guides/sigenergy-sigenstor-battery-review-uk/
+  Short answer: the Sigenergy SigenStor is the most complete all-in-one home battery &mdash; hybrid inverter, stackable LFP modules and an optional DC EV charger in one tower, up to 52.56 kWh usable, with a 10-year warranty. A 17.52 kWh system with backup costs around &pound;9,300 fitted (installer guide price). The trade-off is a young company with a short UK track record.
+- Home battery three-phase supply UK: https://homewatt.tech/guides/home-battery-three-phase-supply-uk/
+  Short answer: a three-phase supply gives your battery and solar more export headroom than the single-phase 3.68 kW limit, so bigger systems make sense &mdash; but a DNO G99 application still applies, three-phase inverters and batteries cost more, and most homes do not need it. No current DNO threshold figure was verified for this guide; confirm yours with your DNO.
+- Home battery 100A fuse upgrade UK: https://homewatt.tech/guides/home-battery-100a-fuse-upgrade-uk/
+  Short answer: you may need one if your home runs a battery + EV charger + heat pump together &mdash; that combination can push a 60A or 80A main fuse past its limit. A 100A upgrade is a DNO job, not a DIY one, and no price or timescale was verified for this guide: confirm the process and any charge with your local DNO.
+- Home battery virtual power plant UK: https://homewatt.tech/guides/home-battery-virtual-power-plant-uk/
+  Short answer: a virtual power plant (VPP) pools home batteries and discharges them together at grid peaks for payment &mdash; but no open UK scheme or payment figure was verified for this guide, so none is quoted here. Do not join any scheme presented as a GivEnergy VPP: GivEnergy Ltd has been in administration since 9 April 2026.
+- EV charger terraced house UK: https://homewatt.tech/guides/ev-charger-terraced-house-uk/
+  Short answer: a terraced house with a driveway takes a standard home charger like any other house. Without a driveway, the options are on-street charging, a pavement cable channel, or a charger on the house wall with a managed cable run &mdash; and the council's pavement rules decide which. No verified install price was found for this guide; budget from the live EV charger installation cost guide.
+- EV charger park home UK: https://homewatt.tech/guides/ev-charger-park-home-uk/
+  Short answer: you can charge an EV at a park home, but three things differ from a standard house &mdash; you need the site owner's permission, the park's shared supply may limit what you can draw, and the meter arrangement decides who bills you. No verified install price was found; get a named installer price and confirm the site rules with the park operator first.
+- EV charger narrowboat houseboat UK: https://homewatt.tech/guides/ev-charger-narrowboat-houseboat-uk/
+  Short answer: yes, in a marina with a proper hook-up &mdash; no, from a standard mooring bollard. A narrowboat or houseboat has no driveway install: charging depends on the marina's supply, the mooring agreement and a marine electrician's cable run. No verified install price was found; get a named marine or marina electrician price.
+- EV charger holiday let UK: https://homewatt.tech/guides/ev-charger-holiday-let-uk/
+  Short answer: a charger at a holiday let is a booking winner &mdash; guests with EVs filter for it &mdash; but you must decide how guests pay for the electricity before you install it. Bill it back per kWh or fold it into the nightly rate, and keep the install receipt: it is a business cost. No verified install price was found; get a named installer price.
+- EV charger HMO UK shared charging: https://homewatt.tech/guides/ev-charger-hmo-uk/
+  Short answer: an HMO needs shared charging with load management and per-tenant billing &mdash; one 7.4 kW charger on a shared supply, with the load capped so it never trips the main fuse, and each tenant paying for what they use. No verified install price was found; get a named installer price and re-check the grant position against the live landlord grant guide.
+- Zappi vs Ohme vs Pod Point price comparison UK: https://homewatt.tech/guides/zappi-vs-ohme-vs-pod-point-price-uk/
+  Short answer: Ohme Home Pro and Pod Point Solo 3S both start at &pound;999 fitted, while the myenergi zappi starts at &pound;779 for the charger alone &mdash; about &pound;1,099 fitted through OVO. The headline prices are not like-for-like: zappi's is unit-only, the other two include standard installation. All three are 7.4 kW smart chargers with a 3-year warranty.
+- Ohme Home Pro cost UK: https://homewatt.tech/guides/ohme-home-pro-cost-uk/
+  Short answer: the Ohme Home Pro costs from &pound;999 fitted, including VAT and standard installation, from Ohme's own shop page (checked 26 December 2026). The charger alone is &pound;559 from resellers. It is a 7.4 kW tethered smart charger built for overnight tariffs &mdash; charge a 60 kWh EV for about &pound;3.90 at 6.5p overnight.
+- Pod Point Solo 3 cost UK: https://homewatt.tech/guides/pod-point-solo-3-cost-uk/
+  Short answer: the Pod Point Solo 3S costs from &pound;999 untethered or &pound;1,049 tethered fitted, including standard installation, from Pod Energy's own pages (checked 24 November 2026). Pod does not sell it as bare hardware. It is a 7.4 kW smart charger with up to a 5-year warranty covering charger and installation.
+- myenergi zappi cost UK: https://homewatt.tech/guides/myenergi-zappi-cost-uk/
+  Short answer: the myenergi zappi costs from &pound;779 for the charger alone on myenergi's own page (checked 4 December 2026), or from &pound;1,099 with standard installation through OVO. It is the UK's solar-first home charger &mdash; Eco, Eco+ and Fast modes divert surplus solar into the car instead of exporting it at 12p.
+- ECO4 closing 31 December 2026: the last-week checklist: https://homewatt.tech/guides/eco4-closing-31-december-2026-last-week-checklist-uk/
+  Short answer: if your ECO4 work is already committed, it must be complete by 31 December 2026 — and no new ECO4 applications are being taken, so there is no last-minute application to make. Check your install date, your paperwork and your fallback route now.
+- Switch Together solar panels group buying scheme: https://homewatt.tech/guides/collective-buying-solar-panels-switch-together-uk/
+  Short answer: Switch Together (formerly Solar Together) is a real, council-backed group-buying scheme — free, no-obligation registration, pre-vetted installers bidding in a reverse auction. The Greater London Authority review put savings at 20–30% below sourcing quotes individually, but it is not a grant: nobody pays part of your bill.
+- How long to wait for solar panel installation in spring 2027: https://homewatt.tech/guides/solar-panel-installation-lead-times-spring-2027-uk/
+  Short answer: expect 4–8 weeks from enquiry to switch-on for a typical spring 2027 install — but a system above 3.68 kW per phase needs G99 DNO approval, which can add up to 45 working days (about 9 weeks). If you want the 0% VAT rate, sign by 3 February 2027 with an 8-week firm.
+- Solar panels for a village hall: cost and funding: https://homewatt.tech/guides/solar-panels-village-hall-uk/
+  Short answer: a 6 kW village-hall array costs about &pound;9,300 on DESNZ median maths (&pound;1,546/kW for 4–10 kW) — but no village-hall installed price was verified, so get a named installer quote. Daytime use and 0% VAT until 31 March 2027 are the two things in your favour.
+- Solar panels for a sports club: cost and grants: https://homewatt.tech/guides/solar-panels-sports-club-uk/
+  Short answer: a 10 kW clubhouse array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no sports-club installed price was verified, so get a named installer quote. And check the Sport England Movement Fund first: &pound;300–&pound;15,000, which names solar panels as a fundable example.
+- Solar panels for a farm shop: cost and payback: https://homewatt.tech/guides/solar-panels-farm-shop-uk/
+  Short answer: a 10 kW farm-shop array costs about &pound;11,700 on DESNZ non-domestic mean maths (&pound;1,167/kW for 10–50 kW) — but no farm-shop installed price was verified, so get a named installer quote. Refrigeration runs all day, so self-consumption is high and payback is roughly four to five years.
+- Solar panels for a dairy farm: cost per cow guide: https://homewatt.tech/guides/solar-panels-dairy-farm-uk/
+  Short answer: a 100-cow herd uses about 40,000–60,000 kWh of electricity a year (AHDB/NFU Energy benchmark), so a ~52 kWp array in Birmingham at about 950 kWh/kWp/yr roughly matches it. No DESNZ cost figure exists above 50 kW, so a dairy-scale array needs a named quote — do not price it from the medians.
+- Solar panels for a vineyard: cost and payback: https://homewatt.tech/guides/solar-panels-vineyard-uk/
+  Short answer: a 10 kW vineyard array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no vineyard installed price was verified, so get a named installer quote. The catch is seasonal: harvest demand peaks in autumn, generation peaks in summer.
+- Solar panels for a garden centre: cost guide: https://homewatt.tech/guides/solar-panels-garden-centre-uk/
+  Short answer: a 10 kW garden-centre array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no garden-centre installed price was verified, so get a named installer quote. Glasshouse roofs usually cannot take panels, so plan for the retail building, carport or ground instead.
+- Solar panels for a pub: cost, savings and payback: https://homewatt.tech/guides/solar-panels-pub-uk/
+  Short answer: a 10 kW pub array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no pub installed price was verified, so get a named installer quote. Size it on the daytime base load: cellar cooling and refrigeration, not the evening service.
+- Solar panels for a restaurant: cost and payback: https://homewatt.tech/guides/solar-panels-restaurant-uk/
+  Short answer: a 10 kW restaurant array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no restaurant installed price was verified, so get a named installer quote. Lunch service is the solar load; evening service is imported.
+- Solar panels for a hotel: cost, savings and payback: https://homewatt.tech/guides/solar-panels-hotel-uk/
+  Short answer: a 20 kW hotel array costs about &pound;24,100 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no hotel installed price was verified, so get a named installer quote. Solar covers only a slice of a 24-hour load, so size on the daytime base load and pair it with a heat pump.
+- Solar panels for a holiday park or caravan park: https://homewatt.tech/guides/solar-panels-holiday-park-caravan-park-uk/
+  Short answer: a 20 kW array on a park leisure building costs about &pound;24,100 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no holiday-park installed price was verified, so get a named installer quote. Seasonal demand peaks in summer, matching generation — the opposite of most businesses.
+- Solar panels for a wedding venue: cost guide: https://homewatt.tech/guides/solar-panels-wedding-venue-uk/
+  Short answer: a 10 kW wedding-venue array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no wedding-venue installed price was verified, so get a named installer quote. Most wedding-evening load is imported: size on the weekday daytime base load.
+- Solar panels for a small office: cost and payback: https://homewatt.tech/guides/solar-panels-small-office-uk/
+  Short answer: a 10 kW small-office array costs about &pound;11,700 on DESNZ non-domestic mean maths (&pound;1,167/kW for 10–50 kW) — but no small-office installed price was verified, so get a named installer quote. Offices are the best commercial fit for solar: weekday daytime load matches generation.
+- Solar panels for a warehouse: cost and payback: https://homewatt.tech/guides/solar-panels-warehouse-uk/
+  Short answer: a 50 kW warehouse array costs about &pound;60,200 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no warehouse installed price was verified, so get a named installer quote. Warehouses often have low daytime load, so the export strategy and the G99 connection matter more than the roof.
+- Solar panels for a retail shop: cost and payback: https://homewatt.tech/guides/solar-panels-retail-shop-uk/
+  Short answer: a 6 kW retail-shop array costs about &pound;9,300 on DESNZ median maths (&pound;1,546/kW for 4–10 kW) — but no retail-shop installed price was verified, so get a named installer quote. Daytime, 6–7 day trading matches generation well, so self-consumption is high.
+- Solar panels for a GP surgery or dental practice: https://homewatt.tech/guides/solar-panels-gp-surgery-dental-practice-uk/
+  Short answer: a 10 kW surgery array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no surgery installed price was verified, so get a named installer quote. NHS estate and leased-premises permission is the key non-price section, plus 0% VAT until 31 March 2027.
+- Solar panels for a veterinary practice: cost guide: https://homewatt.tech/guides/solar-panels-veterinary-practice-uk/
+  Short answer: a 10 kW vet-practice array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no veterinary-practice installed price was verified, so get a named installer quote. Size on the daytime base load: overnight kennel care is imported.
+- Solar panels for a yoga studio or gym: cost guide: https://homewatt.tech/guides/solar-panels-yoga-studio-gym-uk/
+  Short answer: a 10 kW studio or gym array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no studio or gym installed price was verified, so get a named installer quote. Size on shower hot water and HVAC, not on the early-morning and evening class peaks.
+- Solar panels for a mosque: cost, funding and rules: https://homewatt.tech/guides/solar-panels-mosque-uk/
+  Short answer: a 10 kW mosque array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no mosque installed price was verified, so get a named installer quote. Five daily prayer-time loads, a Friday congregation peak and ablution hot water are the loads to size on.
+- Solar panels for a library: cost and funding: https://homewatt.tech/guides/solar-panels-library-uk/
+  Short answer: a 10 kW library array costs about &pound;12,000 on DESNZ median maths (&pound;1,204/kW for 10–50 kW) — but no library installed price was verified, so get a named installer quote. Libraries are council-owned, so procurement and council decarbonisation budgets decide the project, not a homeowner-style quote.
+- Solar panels for a food bank or charity building: https://homewatt.tech/guides/solar-panels-food-bank-charity-building-uk/
+  Short answer: a 6 kW food-bank array costs about &pound;9,300 on DESNZ median maths (&pound;1,546/kW for 4–10 kW) — but no food-bank installed price was verified, so get a named installer quote. 0% VAT applies for charitable use until 31 March 2027, and the Warm Homes: Local Grant does not fund charity buildings.
+- Heat battery grant UK 2027: what is actually confirmed: https://homewatt.tech/guides/solar-panels-heat-battery-grant-uk/
+  Short answer: the &pound;2,500 heat-battery grant is committed but NOT claimable — as of 20 November 2026 no household can claim it and no installer can deduct it. Do not pay a deposit on the promise of this grant. Indicative installed cost is &pound;3,000–&pound;6,000.
 
 ## Tools
 
