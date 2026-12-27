@@ -84,11 +84,12 @@ h1 .it{font-style:italic;color:var(--amber)}
 
 /* ---------- fact strip ---------- */
 .strip{border-bottom:1px solid var(--line);background:#fff}
-.strip-row{display:flex;flex-wrap:wrap;gap:8px 0;padding:20px 0}
+.strip-row{display:flex;flex-wrap:wrap;gap:8px 0;padding:20px 32px}
 .strip-row span{font-family:var(--serif);font-style:italic;font-size:1.06rem;color:var(--ink2);padding-right:26px;margin-right:26px;border-right:1px solid var(--line);white-space:nowrap}
 .strip-row span:last-child{border-right:0;margin-right:0;padding-right:0}
 .strip-row b{font-style:normal;font-weight:500;color:var(--amber-d)}
 @media(max-width:760px){.strip-row span{font-size:.98rem;padding-right:16px;margin-right:16px}}
+@media(max-width:560px){.strip-row{padding:20px}}
 
 /* ---------- sections ---------- */
 section{padding:112px 0;scroll-margin-top:84px}
