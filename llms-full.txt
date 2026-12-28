@@ -402,7 +402,6 @@
 - Solar Panels Food Bank Charity Building Cost UK 2027: https://homewatt.tech/guides/solar-panels-food-bank-charity-building-uk/
 - Heat Battery Grant UK 2027: What Is Confirmed: https://homewatt.tech/guides/solar-panels-heat-battery-grant-uk/
 - Heat Pump Power Cut Backup UK 2027: What Happens: https://homewatt.tech/guides/heat-pump-power-cut-backup-uk/
-- Heat Pump Frost Protection Empty House UK 2027: https://homewatt.tech/guides/heat-pump-frost-protection-empty-house-uk/
 - Heat Pump Weather Compensation Curve Setup UK 2027: https://homewatt.tech/guides/heat-pump-weather-compensation-curve-setup-uk/
 - Heat Pump Night Setback vs Constant UK 2027: https://homewatt.tech/guides/heat-pump-night-setback-vs-constant-uk/
 - Heat Pump Preheat Before Price Peak UK 2027: https://homewatt.tech/guides/heat-pump-preheat-before-price-peak-uk/
@@ -1236,8 +1235,6 @@
   Short answer: the &pound;2,500 heat-battery grant is committed but NOT claimable — as of 20 November 2026 no household can claim it and no installer can deduct it. Do not pay a deposit on the promise of this grant. Indicative installed cost is &pound;3,000–&pound;6,000.
 - Heat pump power cut backup UK 2027: what happens, and what actually keeps you warm: https://homewatt.tech/guides/heat-pump-power-cut-backup-uk/
   Short answer: a heat pump stops in a power cut — compressor, pumps and controls all need electricity — and restarts itself when power returns, after a short protective delay. A well-insulated home cools only about 0.5&ndash;1&deg;C an hour, so a short cut is an inconvenience, not an emergency. The real risk is frost protection, which also needs power unless your system has glycol or antifreeze valves.
-- Heat pump frost protection empty house UK 2027: the settings that keep an empty home safe: https://homewatt.tech/guides/heat-pump-frost-protection-empty-house-uk/
-  Short answer: leave the heat pump on and use its holiday or away mode at about 12&ndash;15&deg;C — never switch it off at the isolator. The unit's frost protection only works while it has power, and an empty house left cold is exactly when frozen pipes are found. Hot water goes to holiday mode, and the legionella cycle runs before anyone returns.
 - Heat pump weather compensation curve setup UK 2027: set the curve in two points, then tune it down: https://homewatt.tech/guides/heat-pump-weather-compensation-curve-setup-uk/
   Short answer: set the curve from two points — your design outdoor temperature (usually &minus;3&deg;C) with the design flow temperature from your heat-loss calculation, and a mild-weather point of about 25&deg;C flow at 15&deg;C outside. Then lower the whole curve 2&ndash;3&deg;C at a time, waiting 48 hours per step, until a room stops reaching target — then go back one step. Each 1&deg;C lower flow is worth about 2&ndash;2.5% better efficiency.
 - Heat pump night setback vs constant UK 2027: a small setback wins, switching off loses: https://homewatt.tech/guides/heat-pump-night-setback-vs-constant-uk/

@@ -20,6 +20,16 @@
       "source": "/guides/solar-panel-cost",
       "destination": "/guides/solar-panel-cost-uk/",
       "permanent": true
+    },
+    {
+      "source": "/guides/heat-pump-frost-protection-empty-house-uk/",
+      "destination": "/guides/heat-pump-holiday-mode-away-uk/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/heat-pump-frost-protection-empty-house-uk",
+      "destination": "/guides/heat-pump-holiday-mode-away-uk/",
+      "permanent": true
     }
   ],
   "headers": [
