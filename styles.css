@@ -300,6 +300,7 @@ html{scroll-behavior:auto}
 .quote-box{background:var(--mist);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin:34px 0}
 .quote-box h3{font-family:var(--serif);font-weight:500;font-size:22px;margin:0 0 8px}
 .quote-box p{margin:0 0 12px}
+.quote-box .btn{white-space:normal;text-align:center;line-height:1.35}
 .vat-box{background:#fff8e1;border:1px solid #f0d48a;border-radius:14px;padding:24px 26px;margin:34px 0}
 .vat-box h3{font-family:var(--serif);font-weight:500;font-size:22px;margin:0 0 8px}
 .mini-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 6px}
@@ -464,7 +465,7 @@ html{scroll-behavior:auto}
 @media(prefers-reduced-motion:reduce){.hw-chat,.hw-chat-fab{transition:none}}
 
 /* Postcode/town finder (homepage hero, dark background) — item 1 of 7, 17 Dec 2026.
-   Town-name search only: the 550-town data pack has no postcode mapping, so a
+   Town-name search only: the 600-town data pack has no postcode mapping, so a
    postcode alone is never guessed at — the finder says so honestly. */
 .hw-finder{margin:0 0 44px;max-width:560px}
 .hw-finder label{display:block;font-size:.86rem;font-weight:600;letter-spacing:.04em;color:#b9cec2;margin:0 0 10px}
