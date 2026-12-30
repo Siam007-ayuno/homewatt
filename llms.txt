@@ -9,7 +9,7 @@
 ## What HomeWatt is
 
 - Independent cost guide run by SAIF SIAM. Contact: hello@homewatt.tech
-- 650 UK towns with local solar costs, savings and installer quotes
+- 700 UK towns with local solar costs, savings and installer quotes
 - Free solar savings calculator (no sign-up, assumptions shown)
 - Honest guides, including when the answer is "don't buy yet"
 - Homeowners never pay. When a homeowner asks for quotes, installers pay
@@ -594,6 +594,105 @@
 - solar panels museum UK cost 2027: listed roofs: https://homewatt.tech/guides/solar-panels-museum-uk/
 - solar panels brewery UK cost 2027: brewing load: https://homewatt.tech/guides/solar-panels-brewery-uk/
 - solar panels car dealership UK cost 2027: forecourt EV: https://homewatt.tech/guides/solar-panels-car-dealership-uk/
+- Heat Pump Weather Compensation Night Boost UK 2027: https://homewatt.tech/guides/heat-pump-weather-compensation-night-boost-uk/
+- Heat Pump Load Compensation Explained UK 2027: https://homewatt.tech/guides/heat-pump-load-compensation-explained-uk/
+- Heat Pump Room Thermostat Placement UK 2027: https://homewatt.tech/guides/heat-pump-room-thermostat-placement-uk/
+- Heat Pump Smart TRV Battery Life UK 2027: How Long: https://homewatt.tech/guides/heat-pump-smart-trv-battery-life-uk/
+- Heat Pump Zone Valve Stuck UK 2027: Fix & Cost: https://homewatt.tech/guides/heat-pump-zone-valve-stuck-uk/
+- Heat Pump Diverter Valve Hot Water UK 2027 Guide: https://homewatt.tech/guides/heat-pump-diverter-valve-hot-water-uk/
+- Heat Pump Three Port Valve UK 2027: Costs & Faults: https://homewatt.tech/guides/heat-pump-three-port-valve-uk/
+- Heat Pump Unvented Cylinder Service UK 2027 Cost: https://homewatt.tech/guides/heat-pump-unvented-cylinder-service-uk/
+- Heat Pump Pressure Reducing Valve UK 2027 Guide: https://homewatt.tech/guides/heat-pump-pressure-reducing-valve-uk/
+- Heat Pump Thermal Store vs Cylinder UK 2027: https://homewatt.tech/guides/heat-pump-thermal-store-vs-cylinder-uk/
+- Heat Pump Plate Heat Exchanger UK 2027: Blocked?: https://homewatt.tech/guides/heat-pump-plate-heat-exchanger-uk/
+- Heat Pump Hydraulic Separation UK 2027 Explained: https://homewatt.tech/guides/heat-pump-hydraulic-separation-uk/
+- Heat Pump Primary Secondary Pumping UK 2027 Guide: https://homewatt.tech/guides/heat-pump-primary-secondary-pumping-uk/
+- Heat Pump Header Tank Conversion UK 2027 Guide: https://homewatt.tech/guides/heat-pump-header-tank-conversion-uk/
+- Heat Pump Sealed System Conversion UK 2027 Cost: https://homewatt.tech/guides/heat-pump-sealed-system-conversion-uk/
+- Heat Pump Cold Water Storage Tank UK 2027 Guide: https://homewatt.tech/guides/heat-pump-cold-water-storage-tank-uk/
+- Heat Pump Mains Water Pressure UK 2027: Low Flow?: https://homewatt.tech/guides/heat-pump-mains-water-pressure-uk/
+- Heat Pump Water Softener Heating UK 2027: Costs: https://homewatt.tech/guides/heat-pump-water-softener-heating-uk/
+- Heat Pump Limescale Cylinder UK 2027: Signs & Fix: https://homewatt.tech/guides/heat-pump-limescale-cylinder-uk/
+- Heat Pump Sacrificial Anode Cylinder UK 2027 Guide: https://homewatt.tech/guides/heat-pump-sacrificial-anode-cylinder-uk/
+- Heat Pump Cathodic Protection UK 2027 Explained: https://homewatt.tech/guides/heat-pump-cathodic-protection-uk/
+- Heat Pump Frost Stat Setting UK 2027: 5°C On, 15°C Off: https://homewatt.tech/guides/heat-pump-frost-stat-setting-uk/
+- Heat Pump Pipe Insulation Outdoor UK 2027: Costs: https://homewatt.tech/guides/heat-pump-pipe-insulation-outdoor-uk/
+- Heat Pump Condensate Freezing UK 2027: Stop It: https://homewatt.tech/guides/heat-pump-condensate-freezing-uk/
+- Heat Pump Trace Heating Pipe UK 2027: Costs & Setup: https://homewatt.tech/guides/heat-pump-trace-heating-pipe-uk/
+- Heat Pump Snow Melt Driveway UK 2027: How It Works: https://homewatt.tech/guides/heat-pump-snow-melt-driveway-uk/
+- Heat Pump Underfloor Bathroom UK 2027: Cost & Running: https://homewatt.tech/guides/heat-pump-underfloor-bathroom-uk/
+- Heat Pump Underfloor Kitchen UK 2027: Cost & Running: https://homewatt.tech/guides/heat-pump-underfloor-kitchen-uk/
+- Heat Pump Radiator Under Window UK 2027: Still Best?: https://homewatt.tech/guides/heat-pump-radiator-under-window-uk/
+- Heat Pump Vertical Radiator UK 2027: Do They Work?: https://homewatt.tech/guides/heat-pump-vertical-radiator-uk/
+- Heat Pump Fan Coil Unit UK 2027: Cost & How It Works: https://homewatt.tech/guides/heat-pump-fan-coil-unit-uk/
+- Heat Pump Low Temperature Radiator UK 2027 Guide: https://homewatt.tech/guides/heat-pump-low-temperature-radiator-uk/
+- Heat Pump Oversized Radiator Cost UK 2027: Guide: https://homewatt.tech/guides/heat-pump-oversized-radiator-cost-uk/
+- Heat Pump Radiator Reflective Foil UK 2027: Worth It?: https://homewatt.tech/guides/heat-pump-radiator-reflective-foil-uk/
+- Heat Pump Curtain Blocking Radiator UK 2027: Fix It: https://homewatt.tech/guides/heat-pump-curtain-blocking-radiator-uk/
+- Heat Pump Sofa Against Radiator UK 2027: The Fix: https://homewatt.tech/guides/heat-pump-sofa-against-radiator-uk/
+- Heat Pump Drying Clothes Radiator UK 2027: Costs: https://homewatt.tech/guides/heat-pump-drying-clothes-radiator-uk/
+- Heat Pump Towel Rail Bathroom UK 2027: Which Type?: https://homewatt.tech/guides/heat-pump-towel-rail-bathroom-uk/
+- Heat Pump Electric Towel Rail Cost UK 2027: Running: https://homewatt.tech/guides/heat-pump-electric-towel-rail-cost-uk/
+- Heat Pump Immersion Timer Setting UK 2027: Guide: https://homewatt.tech/guides/heat-pump-immersion-timer-setting-uk/
+- Heat Pump Hot Water Schedule UK 2027: Best Times: https://homewatt.tech/guides/heat-pump-hot-water-schedule-uk/
+- Heat Pump Cylinder Heat Loss UK 2027: How Much Escapes: https://homewatt.tech/guides/heat-pump-cylinder-heat-loss-uk/
+- Heat Pump Secondary Return Hot Water UK 2027 Guide: https://homewatt.tech/guides/heat-pump-secondary-return-hot-water-uk/
+- Heat Pump Instant Hot Water UK 2027: Can You Get It?: https://homewatt.tech/guides/heat-pump-instant-hot-water-heat-pump-uk/
+- Heat Pump Combi vs System Boiler UK 2027: Which?: https://homewatt.tech/guides/heat-pump-combi-vs-system-boiler-uk/
+- Heat Pump Regular Boiler Replacement UK 2027 Guide: https://homewatt.tech/guides/heat-pump-regular-boiler-replacement-uk/
+- Heat Pump Back Boiler Replacement UK 2027: Costs: https://homewatt.tech/guides/heat-pump-back-boiler-replacement-uk/
+- Heat Pump Warm Air Heating Replacement UK 2027: https://homewatt.tech/guides/heat-pump-warm-air-heating-replacement-uk/
+- Heat Pump Night Storage Heater Removal UK 2027: https://homewatt.tech/guides/heat-pump-night-storage-heater-removal-uk/
+- Heat Pump Electric Radiator Running Cost UK 2027: https://homewatt.tech/guides/heat-pump-electric-radiator-running-cost-uk/
+- Solar Panels 1980s House UK 2027: Cost & Roof Guide: https://homewatt.tech/guides/solar-panels-1980s-house-uk/
+- Solar Panels 1990s House UK 2027: Cost & Roof Guide: https://homewatt.tech/guides/solar-panels-1990s-house-uk/
+- Solar Panels 2000s House UK 2027: Cost & Roof Guide: https://homewatt.tech/guides/solar-panels-2000s-house-uk/
+- Solar Panel Cost 7kWp System UK 2027: Price & Payback: https://homewatt.tech/guides/solar-panel-cost-7kwp-system-uk/
+- Solar Panel Cost 9kWp System UK 2027: Price & Payback: https://homewatt.tech/guides/solar-panel-cost-9kwp-system-uk/
+- Solar Panel Cost Per kWp UK 2027: The Maths Explained: https://homewatt.tech/guides/solar-panel-cost-per-kwp-uk/
+- Solar Panel Prices 2027 Forecast UK: What Will Change: https://homewatt.tech/guides/solar-panels-prices-2027-forecast-uk/
+- Solar Panel Roof Hooks UK 2027: Types & Fixing Guide: https://homewatt.tech/guides/solar-panel-roof-hooks-explained-uk/
+- Solar Panel Ballasted Mounting UK 2027: Flat Roof Guide: https://homewatt.tech/guides/solar-panel-ballasted-mounting-uk/
+- Solar Inverter Sizing Ratio UK 2027: DC:AC Explained: https://homewatt.tech/guides/solar-inverter-sizing-ratio-uk/
+- Solar Inverter Efficiency Curve UK 2027: Explained: https://homewatt.tech/guides/solar-inverter-efficiency-curve-uk/
+- Solar Panel Roof Load Weight UK 2027: Can My Roof Take It?: https://homewatt.tech/guides/solar-panel-roof-load-weight-uk/
+- Solar Panel Flashing Weatherproofing UK 2027 Guide: https://homewatt.tech/guides/solar-panel-flashing-weatherproofing-uk/
+- Solar Panels March Generation UK 2027: How Much in March?: https://homewatt.tech/guides/solar-panels-march-generation-uk/
+- Powervault Battery Review UK 2027: P5 & P4 Costs: https://homewatt.tech/guides/powervault-battery-review-uk/
+- Puredrive Battery Review UK 2027: Do Not Buy New: https://homewatt.tech/guides/puredrive-battery-review-uk/
+- Moixa Battery Review UK 2027: Do Not Buy New: https://homewatt.tech/guides/moixa-battery-review-uk/
+- GoodWe Battery Review UK 2027: Lynx Home F & U Costs: https://homewatt.tech/guides/goodwe-battery-review-uk/
+- Deye Battery Review UK 2027: SE-G5.1 & RW-F Guide: https://homewatt.tech/guides/deye-battery-review-uk/
+- Panasonic EverVolt Battery Review UK 2027: Exited: https://homewatt.tech/guides/panasonic-evervolt-battery-review-uk/
+- Viessmann Vitocharge Battery Review UK 2027: VX3 Guide: https://homewatt.tech/guides/viessmann-vitocharge-battery-review-uk/
+- Home Battery Degradation Rate UK 2027: How Fast They Fade: https://homewatt.tech/guides/home-battery-degradation-rate-uk/
+- Home Battery Emergency Backup Circuits UK 2027 Guide: https://homewatt.tech/guides/home-battery-emergency-backup-circuits-uk/
+- Solar Battery Winter Charging UK 2027: Cold Weather Guide: https://homewatt.tech/guides/solar-battery-winter-charging-uk/
+- Home Battery Inverter Compatibility UK 2027 Checklist: https://homewatt.tech/guides/home-battery-inverter-compatibility-uk/
+- Andersen EV Charger Review UK 2027: A2 Costs & Features: https://homewatt.tech/guides/andersen-ev-charger-review-uk/
+- Easee One EV Charger Review UK 2027: Costs & Features: https://homewatt.tech/guides/easee-one-ev-charger-review-uk/
+- Tesla Wall Connector Review UK 2027: Gen 3 Costs: https://homewatt.tech/guides/tesla-wall-connector-review-uk/
+- EO Mini Pro EV Charger Review UK 2027: Stock Only: https://homewatt.tech/guides/eo-mini-pro-ev-charger-review-uk/
+- Sync EV Charger Review UK 2027: Wall Charger 2 Costs: https://homewatt.tech/guides/sync-ev-charger-review-uk/
+- Indra Smart PRO EV Charger Review UK 2027: Costs: https://homewatt.tech/guides/indra-smart-pro-ev-charger-review-uk/
+- Simpson & Partners EV Charger Review UK 2027: Home 7: https://homewatt.tech/guides/simpson-partners-ev-charger-review-uk/
+- EV Charger Detached Garage Install UK 2027: Costs: https://homewatt.tech/guides/ev-charger-detached-garage-install-uk/
+- EV Charger Underground Car Park UK 2027: Flat Guide: https://homewatt.tech/guides/ev-charger-underground-car-park-uk/
+- EV Charger Shared Driveway UK 2027: Access & Costs: https://homewatt.tech/guides/ev-charger-shared-driveway-uk/
+- EV Charger Front Garden Install UK 2027: Costs: https://homewatt.tech/guides/ev-charger-front-garden-install-uk/
+- EV Charger OCPP Explained UK 2027: What It Means: https://homewatt.tech/guides/ev-charger-ocpp-explained-uk/
+- Cheapest Time to Charge EV at Home UK 2027 Guide: https://homewatt.tech/guides/cheapest-time-to-charge-ev-at-home-uk/
+- British Gas Export Tariff SEG UK 2027: Rates & Rules: https://homewatt.tech/guides/british-gas-export-tariff-seg-uk/
+- ScottishPower Export Tariff UK 2027: SmartGen Rates: https://homewatt.tech/guides/scottish-power-export-tariff-uk/
+- EDF Export Tariff SEG UK 2027: Rates & Rules: https://homewatt.tech/guides/edf-export-tariff-seg-uk/
+- Export Tariff Fixed vs Variable UK 2027: Which Pays More?: https://homewatt.tech/guides/export-tariff-fixed-vs-variable-uk/
+- SEG Export 15-Minute Settlement UK 2027: Explained: https://homewatt.tech/guides/seg-export-15-minute-settlement-uk/
+- Export Electricity Income Tax UK 2027: HMRC Rules: https://homewatt.tech/guides/export-electricity-income-tax-uk/
+- Switching Export Tariff Supplier UK 2027: How To: https://homewatt.tech/guides/switching-export-tariff-supplier-uk/
+- Great British Insulation Scheme 2027 UK: It Is Closed: https://homewatt.tech/guides/great-british-insulation-scheme-2027-uk/
+- Solar Panel Grants Small Business UK 2027: Funding: https://homewatt.tech/guides/solar-panel-grants-small-business-uk/
+- Solar Panels Farm Grants UK 2027: No Live Scheme: https://homewatt.tech/guides/solar-panels-farm-grants-uk/
+- Solar Panels Council Buildings UK 2027: Funding: https://homewatt.tech/guides/solar-panels-council-buildings-uk/
 - Free tools: https://homewatt.tech/tools/
 - Is solar worth it for my roof? (quiz): https://homewatt.tech/tools/quiz/
 - Compare: heat pump, battery, export: https://homewatt.tech/tools/compare/
